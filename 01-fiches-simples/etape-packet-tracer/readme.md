@@ -10,6 +10,7 @@ Chaque fiche contient : un tableau de **variables** (`<VARIABLE>` à remplacer p
 
 | N° | Sujet |
 |---|---|
+| 00 | [À quoi servent les fonctions (explications et schémas)](00-a-quoi-ca-sert.md) |
 | 01 | [Base d'un équipement](01-base-equipement.md) |
 | 02 | [VLAN et trunk](02-vlan-trunk.md) |
 | 03 | [Inter-VLAN](03-inter-vlan.md) |
