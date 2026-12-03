@@ -1,5 +1,6 @@
+import importlib.util
+import io
 import json
-import sys
 import tempfile
 import threading
 import unittest
@@ -7,8 +8,13 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from unittest import mock
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import pack-master as pm  # noqa: E402
+spec = importlib.util.spec_from_file_location(
+    "pack_master", Path(__file__).resolve().parents[1] / "pack-master.py"
+)
+if spec is None or spec.loader is None:
+    raise ImportError("Impossible de charger pack-master.py")
+pm = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(pm)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -82,6 +88,16 @@ class ProbeTests(unittest.TestCase):
     def test_http_404(self):
         self.assertEqual(self.probe("/404")["status"], 404)
 
+    def test_http_error_closes_response(self):
+        body = io.BytesIO(b"not found")
+        error = pm.urllib.error.HTTPError(
+            "https://example.org/", 404, "Not Found", {}, body
+        )
+        with mock.patch.object(pm.urllib.request, "build_opener") as build_opener:
+            build_opener.return_value.open.side_effect = error
+            self.assertEqual(pm.probe_url("https://example.org/")["status"], 404)
+        self.assertTrue(body.closed)
+
     def test_size_bound(self):
         r = self.probe("/big", method="GET", max_bytes=1000)
         self.assertTrue(r["truncated"])
@@ -120,8 +136,9 @@ class ProbeTests(unittest.TestCase):
 
 class ManifestTests(unittest.TestCase):
     def write(self, data):
-        d = tempfile.mkdtemp()
-        p = Path(d) / "m.json"
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        p = Path(directory.name) / "m.json"
         p.write_text(json.dumps(data))
         return p
 

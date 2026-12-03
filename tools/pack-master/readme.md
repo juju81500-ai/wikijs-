@@ -35,6 +35,29 @@ Quand Wiki.js synchronise la branche GitHub, les dossiers source (`01-fiches-sim
 Utiliser `check` avant de pousser ; ne lancer `refresh` que pour un besoin explicite d'import
 manuel ou d'arbre intermédiaire.
 
+## Glossaire Wiki.js 3
+
+```bash
+python3 00-administration/02-operations-wikijs/generer-glossaire-wikijs.py
+```
+
+Cette commande régénère les fichiers JSON et CSV suivis à partir du glossaire Markdown. Elle
+ne se connecte pas à Wiki.js et n'y crée aucun terme : le glossaire de Wiki.js 3 est distinct
+de la page Markdown, propre à chaque site et langue. La [documentation Wiki.js](https://docs.js.wiki/guide/glossary)
+décrit la création des termes dans l'interface et la syntaxe des liens. Vérifier les termes
+et leurs liens sur une instance de test avant de les reproduire en production ; aucun import
+automatique par ces fichiers n'est validé ici.
+
+L'[API REST Wiki.js 3](https://docs.js.wiki/dev/api) expose la création d'un terme à la fois
+sur `/_api/sites/{siteId}/glossary`. Les exports du pack ne sont **pas** des corps de requête
+compatibles directement : l'API attend notamment `documentationPath` sans préfixe de langue,
+`documentationLabel` et `references`, tandis que l'export contient `documentationPage`,
+`linkLabel` et `externalReferences`. L'API attend aussi des UUID de termes déjà créés dans
+`relatedTerms`, pas leurs noms. Voir le [schéma Wiki.js 3.7.0](https://github.com/requarks/wiki/blob/3.7.0/backend/api/schemas/glossary.ts)
+et les [routes du glossaire](https://github.com/requarks/wiki/blob/3.7.0/backend/api/glossary.ts).
+Il faut sélectionner le bon site et la bonne langue, vérifier les droits et gérer les conflits
+de noms ; ne pas envoyer ces exports tels quels à une instance.
+
 ## Manifeste `sources.json`
 
 ```json

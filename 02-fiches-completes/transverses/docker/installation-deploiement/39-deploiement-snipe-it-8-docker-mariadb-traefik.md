@@ -7,6 +7,8 @@
 - **Catégorie** : [[Glossary:ITSM]] / gestion des actifs
 - **Tags** : `snipe-it`, `docker`, `mariadb`, `traefik`, `inventaire`, `itsm`
 
+> **Version à évaluer :** Snipe-IT 8.8.5 est publiée. Ce guide reste épinglé à 8.8.3 ; tester séparément la nouvelle image, sa version de PHP, les fichiers de configuration et la restauration avant promotion. [Versions officielles](https://github.com/grokability/snipe-it/releases).
+
 ## 1. Préparer l'architecture
 
 Fiche simple : [préparer l'architecture Snipe-IT](../../../../01-fiches-simples/transverses/docker/snipe-it/fiche-simple-docker-snipe-it-preparer-architecture.md).

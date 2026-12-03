@@ -52,6 +52,7 @@ Définitions des termes et sigles employés dans les fiches du pack et dans les 
 - **Retour arrière** (rollback) : ensemble d'actions qui rétablit l'état antérieur d'un système après une modification ou un déploiement échoué.
 - **POC** (Proof of Concept, preuve de concept) : réalisation limitée et jetable qui démontre la faisabilité d'une solution sans modifier la production.
 - **Production** : environnement qui supporte l'activité réelle des utilisateurs, par opposition aux environnements de test, de recette ou de laboratoire.
+- **Testing (environnement de test)** : environnement séparé de la production où l'on vérifie les installations, les mises à jour et les restaurations avant déploiement. Une version candidate peut être stable ou en développement ; son passage en production dépend des tests et du support disponibles.
 - **Laboratoire** (lab) : environnement isolé de la production, utilisé pour s'entraîner, tester ou valider une procédure.
 - **Prérequis** : conditions techniques et organisationnelles à réunir avant d'exécuter une procédure.
 - **Runbook** : procédure d'exploitation documentée et rejouable, utilisée pour traiter un incident ou une opération courante.

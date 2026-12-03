@@ -4,6 +4,8 @@
 - **Rôles** : Serveur, frontend Web et base locale ; agents ou proxies séparés selon le réseau
 - **Tags** : `zabbix`, `7.0-lts`, `debian12`, `supervision`, `mariadb`
 
+> **Versions :** Zabbix 8.0 LTS est publié ; cette fiche reste spécifique à 7.0 LTS et ne décrit pas l'installation ou la migration vers 8.0. Vérifier le support de l'OS, de la base, des agents et proxies, puis tester une migration et sa restauration avant toute production. Voir l'[annonce officielle](https://www.zabbix.com/pr/pr915).
+
 ## 1. Conception et prérequis
 
 Fiche simple : [concevoir et préparer Zabbix](../../../../01-fiches-simples/debian/12/vie-du-logiciel/zabbix/fiche-simple-vm-debian-12-zabbix-concevoir-preparer.md).

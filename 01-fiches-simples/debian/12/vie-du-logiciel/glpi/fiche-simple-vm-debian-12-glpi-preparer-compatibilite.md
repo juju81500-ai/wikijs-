@@ -13,19 +13,19 @@ Préparer le déploiement GLPI en validant les versions supportées, le stockage
 
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Consulter la matrice officielle de la version GLPI retenue (PHP, extensions, bases supportées), puis installer la pile :
+1. Consulter la matrice officielle de la version GLPI retenue (PHP, extensions, bases supportées). GLPI 12 exige PHP 8.3 ou plus : le PHP 8.2 par défaut de Debian 12 ne suffit pas. Choisir une source PHP maintenue ou une plateforme compatible avant d'installer PHP et ses extensions. Installer le serveur Web et la base depuis les dépôts retenus :
    ```bash
    sudo apt update
-   sudo apt install --yes nginx mariadb-server php-fpm php-mysql php-curl php-gd php-intl php-mbstring php-xml php-zip
+   sudo apt install --yes nginx mariadb-server
    ```
-   👉 Explication : installe Nginx, MariaDB et PHP-FPM avec les extensions courantes.
+   👉 Explication : installe Nginx et MariaDB ; installer séparément PHP-FPM et ses extensions depuis la source validée.
 
 2. Vérifier la version de PHP et les extensions :
    ```bash
    php -v
    php -m | grep -Ei 'curl|gd|intl|mbstring|mysqli|xml|zip|bz2|ldap|opcache'
    ```
-   👉 Explication : installer les extensions supplémentaires exigées par la version de GLPI retenue.
+   👉 Explication : vérifier aussi la version utilisée par PHP-FPM, qui peut différer du CLI, et installer les extensions exigées par la version de GLPI retenue.
 
 3. Contrôler [[Glossary:DNS]], espace disque et préparer la sauvegarde :
    ```bash
@@ -54,4 +54,5 @@ Faire approuver versions, ressources, stockage persistant, DNS/TLS, dépendances
 
 - [GLPI — documentation](https://glpi-install.readthedocs.io/en/latest/)
 - [GLPI — prérequis](https://glpi-install.readthedocs.io/en/latest/prerequisites.html)
+- [GLPI 12 — version et prérequis](https://www.glpi-project.org/en/glpi-12-release/)
 - [Guide complet GLPI Debian](../../../../../02-fiches-completes/debian/12/installation-deploiement/03-helpdesk-itsm-glpi-11-12-debian-12-13.md)

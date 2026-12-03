@@ -6,6 +6,8 @@
 - **Catégorie** : IPAM, [[Glossary:DCIM]] et source de vérité réseau
 - **Tags** : `netbox`, `ipam`, `dcim`, `debian13`, `postgresql`, `redis`, `nginx`
 
+> **Version à évaluer :** NetBox 4.7.6 est publiée. Cette fiche décrit 4.7.4 ; vérifier les dépendances, plugins et notes de mise à jour, notamment les chemins de câbles existants, avant de tester la migration. [Notes NetBox 4.7.6](https://github.com/netbox-community/netbox/releases/tag/v4.7.6).
+
 ## 1. Cadrer l'installation
 
 Fiche simple : [cadrer le pilote NetBox](../../../../01-fiches-simples/debian/13/vie-du-logiciel/netbox/fiche-simple-vm-debian-13-netbox-cadrer.md).

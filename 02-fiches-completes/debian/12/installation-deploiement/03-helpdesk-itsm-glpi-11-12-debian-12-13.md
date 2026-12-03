@@ -1,4 +1,4 @@
-# Déployer GLPI 11 sur Debian 12 ou 13
+# Déployer GLPI 11 ou 12 sur Debian 12 ou 13
 
 - **Environnement** : [[Glossary:VM]] Linux dédiée, sauvegardée
 - **Composants** : Nginx ou Apache, PHP-FPM, MariaDB, [[Glossary:GLPI]]
@@ -8,13 +8,22 @@
 
 Fiche simple : [préparer le déploiement et vérifier la compatibilité](../../../../01-fiches-simples/debian/12/vie-du-logiciel/glpi/fiche-simple-vm-debian-12-glpi-preparer-compatibilite.md).
 
-Utiliser une version maintenue de GLPI et consulter sa matrice officielle pour les versions PHP, extensions et bases supportées par le système choisi. GLPI 11.12 est une version future/indicative selon la source du pack : confirmer qu'elle existe et qu'elle est prise en charge avant installation.
+GLPI 12 est publié ; GLPI 11 et 12 sont les deux versions majeures couvertes par le support officiel au 3 décembre 2026. Vérifier la version exacte, les extensions et les plugins sur les sources officielles avant installation. GLPI 12 exige PHP 8.3 ou plus, ainsi que MariaDB 10.11 ou MySQL 8.0 au minimum : le PHP 8.2 fourni par défaut avec Debian 12 ne convient pas. Sur Debian 12, choisir une source PHP maintenue et compatible avec la politique de l'organisation, ou utiliser une plateforme compatible ; ne pas supposer que `php-fpm` installe PHP 8.3. Sur Debian 13, vérifier les candidats et les extensions avant installation. Voir l'[annonce officielle GLPI 12](https://www.glpi-project.org/en/glpi-12-release/).
+
+Tester la version choisie et la restauration dans un environnement séparé avant la production. Pour une mise à niveau, vérifier les plugins et les intégrations : les catégories de la base de connaissances changent et l'API v3 est proposée en parallèle des API antérieures.
 
 Prévoir [[Glossary:DNS]], [[Glossary:TLS]], stockage des documents, compte de service, sauvegarde cohérente de la base et des fichiers, puis fenêtre de maintenance. Ne pas exposer le répertoire de données ou les fichiers de configuration au serveur Web.
 
+Installer le serveur Web et la base depuis les dépôts retenus :
+
 ```bash
 sudo apt update
-sudo apt install --yes nginx mariadb-server php-fpm php-mysql php-curl php-gd php-intl php-mbstring php-xml php-zip
+sudo apt install --yes nginx mariadb-server
+```
+
+Après validation du fournisseur PHP et des candidats des paquets, installer PHP-FPM et les extensions MySQL, curl, GD, intl, mbstring, XML et ZIP avec les noms correspondant à la version retenue. Vérifier la version du CLI et celle du service FPM configuré pour le site ; elles peuvent différer.
+
+```bash
 php -v
 ```
 

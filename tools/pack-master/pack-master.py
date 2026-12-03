@@ -127,7 +127,8 @@ def probe_url(
         with opener.open(req, timeout=timeout) as resp:
             _fill(result, resp, method, max_bytes)
     except urllib.error.HTTPError as err:
-        _fill(result, err, method, max_bytes)
+        with err:
+            _fill(result, err, method, max_bytes)
     except (urllib.error.URLError, socket.timeout, TimeoutError, OSError) as err:
         result["error"] = str(getattr(err, "reason", err))
     return result

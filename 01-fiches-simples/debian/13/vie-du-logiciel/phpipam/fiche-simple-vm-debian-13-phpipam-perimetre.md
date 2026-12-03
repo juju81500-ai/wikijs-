@@ -5,6 +5,8 @@
 - **Catégorie** : [[Glossary:IPAM]] / cadrage
 - **Tags** : `debian13`, `phpipam`, `ipam`, `nginx`, `mariadb`, `prerequis`
 
+> **Version à évaluer :** phpIPAM 1.9.2 est publiée ; cette fiche reste spécifique à 1.8.3. La [procédure de mise à jour](https://github.com/phpipam/phpipam/releases/tag/v1.9.2) a changé depuis 1.8.3 : tester la migration et la restauration avant production.
+
 ---
 
 ## Problème précis à résoudre

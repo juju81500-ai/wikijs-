@@ -3,6 +3,8 @@
 - **Environnement** : Nœuds physiques dédiés, réseau Corosync faible latence
 - **Tags** : `proxmox-ve`, `pve8`, `cluster`, `corosync`, `ha`
 
+> **Version historique :** Proxmox indique que VE 8 est en fin de vie depuis août 2026. Pour une production existante, préparer la migration vers VE 9 après sauvegarde et essais ; ne pas appliquer cette fiche VE 8 à VE 9 sans revue. Voir la [procédure officielle de migration](https://pve.proxmox.com/wiki/Upgrade_from_8_to_9) et l'[annonce VE 9.3](https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187800/).
+
 ## 1. Préparer les nœuds
 
 Fiche simple : [préparer les nœuds](../../../../01-fiches-simples/proxmox/ve-8/vie-du-logiciel/cluster-corosync/fiche-simple-hote-proxmox-ve-8-cluster-preparer.md).

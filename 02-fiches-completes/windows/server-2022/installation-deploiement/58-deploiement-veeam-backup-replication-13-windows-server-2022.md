@@ -6,6 +6,8 @@
 - **Catégorie** : Sauvegarde [[Glossary:VM]] / reprise après incident
 - **Tags** : `veeam`, `backup-replication`, `windows-server-2022`, `hyper-v`, `sauvegarde`, `immutabilite`
 
+> **Version à évaluer :** Veeam publie 13.2.0.193 ; cette procédure cible 13.1.2.57. Avant adoption de 13.2, vérifier ses prérequis et compatibilités, puis tester installation, sauvegarde et restauration en environnement isolé. [Versions officielles](https://www.veeam.com/products/downloads/latest-version.html).
+
 ## 1. Dimensionner l'infrastructure
 
 Fiche simple : [dimensionner l'infrastructure](../../../../01-fiches-simples/windows/server-2022/vie-du-logiciel/veeam/fiche-simple-vm-windows-server-2022-veeam-dimensionner-infrastructure.md).

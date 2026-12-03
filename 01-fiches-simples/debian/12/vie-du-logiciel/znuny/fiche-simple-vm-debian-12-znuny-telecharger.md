@@ -5,6 +5,8 @@
 - **Catégorie** : [[Glossary:ITSM]] / ticketing
 - **Tags** : `debian12`, `znuny`, `archive`, `compte-service`
 
+> **Historique :** Znuny 7.3 est en fin de vie. Ne pas utiliser cette commande pour une nouvelle production ; choisir une version maintenue et suivre sa documentation. [Notes Znuny 7.5.1 LTS](https://www.znuny.org/en/releases/znuny-lts-7-5-1).
+
 ---
 
 ## Problème précis à résoudre

@@ -5,6 +5,8 @@
 - **Catégorie** : [[Glossary:ITSM]] / ticketing
 - **Tags** : `debian12`, `znuny`, `preparation`
 
+> **Historique :** Znuny 7.3 est en fin de vie. Ne pas installer cette version pour une nouvelle production ; consulter les [notes de Znuny 7.5.1 LTS](https://www.znuny.org/en/releases/znuny-lts-7-5-1) et tester la migration avant bascule.
+
 ---
 
 ## Problème précis à résoudre

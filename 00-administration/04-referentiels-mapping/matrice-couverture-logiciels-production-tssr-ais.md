@@ -6,6 +6,8 @@ Pour les mémos, scripts communautaires, listes d'outils et requêtes GitHub, co
 
 **Mise à jour au 31 octobre 2026 :** les nouvelles fiches dédiées comblent les lacunes documentaires recensées ci-dessous. Leur présence dans cette matrice ne signifie pas qu'elles ont été testées sur la plateforme cible ; chaque procédure doit être vérifiée pour la version et la licence effectivement utilisées.
 
+Pour les premiers repères de versions et les critères de passage de testing en production, consulter la [compatibilité des versions](compatibilite-versions-os-paquets-base.md#production-et-testing--premiers-repères-vérifiés). Les autres produits de cette matrice restent à vérifier individuellement : leur état de couverture ne garantit ni une version actuelle ni une validation en production.
+
 ## Légende
 
 | État | Sens |

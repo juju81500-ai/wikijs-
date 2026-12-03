@@ -5,6 +5,8 @@
 - **Catégorie** : IPAM / [[Glossary:DCIM]] / cadrage
 - **Tags** : `debian13`, `netbox`, `ipam`, `dcim`, `cadrage`
 
+> **Version à évaluer :** NetBox 4.7.6 est publiée ; cette fiche reste spécifique à 4.7.4. Consulter les [notes officielles](https://github.com/netbox-community/netbox/releases/tag/v4.7.6) et tester la migration avant production.
+
 ---
 
 ## Problème précis à résoudre

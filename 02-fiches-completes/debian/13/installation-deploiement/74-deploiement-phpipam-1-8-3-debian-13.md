@@ -6,6 +6,8 @@
 - **Catégorie** : IPAM
 - **Tags** : `phpipam`, `ipam`, `debian13`, `mariadb`, `php84`, `nginx`
 
+> **Version à évaluer :** phpIPAM 1.9.2 est publiée. Cette fiche reste spécifique à 1.8.3 ; pour la migration, consulter l'[annonce et le guide de mise à jour](https://github.com/phpipam/phpipam/releases/tag/v1.9.2), puis tester la restauration de la base et des fichiers en laboratoire.
+
 ## 1. Périmètre et prérequis
 
 Fiche simple : [cadrer le périmètre phpIPAM](../../../../01-fiches-simples/debian/13/vie-du-logiciel/phpipam/fiche-simple-vm-debian-13-phpipam-perimetre.md).

@@ -7,11 +7,13 @@
 - **Catégorie** : [[Glossary:ITSM]] / ticketing
 - **Tags** : `znuny`, `debian12`, `itsm`, `ticketing`, `apache`, `mariadb`
 
+> **Version historique, pas pour une nouvelle production :** Znuny 7.3 est en fin de vie depuis la sortie de 7.5.1 LTS. Cette fiche et ses commandes restent propres à 7.3.8 et ne constituent pas une procédure 7.5. Pour migrer, suivre les [instructions officielles](https://doc.znuny.org/znuny/updating/index.html), tester sauvegarde et restauration, plugins et SAML en laboratoire ; le certificat de signature de l'IdP est désormais obligatoire. [Notes Znuny 7.5.1](https://www.znuny.org/en/releases/znuny-lts-7-5-1).
+
 ## 1. Préparer l'installation
 
 Fiche simple : [préparer l'installation](../../../../01-fiches-simples/debian/12/vie-du-logiciel/znuny/fiche-simple-vm-debian-12-znuny-preparer.md).
 
-Znuny 7.3.8 est une version de maintenance publiée le 14 octobre 2026. Vérifier les notes de version et le support applicatif avant mise en production. La documentation officielle teste notamment Debian 12 et Rocky Linux 9; ce guide cible Debian 12 et l'archive source officielle.
+Znuny 7.3.8 appartient à une série en fin de vie. La documentation historique citait notamment Debian 12 et Rocky Linux 9 ; vérifier séparément les prérequis de la version cible avant toute nouvelle installation.
 
 Prévoir [[Glossary:DNS]], [[Glossary:TLS]], [[Glossary:SMTP]], sauvegarde hors hôte et accès console/SSH de secours. Les prérequis officiels incluent Apache avec mod_perl, MariaDB 10.3+ ou un autre moteur supporté, Perl 5.16+ et plusieurs modules Perl. Utiliser un serveur dédié ou une VM de test avant production.
 
