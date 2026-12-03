@@ -45,6 +45,15 @@
 | CIS | Center for Internet Security | guides de durcissement |
 | PCI DSS | Payment Card Industry Data Security Standard | sécurité des paiements par carte |
 | HDS | Hébergeur de données de santé | certification santé |
+| SI | Système d'information | matériel, logiciels, données, processus et personnes |
+| DSI | Direction / directeur des systèmes d'information | pilote le SI |
+| RSSI | Responsable de la sécurité des systèmes d'information | politique de sécurité |
+| MOA / MOE | Maîtrise d'ouvrage / maîtrise d'œuvre | exprime le besoin / réalise |
+| TSSR | Technicien supérieur systèmes et réseaux | exploite et dépanne systèmes et réseaux |
+| CAB | Change Advisory Board | comité qui valide les changements |
+| RACI | Responsible, Accountable, Consulted, Informed | tableau des responsabilités |
+| N1 / N2 / N3 | niveaux de support | helpdesk, technicien, expert |
+| DBA | Database Administrator | administrateur de bases de données |
 | ICANN | Internet Corporation for Assigned Names and Numbers | noms et numéros d'Internet |
 | RIPE NCC | Réseaux IP Européens | registre des adresses IP en Europe |
 
