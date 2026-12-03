@@ -18,17 +18,20 @@ Depuis la racine du pack :
 
 ```bash
 python3 00-administration/02-operations-wikijs/prepare-wikijs-import.py --dry-run
+python3 00-administration/02-operations-wikijs/prepare-wikijs-import.py
 python3 00-administration/02-operations-wikijs/prepare-wikijs-import.py --check
 ```
 
-Le dossier `wikijs-import-v2` contient les pages Markdown et leurs metadonnees Wiki.js. Le controle actuel porte sur 650 pages, dont les index de rubriques et la page d'accueil.
+Le dossier `export/wikijs-import-v2` contient les pages Markdown et leurs metadonnees Wiki.js. La generation exige un dossier de sortie vide ; pour choisir un autre dossier, utiliser `--output`.
+
+Lors de la generation, les front matters existants sont retires de la copie et des metadonnees sont regenerees pour Wiki.js 2 ; les fichiers sources restent inchanges. Le mode copier-coller retire egalement les front matters de ses copies.
 
 ## 2. Creer le depot de contenu
 
 Creer un depot Git prive, vide et dedie au contenu du wiki. Depuis le terminal, a la racine du pack :
 
 ```bash
-cd wikijs-import-v2
+cd export/wikijs-import-v2
 git init
 git add .
 git commit -m "Import initial du pack Wiki.js"

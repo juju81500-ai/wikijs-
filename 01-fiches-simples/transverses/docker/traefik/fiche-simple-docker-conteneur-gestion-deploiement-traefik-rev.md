@@ -25,30 +25,30 @@ Déployer le Reverse Proxy cloud-native Traefik v3 en conteneur Docker, configur
    ```yaml
    services:
      traefik:
-          image: traefik:<VERSION_VALIDEE>
+       image: traefik:<VERSION_VALIDEE>
        container_name: traefik
-          restart: unless-stopped
+       restart: unless-stopped
        command:
          - "--entrypoints.web.address=:80"
          - "--entrypoints.websecure.address=:443"
-             - "--providers.file.directory=/etc/traefik/dynamic"
-             - "--providers.file.watch=true"
-             - "--certificatesresolvers.le.acme.email=admin@example.net"
-             - "--certificatesresolvers.le.acme.storage=/letsencrypt/acme.json"
-             - "--certificatesresolvers.le.acme.httpchallenge.entrypoint=web"
+         - "--providers.file.directory=/etc/traefik/dynamic"
+         - "--providers.file.watch=true"
+         - "--certificatesresolvers.le.acme.email=admin@example.net"
+         - "--certificatesresolvers.le.acme.storage=/letsencrypt/acme.json"
+         - "--certificatesresolvers.le.acme.httpchallenge.entrypoint=web"
        ports:
          - "80:80"
          - "443:443"
        volumes:
-             - ./dynamic:/etc/traefik/dynamic:ro
-             - ./letsencrypt:/letsencrypt
-          networks:
-             - proxy
-    networks:
-       proxy:
-          name: proxy
-    ```
-    Remplacer le courriel et le tag. Ce mode utilise le fournisseur fichier et ne monte pas le socket Docker.
+         - ./dynamic:/etc/traefik/dynamic:ro
+         - ./letsencrypt:/letsencrypt
+       networks:
+         - proxy
+   networks:
+     proxy:
+       name: proxy
+   ```
+   Remplacer le courriel et le tag. Ce mode utilise le fournisseur fichier et ne monte pas le socket Docker.
 
 2. Créer le stockage [[Glossary:ACME]] avec des permissions privées, valider la pile puis démarrer :
     ```bash

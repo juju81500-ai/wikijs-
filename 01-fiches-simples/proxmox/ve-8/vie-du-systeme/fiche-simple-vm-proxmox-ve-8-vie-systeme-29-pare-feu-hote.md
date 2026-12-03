@@ -14,7 +14,7 @@ Activer le pare-feu Proxmox et filtrer l'accès à l'hôte.
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. [[Glossary:GUI]] : **Datacenter > Firewall > Options > Firewall : Yes**, puis **Datacenter > Firewall > Add** (autoriser [[Glossary:SSH]] et 8006 depuis `RESEAU_ADMIN`), puis **Nœud > Firewall > Options > Firewall : Yes**. En ligne de commande, éditer `/etc/pve/firewall/cluster.fw` :
-   ```bash
+   ```text
    [OPTIONS]
    enable: 1
 

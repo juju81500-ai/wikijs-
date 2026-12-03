@@ -29,7 +29,7 @@ Valider qu'une panne déclenche une alerte.
 
 3. Tester l'envoi d'alerte : Système > Général > E-mail > Envoyer un e-mail test.
    ```bash
-   sudo midclt call mail.send '{"subject":"Test","text":"Test d'alerte","to":["ADRESSE_MAIL"]}'
+   sudo midclt call mail.send '{"subject":"Test","text":"Test alerte","to":["ADRESSE_MAIL"]}'
    ```
    👉 Explication : ADRESSE_MAIL est la boîte de l'équipe.
 

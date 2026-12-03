@@ -20,7 +20,7 @@ Publier l'interface Observium en HTTPS, limitée au réseau d'administration.
    👉 Explication : le fichier est créé avec le contenu suivant.
 
 2. Y placer ce VirtualHost :
-   ```bash
+   ```text
    <VirtualHost *:443>
        ServerName observium.mgmt.example
        DocumentRoot /opt/observium/html

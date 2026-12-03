@@ -52,6 +52,7 @@ class Page:
     content: str
     source: str
     timestamp: str
+    source_front_matter: str = ""
 
 
 def slug(value: str) -> str:
@@ -213,11 +214,10 @@ def source_pages() -> tuple[list[Page], list[str]]:
             if not is_markdown(path, text):
                 skipped.append(str(path.relative_to(ROOT)))
                 continue
-            if FRONT_MATTER.match(text):
-                raise ValueError(
-                    f"Front matter deja present dans {path.relative_to(ROOT)}; "
-                    "conversion interrompue pour eviter un double en-tete."
-                )
+            front_matter = FRONT_MATTER.match(text)
+            source_front_matter = front_matter.group(0) if front_matter else ""
+            if front_matter:
+                text = text[front_matter.end():]
 
             stem = path.name[:-3] if path.name.lower().endswith(".md") else path.name
             route_parts = [slug(directory)] + [slug(part) for part in relative.parts[:-1]] + [slug(stem)]
@@ -233,6 +233,7 @@ def source_pages() -> tuple[list[Page], list[str]]:
                     timestamp=datetime.fromtimestamp(
                         path.stat().st_mtime, timezone.utc
                     ).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                    source_front_matter=source_front_matter,
                 )
             )
     return disambiguate_titles(pages), skipped
@@ -574,7 +575,9 @@ def main() -> int:
             if not args.dry_run:
                 for before, after in zip(source, linked):
                     if before.content != after.content:
-                        (ROOT / after.source).write_text(after.content, encoding="utf-8", newline="\n")
+                        (ROOT / after.source).write_text(
+                            after.source_front_matter + after.content, encoding="utf-8", newline="\n"
+                        )
             source = linked
             print(f"Liens glossaire ecrits dans les sources : {count}")
         source, links_rewritten = rewrite_internal_links(source)

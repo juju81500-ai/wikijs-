@@ -21,7 +21,7 @@ Donner des droits d'administration précis sans partager root.
    👉 Explication : `visudo` vérifie la syntaxe avant d'enregistrer.
 
 2. Ajouter la règle (remplacer `ADMIN1`) :
-   ```bash
+   ```text
    ADMIN1 ALL=(root) /usr/sbin/qm, /usr/sbin/pct, /usr/bin/pvesh
    ```
    👉 Explication : limite le compte aux commandes Proxmox nécessaires.

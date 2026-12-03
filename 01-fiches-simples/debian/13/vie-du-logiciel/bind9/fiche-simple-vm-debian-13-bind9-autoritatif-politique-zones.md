@@ -20,7 +20,7 @@ Configurer [[Glossary:BIND]] en autoritatif strict et déclarer la zone directe 
    👉 Explication : on ouvre le fichier d'options pour y placer l'[[Glossary:ACL]] et les options ci-dessous.
 
 2. Ajouter l'ACL et ajuster le bloc `options` (adresses d'exemple à remplacer par les vôtres) :
-   ```bash
+   ```text
    acl clients_dns {
        127.0.0.1;
        192.0.2.0/24;
@@ -47,7 +47,7 @@ Configurer [[Glossary:BIND]] en autoritatif strict et déclarer la zone directe 
    👉 Explication : on ouvre le fichier des zones locales.
 
 4. Contenu à ajouter :
-   ```bash
+   ```text
    zone "lab.example.test" {
        type primary;
        file "/etc/bind/db.lab.example.test";
@@ -73,7 +73,7 @@ Configurer [[Glossary:BIND]] en autoritatif strict et déclarer la zone directe 
    👉 Explication : puis y placer le contenu suivant.
 
 6. Contenu de la zone directe :
-   ```bash
+   ```text
    $TTL 3600
    @ IN SOA ns1.lab.example.test. hostmaster.lab.example.test. (
        2026102701 ; serial: incrémenter à chaque modification
@@ -95,7 +95,7 @@ Configurer [[Glossary:BIND]] en autoritatif strict et déclarer la zone directe 
    👉 Explication : puis y placer le contenu suivant.
 
 8. Contenu de la zone inverse :
-   ```bash
+   ```text
    $TTL 3600
    @ IN SOA ns1.lab.example.test. hostmaster.lab.example.test. (
        2026102701

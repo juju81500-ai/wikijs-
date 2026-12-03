@@ -139,6 +139,7 @@ Cette configuration écoute en [[Glossary:HTTP]] uniquement pour le contrôle in
 ```bash
 sudo nginx -t
 sudo systemctl restart php8.5-fpm nginx
+```
 
 Ne pas ouvrir le port HTTP public avant de configurer HTTPS via le mécanisme de certificat approuvé. Restreindre l'administration au réseau de gestion ou au reverse proxy.
 

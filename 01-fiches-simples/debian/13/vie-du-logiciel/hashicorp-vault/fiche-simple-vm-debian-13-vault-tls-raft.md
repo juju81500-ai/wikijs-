@@ -29,7 +29,7 @@ Chiffrer l'[[Glossary:API]] et le cluster et configurer le stockage Raft persist
    👉 Explication : la copie permet le retour arrière.
 
 3. Y mettre (noms et chemins d'exemple à remplacer, `node_id` unique par nœud) :
-   ```bash
+   ```hcl
    ui = false
    api_addr = "https://vault1.example.invalid:8200"
    cluster_addr = "https://vault1.example.invalid:8201"

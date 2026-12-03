@@ -27,6 +27,8 @@ L'outil [`pack-master.py`](../tools/pack-master/readme.md) contrôle les fiches 
 
 Les arbres `export/` sont facultatifs et ne sont pas suivis dans ce flux. Après une modification documentaire, lancer `python3 tools/pack-master/pack-master.py check`.
 
+Les contrôles `--check` nécessitent des arbres déjà générés. Pour créer l'arbre manuel et son manifeste dans un dossier vide, lancer `python3 00-administration/02-operations-wikijs/prepare-wikijs-import.py --manual` ; utiliser `--output` pour choisir un autre dossier. Le mode standard se génère de la même façon sans `--manual`. Ne pas utiliser `--refresh` sur un dossier contenant des fichiers à conserver : il supprime les pages Markdown devenues obsolètes dans cet arbre.
+
 ## Conventions de nommage
 
 - Dossiers de ce répertoire : `NN-Nom-Par-Role`, préfixe numérique à deux chiffres, `90-` réservé aux archives.
