@@ -2,6 +2,10 @@
 
 Ce parcours propose, pour chaque action, trois fiches distinctes : graphique, ligne de commande et mixte. Les exemples sont à adapter au laboratoire ; certains sujets larges sont abordés par un cas pratique ciblé, précisé dans la fiche.
 
+**Pour commencer avec les GPO :** suivre d'abord la [fiche graphique expliquée pas à pas](module-01-active-directory/05-gpo-graphique.md), puis la [fiche PowerShell avec bloc à copier et adapter](module-01-active-directory/05-gpo-powershell.md).
+
+**Commandes PowerShell :** les fiches contiennent des exemples, mais ne sont pas toutes des scripts autonomes prêts à exécuter. Lire les prérequis, remplacer les variables et exécuter les blocs dans l'ordre et sur la machine indiquée. Certaines procédures exigent des étapes manuelles ou des éléments non fournis : par exemple le fichier de réponses pour l'installation de Windows, la préparation IIS/PHP/SQL pour GLPI et la configuration des langues et de la GPO client pour WSUS. Tester uniquement en laboratoire avant tout usage réel.
+
 ## Module 1 — Installer et configurer un domaine Active Directory
 
 | Action | Graphique | PowerShell | Mixte |

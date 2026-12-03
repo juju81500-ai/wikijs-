@@ -10,20 +10,10 @@ Bloquer les stockages amovibles sur les ordinateurs de l'OU de test `Postes`, so
 
 ## Étapes
 
-1. **PowerShell** :
-
-   ```powershell
-   $Gpo = "GPO-Lab-USB"
-   $OU = "OU=Postes,OU=Lab,DC=ad,DC=example,DC=com"
-   $Cle = "HKLM\Software\Policies\Microsoft\Windows\RemovableStorageDevices"
-   New-GPO -Name $Gpo
-   Set-GPRegistryValue -Name $Gpo -Key $Cle -ValueName "Deny_All" -Type DWord -Value 1
-   New-GPLink -Name $Gpo -Target $OU
-   ```
-   👉 Explication : adapter le DN et limiter l'OU aux ordinateurs de laboratoire.
+1. **PowerShell** : suivre les prérequis, adapter les variables et copier le bloc complet de la [fiche PowerShell](05-gpo-powershell.md). Vérifier la liste de tous les ordinateurs ciblés avant de confirmer. Le bloc évite de créer une GPO du même nom et interrompt l'exécution en cas d'erreur.
 
 2. **Graphique** : dans **Gestion de stratégie de groupe**, vérifier la liaison à l'OU et le paramètre **Configuration ordinateur → Stratégies → Modèles d'administration → Système → Accès au stockage amovible → Toutes les classes de stockage amovible : refuser tout accès**.
-3. Sur un poste ciblé, lancer `gpupdate /force` et `gpresult /r`, puis tester un support de laboratoire après redémarrage si nécessaire.
+3. Sur un poste ciblé, ouvrir une invite de commandes en administrateur, lancer `gpupdate /force` et `gpresult /r /scope computer`, puis tester un support sans données importantes après redémarrage si nécessaire.
 
 ## Validation et retour arrière
 
