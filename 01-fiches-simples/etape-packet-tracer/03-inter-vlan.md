@@ -1,57 +1,52 @@
 # Packet Tracer — Routage inter-VLAN (router on a stick)
 
-- **Environnement** : Cisco Packet Tracer, 1 routeur, 1 commutateur, simulation
+- **Environnement** : Cisco Packet Tracer, routeur + commutateur
 - **Catégorie** : réseau / routage
 - **Tags** : `packet-tracer`, `cisco`, `inter-vlan`, `dot1q`
 
 ## Objectif et variables
 
-Faire communiquer les VLAN 10 et 20 de la [fiche VLAN](02-vlan-trunk.md) via un seul lien du routeur.
+Faire communiquer des VLAN ([fiche VLAN](02-vlan-trunk.md)) avec un seul lien routeur.
 
-| Variable | Valeur d'exemple |
+| Variable | Rôle |
 |---|---|
-| Interface routeur | `GigabitEthernet0/0` |
-| VLAN 10 : passerelle | `192.0.2.1/26` (réseau 192.0.2.0/26) |
-| VLAN 20 : passerelle | `192.0.2.65/26` (réseau 192.0.2.64/26) |
-| Port commutateur vers routeur | `GigabitEthernet0/2` en trunk |
-
-PC1 : 192.0.2.10, passerelle 192.0.2.1 ; PC2 : 192.0.2.70, passerelle 192.0.2.65 (masque 255.255.255.192).
+| `<INT_ROUTEUR>` | interface physique (ex. `GigabitEthernet0/0`) |
+| `<VLAN_A>` / `<VLAN_B>` | numéros de VLAN |
+| `<IP_GW_A>` / `<IP_GW_B>` | passerelles (adresse du routeur dans chaque VLAN) |
+| `<MASQUE_A>` / `<MASQUE_B>` | masques |
+| `<PORT_VERS_ROUTEUR>` | port du commutateur, en trunk |
 
 ## Étapes
 
 ### Méthode 1 — Graphique
-
-Sur le routeur, **Config > INTERFACE** n'offre pas les sous-interfaces : utiliser la méthode 2 pour le routeur. Sur le commutateur, mettre le port vers le routeur en **Trunk** (Config > INTERFACE). Sur chaque PC : **Desktop > IP Configuration** (adresse, masque, passerelle).
+Commutateur : port vers le routeur en **Trunk**. PC : **Desktop > IP Configuration** (adresse, masque, passerelle = `<IP_GW_x>`). Les sous-interfaces se font en CLI.
 
 ### Méthode 2 — Ligne de commande
-
 Routeur :
 ```
 enable
 configure terminal
-interface GigabitEthernet0/0
+interface <INT_ROUTEUR>
  no shutdown
-interface GigabitEthernet0/0.10
- encapsulation dot1Q 10
- ip address 192.0.2.1 255.255.255.192
-interface GigabitEthernet0/0.20
- encapsulation dot1Q 20
- ip address 192.0.2.65 255.255.255.192
+interface <INT_ROUTEUR>.<VLAN_A>
+ encapsulation dot1Q <VLAN_A>
+ ip address <IP_GW_A> <MASQUE_A>
+interface <INT_ROUTEUR>.<VLAN_B>
+ encapsulation dot1Q <VLAN_B>
+ ip address <IP_GW_B> <MASQUE_B>
 end
 write memory
 ```
 Commutateur :
 ```
 configure terminal
-interface GigabitEthernet0/2
+interface <PORT_VERS_ROUTEUR>
  switchport mode trunk
 end
 ```
-👉 Chaque sous-interface porte la passerelle d'un VLAN ; l'interface physique reste sans adresse.
 
 ### Méthode 3 — Mixte
-
-Câbler et régler les adresses des PC en graphique, coller les blocs CLI sur routeur et commutateur.
+Adresses des PC en graphique, routeur et commutateur en CLI.
 
 ## Validation et retour arrière
 
@@ -59,10 +54,9 @@ Câbler et régler les adresses des PC en graphique, coller les blocs CLI sur ro
 show ip interface brief
 show ip route
 ```
-Attendu : sous-interfaces `up/up`, deux routes `C` connectées. Depuis PC1 : `ping 192.0.2.70` doit réussir (le premier paquet peut être perdu : ARP).
-
-Retour arrière : `no interface GigabitEthernet0/0.10` et `.20`.
+Attendu : sous-interfaces `up/up`, routes `C`. Ping entre PC de VLAN différents.
+Retour arrière : `no interface <INT_ROUTEUR>.<VLAN_A>`.
 
 ## Référence(s)
 
-- [Cisco Packet Tracer — documentation et cours](https://www.netacad.com/resources/lab-downloads)
+- [Cisco Packet Tracer — ressources](https://www.netacad.com/resources/lab-downloads)
