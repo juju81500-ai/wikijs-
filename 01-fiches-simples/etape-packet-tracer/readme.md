@@ -39,6 +39,7 @@ Chaque fiche contient : un tableau de **variables** (`<VARIABLE>` à remplacer p
 | 26 | [IoT et programmation](26-iot-programmation.md) |
 | 27 | [Sauvegarde et TFTP](27-sauvegarde-tftp.md) |
 | 28 | [Simulation et dépannage](28-simulation-depannage.md) |
+| 29 | [Abréviations et sigles](29-abreviations.md) |
 
 ## Notes
 
