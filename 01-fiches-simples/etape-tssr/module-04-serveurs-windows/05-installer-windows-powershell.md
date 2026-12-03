@@ -43,7 +43,25 @@ Le fichier de réponses est spécifique à l'environnement et n'est pas fourni i
 
 ## Validation et retour arrière
 
-Contrôler `Get-ComputerInfo`, `Get-NetIPConfiguration` et la résolution du domaine. Traiter les fichiers de réponses mis en cache selon la documentation et la politique de sécurité. Une réinstallation est destructive ; ne pas utiliser cette procédure sur des données de production.
+Après installation et redémarrage, copier séparément sur le serveur :
+
+```powershell
+& {
+    $NomAttendu = "FS01"
+    $DomaineDns = "ad.example.com"
+
+    Get-ComputerInfo -Property WindowsProductName, WindowsVersion, OsArchitecture -ErrorAction Stop | Format-List
+    Get-NetIPConfiguration -ErrorAction Stop | Format-List
+    Resolve-DnsName -Name $DomaineDns -ErrorAction Stop | Format-Table
+    if ($env:COMPUTERNAME -eq $NomAttendu) {
+        Write-Host "OK : nom du serveur conforme. Comparer les paramètres réseau affichés au plan."
+    } else {
+        Write-Warning "Nom du serveur différent de celui attendu."
+    }
+}
+```
+
+Vérifier manuellement l'édition et les adresses affichées. Traiter les fichiers de réponses mis en cache selon la documentation et la politique de sécurité. Une réinstallation est destructive ; ne pas utiliser cette procédure sur des données de production.
 
 ## Référence
 

@@ -35,15 +35,49 @@ foreach ($Ligne in $Lignes) {
 👉 Explication : relever les anciennes valeurs et examiner la simulation ; `-WhatIf` ne modifie rien. Après validation de chaque compte et valeur :
 
 ```powershell
-foreach ($Ligne in $Lignes) {
-  Set-ADUser -Identity $Ligne.SamAccountName -Department $Ligne.Department -ErrorAction Stop
+& {
+    $Fichier = "C:\Lab\utilisateurs.csv"
+    Import-Module ActiveDirectory -ErrorAction Stop
+    $Lignes = @(Import-Csv -Path $Fichier -Encoding UTF8 -ErrorAction Stop)
+    if ($Lignes.Count -eq 0 -or @($Lignes | Where-Object { -not $_.SamAccountName -or -not $_.Department }).Count -gt 0) {
+        throw "CSV vide ou champs SamAccountName / Department manquants."
+    }
+    $Lignes | Format-Table SamAccountName, Department | Out-Host
+    if ((Read-Host "Simulation et anciennes valeurs vérifiées ? Saisir OUI") -cne "OUI") { throw "Modification annulée." }
+    foreach ($Ligne in $Lignes) {
+        Set-ADUser -Identity $Ligne.SamAccountName -Department $Ligne.Department -ErrorAction Stop
+    }
 }
 ```
 👉 Explication : la modification est appliquée ligne par ligne ; une erreur peut laisser des lignes précédentes déjà modifiées. Ne pas utiliser un CSV non vérifié.
 
 ## Validation et retour arrière
 
-Relancer les lectures `Get-ADUser` et comparer au CSV. Restaurer les valeurs individuelles relevées avant l'opération avec `Set-ADUser -Department` ; si une valeur était vide, utiliser `Set-ADUser -Clear department`.
+Copier séparément le bloc ci-dessous en adaptant le chemin du même CSV :
+
+```powershell
+& {
+    $Fichier = "C:\Lab\utilisateurs.csv"
+    Import-Module ActiveDirectory -ErrorAction Stop
+    $Lignes = @(Import-Csv -Path $Fichier -Encoding UTF8 -ErrorAction Stop)
+    if ($Lignes.Count -eq 0 -or @($Lignes | Where-Object { -not $_.SamAccountName -or -not $_.Department }).Count -gt 0) {
+        throw "CSV vide ou champs SamAccountName / Department manquants."
+    }
+    $Erreurs = 0
+    foreach ($Ligne in $Lignes) {
+        $Compte = Get-ADUser -Identity $Ligne.SamAccountName -Properties Department -ErrorAction Stop
+        if ($Compte.Department -eq $Ligne.Department) {
+            Write-Host "OK : $($Ligne.SamAccountName) = $($Ligne.Department)"
+        } else {
+            Write-Warning "$($Ligne.SamAccountName) : valeur trouvée $($Compte.Department), attendue $($Ligne.Department)"
+            $Erreurs++
+        }
+    }
+    Write-Host "Comptes différents du CSV : $Erreurs"
+}
+```
+
+Restaurer les valeurs individuelles relevées avant l'opération avec `Set-ADUser -Department` ; si une valeur était vide, utiliser `Set-ADUser -Clear department`.
 
 ## Référence
 

@@ -48,6 +48,30 @@ Sur le **serveur de laboratoire**, copier le bloc ci-dessous dans le Bloc-notes 
 
 ## Validation et retour arrière
 
+Sur le **serveur de laboratoire**, copier séparément ce contrôle après avoir adapté les trois mêmes variables :
+
+```powershell
+& {
+    $Domaine = "ad.example.com"
+    $Serveur = "DC01.ad.example.com"
+    $OU = "OU=Postes,OU=Lab,DC=ad,DC=example,DC=com"
+    $Gpo = "GPO-Lab-USB"
+    $Cle = "HKLM\Software\Policies\Microsoft\Windows\RemovableStorageDevices"
+
+    Import-Module GroupPolicy -ErrorAction Stop
+    $Reglage = Get-GPRegistryValue -Name $Gpo -Domain $Domaine -Server $Serveur -Key $Cle -ValueName "Deny_All" -ErrorAction Stop
+    $Liaisons = (Get-GPInheritance -Target $OU -Domain $Domaine -Server $Serveur -ErrorAction Stop).GpoLinks
+    $Liaison = @($Liaisons | Where-Object { $_.DisplayName -eq $Gpo -and $_.Enabled -eq $true })
+    if ($Reglage.Value -eq 1 -and $Liaison.Count -eq 1) {
+        Write-Host "OK : réglage présent et liaison activée sur cette OU."
+    } else {
+        Write-Warning "Réglage ou liaison inattendu : examiner la console GPMC."
+    }
+}
+```
+
+Ce contrôle ne prouve pas que le poste reçoit la GPO : la vérification suivante est nécessaire.
+
 Sur le **poste de test**, ouvrir une invite de commandes en administrateur :
 
 ```cmd

@@ -4,7 +4,9 @@ Ce parcours propose, pour chaque action, trois fiches distinctes : graphique, li
 
 **Pour commencer avec les GPO :** suivre d'abord la [fiche graphique expliquée pas à pas](module-01-active-directory/05-gpo-graphique.md), puis la [fiche PowerShell avec bloc à copier et adapter](module-01-active-directory/05-gpo-powershell.md).
 
-**Commandes PowerShell :** les fiches contiennent des exemples, mais ne sont pas toutes des scripts autonomes prêts à exécuter. Lire les prérequis, remplacer les variables et exécuter les blocs dans l'ordre et sur la machine indiquée. Certaines procédures exigent des étapes manuelles ou des éléments non fournis : par exemple le fichier de réponses pour l'installation de Windows, la préparation IIS/PHP/SQL pour GLPI et la configuration des langues et de la GPO client pour WSUS. Tester uniquement en laboratoire avant tout usage réel.
+**Commandes PowerShell :** les fiches de création et de configuration indiquent les variables et un contrôle séparé, mais tous les blocs ne sont pas autonomes : certains nécessitent la préparation ou les étapes précédentes. Pour utiliser un bloc : copier dans le Bloc-notes, adapter ses variables, puis coller dans PowerShell sur la machine indiquée. Lire les prérequis et exécuter les blocs dans l'ordre. Un contrôle peut exiger une comparaison manuelle ou un test sur un poste : un résultat partiel ne prouve pas à lui seul que tout fonctionne.
+
+Certaines procédures comportent plusieurs étapes, des redémarrages ou des éléments non fournis : par exemple le fichier de réponses pour l'installation de Windows, la préparation IIS/PHP/SQL pour GLPI et la configuration des langues et de la GPO client pour WSUS. Les fiches de consultation et diagnostic n'ont pas toujours d'objet à créer. Tester uniquement en laboratoire avant tout usage réel.
 
 ## Module 1 — Installer et configurer un domaine Active Directory
 

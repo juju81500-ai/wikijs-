@@ -8,28 +8,49 @@
 
 Créer puis supprimer un point de contrôle de `VM-Lab` nommé `Avant-test`. Adapter les variables et vérifier que le nom est unique pour cette VM. Un point de contrôle ne remplace pas une sauvegarde.
 
-```powershell
-$VM = "VM-Lab"
-$Point = "Avant-test"
-```
-👉 Explication : vérifier espace disque et cohérence applicative avant l'opération.
+Adapter les variables dans les blocs. Vérifier espace disque et cohérence applicative avant l'opération.
 
 ## Étapes
 
 ```powershell
-Checkpoint-VM -Name $VM -SnapshotName $Point
-Get-VMSnapshot -VMName $VM -Name $Point
+& {
+    $VM = "VM-Lab"
+    $Point = "Avant-test"
+
+    $Existants = @(Get-VMSnapshot -VMName $VM -ErrorAction Stop | Where-Object { $_.Name -eq $Point })
+    if ($Existants.Count -ne 0) { throw "Un point porte déjà ce nom ; choisir un nom unique." }
+    Checkpoint-VM -Name $VM -SnapshotName $Point -ErrorAction Stop
+}
 ```
-👉 Explication : créer puis vérifier le point. Après le test, le supprimer sans rétablir l'état antérieur :
+👉 Créer le point, puis exécuter le bloc de vérification ci-dessous. Après le test seulement, le supprimer sans rétablir l'état antérieur :
 
 ```powershell
+$VM = "VM-Lab"
+$Point = "Avant-test"
 Get-VMSnapshot -VMName $VM -Name $Point | Remove-VMSnapshot
 ```
 👉 Explication : la suppression déclenche une fusion ; attendre sa fin.
 
 ## Validation et retour arrière
 
-Vérifier les points restants, l'état de la VM et l'espace disponible. Restaurer un point est une autre opération qui peut supprimer les changements ultérieurs ; ne l'effectuer qu'après décision et sauvegarde.
+Copier séparément sur l'hôte, après la création :
+
+```powershell
+& {
+    $VM = "VM-Lab"
+    $Point = "Avant-test"
+
+    $Points = @(Get-VMSnapshot -VMName $VM -ErrorAction Stop | Where-Object { $_.Name -eq $Point })
+    $Points | Format-Table VMName, Name, CreationTime
+    if ($Points.Count -eq 1) {
+        Write-Host "OK : un point de contrôle de ce nom existe."
+    } else {
+        Write-Warning "Point absent ou nom non unique."
+    }
+}
+```
+
+Le contrôle ne démontre pas qu'une restauration fonctionnerait. Après suppression, vérifier les points restants, l'état de la VM, la fin de la fusion et l'espace disponible. Restaurer un point est une autre opération qui peut supprimer les changements ultérieurs ; ne l'effectuer qu'après décision et sauvegarde.
 
 ## Référence
 

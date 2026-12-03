@@ -49,7 +49,28 @@ $OU = "OU=Lab,DC=ad,DC=example,DC=com"
 
 ## Validation et retour arrière
 
-Sur le client, contrôler `ipconfig /all`, `nltest /dsgetdc:ad.example.com`, l'ouverture de session et le partage avec un compte autorisé puis non autorisé. Vérifier également l'état DNS et le bail DHCP. Défaire uniquement les objets de laboratoire après contrôle des dépendances ; prévoir des sauvegardes restaurables.
+Sur le **client**, copier séparément ce contrôle après adaptation :
+
+```powershell
+& {
+    $Domaine = "ad.example.com"
+    $Partage = "\\FS01.ad.example.com\Lab"
+
+    $Ordinateur = Get-CimInstance Win32_ComputerSystem -ErrorAction Stop
+    $Ordinateur | Select-Object Name, Domain, PartOfDomain | Format-List
+    Resolve-DnsName -Name "_ldap._tcp.dc._msdcs.$Domaine" -Type SRV -ErrorAction Stop | Format-Table
+    ipconfig /all
+    nltest "/dsgetdc:$Domaine"
+    if ($LASTEXITCODE -ne 0) { throw "Découverte du contrôleur en échec." }
+    if ($Ordinateur.PartOfDomain -and $Ordinateur.Domain -eq $Domaine -and (Test-Path -LiteralPath $Partage)) {
+        Write-Host "OK : domaine attendu, découverte AD et accès au partage avec ce compte."
+    } else {
+        Write-Warning "Domaine ou accès au partage inattendu avec ce compte."
+    }
+}
+```
+
+Comparer l'adresse et les options DHCP affichées au plan de laboratoire. Tester également une ouverture de session et l'accès au partage avec un compte autorisé puis non autorisé : un seul test d'accès ne prouve pas la sécurité. Défaire uniquement les objets de laboratoire après contrôle des dépendances ; prévoir des sauvegardes restaurables.
 
 ## Référence
 

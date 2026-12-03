@@ -8,34 +8,56 @@
 
 Créer une zone directe intégrée à AD et un enregistrement A. Remplacer les exemples et choisir une adresse de test réelle. Un compte autorisé à administrer DNS est requis.
 
-```powershell
-$DnsServer = "DC01.ad.example.com"
-$Zone = "lab.ad.example.com"
-$Nom = "srv-test"
-$Adresse = "192.0.2.20"
-```
-👉 Explication : les valeurs correspondent au [laboratoire](../readme.md#laboratoire-commun) et sont à adapter.
+Les valeurs correspondent au [laboratoire](../readme.md#laboratoire-commun) et doivent être adaptées dans les deux blocs.
 
 ## Étapes
 
 ```powershell
-Add-DnsServerPrimaryZone -ComputerName $DnsServer -Name $Zone -ReplicationScope Domain -DynamicUpdate Secure
-Add-DnsServerResourceRecordA -ComputerName $DnsServer -ZoneName $Zone -Name $Nom -IPv4Address $Adresse
+& {
+    $DnsServer = "DC01.ad.example.com"
+    $Zone = "lab.ad.example.com"
+    $Nom = "srv-test"
+    $Adresse = "192.0.2.20"
+
+    Add-DnsServerPrimaryZone -ComputerName $DnsServer -Name $Zone -ReplicationScope Domain -DynamicUpdate Secure -ErrorAction Stop
+    Add-DnsServerResourceRecordA -ComputerName $DnsServer -ZoneName $Zone -Name $Nom -IPv4Address $Adresse -ErrorAction Stop
+}
 ```
-👉 Explication : la zone est intégrée à AD, répliquée aux serveurs DNS du domaine et accepte les mises à jour dynamiques sécurisées. Aucun PTR n'est créé.
+👉 La zone est intégrée à AD et accepte les mises à jour dynamiques sécurisées. Aucun PTR n'est créé. Si la seconde commande échoue, la zone peut déjà exister : la contrôler avant de recommencer.
 
 ## Validation et retour arrière
 
 ```powershell
-Get-DnsServerZone -ComputerName $DnsServer -Name $Zone
-Get-DnsServerResourceRecord -ComputerName $DnsServer -ZoneName $Zone -Name $Nom -RRType A
-Resolve-DnsName -Server $DnsServer -Name "$Nom.$Zone" -Type A
+& {
+    $DnsServer = "DC01.ad.example.com"
+    $Zone = "lab.ad.example.com"
+    $Nom = "srv-test"
+    $Adresse = "192.0.2.20"
+
+    $ZoneTrouvee = Get-DnsServerZone -ComputerName $DnsServer -Name $Zone -ErrorAction Stop
+    $Enregistrements = @(Get-DnsServerResourceRecord -ComputerName $DnsServer -ZoneName $Zone -Name $Nom -RRType A -ErrorAction Stop)
+    $Reponses = @(Resolve-DnsName -Server $DnsServer -Name "$Nom.$Zone" -Type A -ErrorAction Stop)
+    $ZoneTrouvee | Format-List ZoneName, IsDsIntegrated, DynamicUpdate
+    $Enregistrements | Format-Table HostName, RecordType, RecordData
+    $Reponses | Format-Table Name, Type, IPAddress
+    if ($ZoneTrouvee.IsDsIntegrated -and $ZoneTrouvee.DynamicUpdate -eq "Secure" -and
+        ($Enregistrements.RecordData.IPv4Address.IPAddressToString -contains $Adresse) -and
+        ($Reponses.IPAddress -contains $Adresse)) {
+        Write-Host "OK : zone AD, enregistrement et résolution correspondent."
+    } else {
+        Write-Warning "Un résultat diffère des valeurs attendues ; examiner les détails."
+    }
+}
 ```
 👉 Explication : vérifier que les résultats correspondent à l'enregistrement et au serveur attendus.
 
 Dans le laboratoire uniquement, après vérification des dépendances, retirer l'hôte puis la zone :
 
 ```powershell
+$DnsServer = "DC01.ad.example.com"
+$Zone = "lab.ad.example.com"
+$Nom = "srv-test"
+$Adresse = "192.0.2.20"
 Remove-DnsServerResourceRecord -ComputerName $DnsServer -ZoneName $Zone -RRType A -Name $Nom -RecordData $Adresse
 Remove-DnsServerZone -ComputerName $DnsServer -Name $Zone
 ```

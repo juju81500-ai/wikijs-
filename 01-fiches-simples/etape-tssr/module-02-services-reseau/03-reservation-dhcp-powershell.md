@@ -8,23 +8,45 @@
 
 Réserver une adresse libre de l'étendue à un client identifié. Adapter ces variables :
 
-```powershell
-$Serveur = "DHCP01.ad.example.com"
-$Reseau = "192.0.2.0"
-$Adresse = "192.0.2.120"
-$ClientId = "00-11-22-33-44-55"
-$Nom = "client-test"
-```
-👉 Explication : utiliser l'identifiant DHCPv4 effectivement transmis par le client ; il n'est pas toujours sa MAC. Vérifier que l'adresse est libre et appartient à l'étendue.
+Utiliser l'identifiant DHCPv4 effectivement transmis par le client ; il n'est pas toujours sa MAC. Vérifier que l'adresse est libre et appartient à l'étendue. Adapter les variables dans les deux blocs.
 
 ## Étapes
 
 ```powershell
-Get-DhcpServerv4Lease -ComputerName $Serveur -ScopeId $Reseau
-Add-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse -ClientId $ClientId -Name $Nom
-Get-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse
+& {
+    $Serveur = "DHCP01.ad.example.com"
+    $Reseau = "192.0.2.0"
+    $Adresse = "192.0.2.120"
+    $ClientId = "00-11-22-33-44-55"
+    $Nom = "client-test"
+
+    Get-DhcpServerv4Lease -ComputerName $Serveur -ScopeId $Reseau -ErrorAction Stop | Format-Table IPAddress, ClientId, AddressState | Out-Host
+    if ((Read-Host "Adresse libre et identifiant client vérifiés ? Saisir OUI") -cne "OUI") { throw "Réservation annulée." }
+    Add-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse -ClientId $ClientId -Name $Nom -ErrorAction Stop
+}
 ```
-👉 Explication : relever le `ClientId` réellement observé, créer la réservation et la contrôler.
+👉 Le bloc affiche les baux et demande confirmation. Consulter aussi les réservations existantes et vérifier les adresses utilisées hors DHCP avant de confirmer.
+
+## Validation et retour arrière
+
+Sur le **serveur DHCP**, copier séparément :
+
+```powershell
+& {
+    $Serveur = "DHCP01.ad.example.com"
+    $Reseau = "192.0.2.0"
+    $Adresse = "192.0.2.120"
+    $ClientId = "00-11-22-33-44-55"
+
+    $Reservation = Get-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse -ErrorAction Stop
+    $Reservation | Format-List IPAddress, ClientId, Name
+    if ("$($Reservation.IPAddress)" -eq $Adresse -and $Reservation.ClientId -eq $ClientId) {
+        Write-Host "OK : réservation et identifiant trouvés. Tester ensuite le client."
+    } else {
+        Write-Warning "Réservation inattendue : examiner les détails."
+    }
+}
+```
 
 Sur le **client de test uniquement** :
 
@@ -35,11 +57,12 @@ ipconfig /all
 ```
 👉 Explication : le renouvellement coupe temporairement la connectivité ; ne pas l'exécuter sur un serveur administré à distance.
 
-## Validation et retour arrière
-
 L'adresse, le serveur DHCP et les options reçues doivent être corrects. Pour supprimer la réservation de test après contrôle :
 
 ```powershell
+$Serveur = "DHCP01.ad.example.com"
+$Reseau = "192.0.2.0"
+$Adresse = "192.0.2.120"
 Remove-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse
 ```
 👉 Explication : confirmer la suppression puis renouveler le bail du client.

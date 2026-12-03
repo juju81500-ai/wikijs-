@@ -8,26 +8,34 @@
 
 Autoriser uniquement la redirection du presse-papiers et désactiver les imprimantes sur la collection `Lab-RDS`. Adapter le broker et le nom de collection ; noter la configuration avant modification.
 
-```powershell
-$Broker = "RDS01.ad.example.com"
-$Collection = "Lab-RDS"
-```
-👉 Explication : la modification de la liste de redirections remplace les options actuellement autorisées de ce paramètre.
+Adapter les variables dans les deux blocs. La modification de la liste de redirections remplace les options actuellement autorisées de ce paramètre.
 
 ## Étapes
 
 ```powershell
-Get-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -Client
-Set-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -ClientDeviceRedirectionOptions Clipboard -ClientPrinterRedirected $false
+& {
+    $Broker = "RDS01.ad.example.com"
+    $Collection = "Lab-RDS"
+
+    Get-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -Client -ErrorAction Stop | Format-List | Out-Host
+    if ((Read-Host "Valeurs précédentes notées ? Saisir OUI") -cne "OUI") { throw "Modification annulée." }
+    Set-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -ClientDeviceRedirectionOptions Clipboard -ClientPrinterRedirected $false -ErrorAction Stop
+}
 ```
 👉 Explication : seul `Clipboard` est autorisé dans les options de périphériques ; les lecteurs ne sont donc pas inclus. Les GPO et le client peuvent restreindre davantage.
 
 ## Validation et retour arrière
 
 ```powershell
-Get-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -Client
+& {
+    $Broker = "RDS01.ad.example.com"
+    $Collection = "Lab-RDS"
+
+    Get-RDSessionCollectionConfiguration -ConnectionBroker $Broker -CollectionName $Collection -Client -ErrorAction Stop | Format-List
+    Write-Host "Comparer les redirections affichées : presse-papiers seul et imprimantes désactivées."
+}
 ```
-👉 Explication : vérifier la configuration et tester une nouvelle session autorisée. Réappliquer les options précédemment relevées en cas de retour arrière.
+👉 Le résultat est à comparer manuellement ; tester ensuite une nouvelle session autorisée. Réappliquer les options précédemment relevées en cas de retour arrière.
 
 ## Référence
 

@@ -11,16 +11,32 @@ Retirer la fonctionnalité `FS-SMB1` de l'hôte local. Avant modification, inven
 ## Étapes
 
 ```powershell
-Get-WindowsFeature FS-SMB1
-Uninstall-WindowsFeature -Name FS-SMB1
+& {
+    $Fonctionnalite = "FS-SMB1"
+
+    Get-WindowsFeature -Name $Fonctionnalite -ErrorAction Stop | Out-Host
+    if ((Read-Host "Dépendances et sauvegarde vérifiées ? Saisir OUI") -cne "OUI") { throw "Modification annulée." }
+    Uninstall-WindowsFeature -Name $Fonctionnalite -ErrorAction Stop
+}
 ```
 👉 Explication : retirer SMB 1.0 uniquement si aucune dépendance validée ne l'exige ; vérifier le résultat et redémarrer à la fenêtre prévue si demandé.
 
 ## Validation et retour arrière
 
 ```powershell
-Get-WindowsFeature FS-SMB1
-Get-SmbServerConfiguration | Select-Object EnableSMB1Protocol, EnableSMB2Protocol
+& {
+    $Fonctionnalite = "FS-SMB1"
+
+    $Role = Get-WindowsFeature -Name $Fonctionnalite -ErrorAction Stop
+    $Smb = Get-SmbServerConfiguration -ErrorAction Stop
+    $Role | Format-List Name, InstallState
+    $Smb | Select-Object EnableSMB1Protocol, EnableSMB2Protocol | Format-List
+    if (-not $Role.Installed -and -not $Smb.EnableSMB1Protocol -and $Smb.EnableSMB2Protocol) {
+        Write-Host "OK : fonctionnalité et protocole serveur SMB1 désactivés ; SMB2/3 actifs."
+    } else {
+        Write-Warning "État non conforme : vérifier si un redémarrage est nécessaire."
+    }
+}
 ```
 👉 Explication : vérifier le rôle et tester les clients SMB modernes. Si nécessaire, restaurer temporairement avec `Install-WindowsFeature FS-SMB1`, puis redémarrer selon le résultat et traiter la dépendance. Appliquer également correctifs, moindre privilège, pare-feu et audit selon une baseline testée.
 

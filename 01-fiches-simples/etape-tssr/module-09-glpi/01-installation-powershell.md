@@ -21,20 +21,51 @@ $HoteSql = "localhost"
 ## Étapes
 
 ```powershell
-Import-Module WebAdministration
-New-Website -Name $Site -PhysicalPath "$Glpi\public" -IPAddress "127.0.0.1" -Port 8088
-& $Php "$Glpi\bin\console" glpi:system:check_requirements
+& {
+    $Glpi = "D:\glpi"
+    $Php = "C:\PHP\php.exe"
+    $Site = "GLPI-Lab"
+
+    Import-Module WebAdministration -ErrorAction Stop
+    New-Website -Name $Site -PhysicalPath "$Glpi\public" -IPAddress "127.0.0.1" -Port 8088 -ErrorAction Stop
+    & $Php "$Glpi\bin\console" glpi:system:check_requirements
+    if ($LASTEXITCODE -ne 0) { throw "Contrôle des prérequis GLPI en échec ; lire les détails." }
+}
 ```
 👉 Explication : le site HTTP est limité à la boucle locale. Corriger tous les prérequis bloquants avant de poursuivre ; vérifier les ACL et le traitement PHP.
 
 ```powershell
+$Glpi = "D:\glpi"
+$Php = "C:\PHP\php.exe"
+$Base = "glpi_lab"
+$CompteSql = "glpi_user"
+$HoteSql = "localhost"
 & $Php "$Glpi\bin\console" db:install --db-host=$HoteSql --db-name=$Base --db-user=$CompteSql --db-password
+if ($LASTEXITCODE -ne 0) { throw "Installation de la base en échec ; lire les détails." }
 ```
 👉 Explication : saisir le mot de passe à l'invite et suivre les confirmations ; ne pas forcer une installation sur une base non vide. Vérifier le code de sortie et les droits des fichiers créés.
 
 ## Validation et retour arrière
 
-Sur la VM, vérifier `http://127.0.0.1:8088/`, les avertissements GLPI et les journaux IIS. Remplacer les identifiants par défaut avant usage. Pour un accès réseau, prévoir HTTPS, filtrage, sauvegardes et tâches automatiques. Désactiver le site avant tout retrait planifié.
+Sur la VM, copier séparément ce contrôle :
+
+```powershell
+& {
+    $Glpi = "D:\glpi"
+    $Php = "C:\PHP\php.exe"
+    $Site = "GLPI-Lab"
+    $Url = "http://127.0.0.1:8088/"
+
+    Import-Module WebAdministration -ErrorAction Stop
+    Get-Website -Name $Site -ErrorAction Stop | Format-List Name, State, PhysicalPath, Bindings
+    & $Php "$Glpi\bin\console" glpi:system:check_requirements
+    if ($LASTEXITCODE -ne 0) { throw "Contrôle des prérequis GLPI en échec ; lire les détails." }
+    $Reponse = Invoke-WebRequest -Uri $Url -UseBasicParsing -ErrorAction Stop
+    Write-Host "Réponse HTTP : $($Reponse.StatusCode). Vérifier l'installation et la connexion dans le navigateur."
+}
+```
+
+Vérifier aussi les avertissements GLPI et les journaux IIS. Une réponse HTTP ne garantit pas que la base et la connexion utilisateur fonctionnent. Remplacer les identifiants par défaut avant usage. Pour un accès réseau, prévoir HTTPS, filtrage, sauvegardes et tâches automatiques. Désactiver le site avant tout retrait planifié.
 
 ## Références
 

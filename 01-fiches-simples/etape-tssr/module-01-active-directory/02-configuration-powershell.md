@@ -12,32 +12,52 @@ L'ajout ne renomme pas le domaine et ne crée pas de zone DNS. L'affectation du 
 
 ## Étapes
 
-1. Voir les suffixes existants :
+Sur un serveur du laboratoire, ouvrir PowerShell en administrateur. Dans le bloc de création, adapter les deux variables, puis copier tout le bloc :
 
-   ```powershell
-   Import-Module ActiveDirectory
-   (Get-ADForest -Identity "ad.example.com").UPNSuffixes
-   ```
-   👉 Explication : une liste vide signifie qu'aucun suffixe supplémentaire n'est configuré.
+```powershell
+& {
+    $Foret = "ad.example.com"
+    $Suffixe = "identites.example.com"
 
-2. Ajouter le suffixe sans remplacer les autres :
-
-   ```powershell
-   Set-ADForest -Identity "ad.example.com" -UPNSuffixes @{Add="identites.example.com"}
-   ```
-   👉 Explication : l'opération modifie la configuration de la forêt, pas les comptes existants.
+    Import-Module ActiveDirectory -ErrorAction Stop
+    $Configuration = Get-ADForest -Identity $Foret -ErrorAction Stop
+    if ($Configuration.UPNSuffixes -contains $Suffixe) {
+        Write-Host "Ce suffixe existe déjà ; aucune modification."
+    } else {
+        Set-ADForest -Identity $Foret -UPNSuffixes @{Add=$Suffixe} -ErrorAction Stop
+        Write-Host "Suffixe ajouté. Exécuter le bloc de vérification."
+    }
+}
+```
+👉 Le suffixe est ajouté sans remplacer les autres ; les comptes existants ne sont pas modifiés.
 
 ## Validation et retour arrière
 
+Copier séparément ce bloc, avec les mêmes valeurs :
+
 ```powershell
-Get-ADForest -Identity "ad.example.com" | Select-Object Name, UPNSuffixes
+& {
+    $Foret = "ad.example.com"
+    $Suffixe = "identites.example.com"
+
+    Import-Module ActiveDirectory -ErrorAction Stop
+    $Configuration = Get-ADForest -Identity $Foret -ErrorAction Stop
+    $Configuration | Select-Object Name, UPNSuffixes | Format-List
+    if ($Configuration.UPNSuffixes -contains $Suffixe) {
+        Write-Host "OK : suffixe supplémentaire présent."
+    } else {
+        Write-Warning "Suffixe non trouvé ; vérifier la forêt et la réplication."
+    }
+}
 ```
-👉 Explication : vérifier que le suffixe apparaît dans la liste.
+👉 Ce contrôle vérifie la présence du suffixe, pas son affectation à un utilisateur.
 
 Pour retirer ce suffixe après avoir vérifié qu'aucun utilisateur ou application n'en dépend :
 
 ```powershell
-Set-ADForest -Identity "ad.example.com" -UPNSuffixes @{Remove="identites.example.com"}
+$Foret = "ad.example.com"
+$Suffixe = "identites.example.com"
+Set-ADForest -Identity $Foret -UPNSuffixes @{Remove=$Suffixe}
 ```
 👉 Explication : seul le suffixe indiqué est retiré.
 

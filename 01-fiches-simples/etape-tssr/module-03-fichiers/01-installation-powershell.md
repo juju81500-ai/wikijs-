@@ -11,18 +11,34 @@ Installer ou vérifier le rôle sur `FS01.ad.example.com`. Exécuter sur le serv
 ## Étapes
 
 ```powershell
-Get-WindowsFeature FS-FileServer
-Install-WindowsFeature FS-FileServer -IncludeManagementTools
+& {
+    $Role = "FS-FileServer"
+
+    Get-WindowsFeature -Name $Role -ErrorAction Stop | Out-Host
+    Install-WindowsFeature -Name $Role -IncludeManagementTools -ErrorAction Stop
+}
 ```
 👉 Explication : le rôle peut déjà être installé ; aucune création de partage n'est effectuée.
 
 ## Validation et retour arrière
 
 ```powershell
-Get-WindowsFeature FS-FileServer
-Get-Service LanmanServer
+& {
+    $Role = "FS-FileServer"
+    $Service = "LanmanServer"
+
+    $Fonctionnalite = Get-WindowsFeature -Name $Role -ErrorAction Stop
+    $EtatService = Get-Service -Name $Service -ErrorAction Stop
+    $Fonctionnalite | Format-Table Name, InstallState
+    $EtatService | Format-Table Name, Status
+    if ($Fonctionnalite.Installed -and $EtatService.Status -eq "Running") {
+        Write-Host "OK : rôle installé et service en cours d'exécution."
+    } else {
+        Write-Warning "Rôle absent ou service arrêté ; examiner les résultats."
+    }
+}
 ```
-👉 Explication : vérifier le rôle et le service serveur. Ne retirer le rôle qu'après contrôle des dépendances et planification ; cette fiche ne supprime pas de données.
+👉 Ce contrôle ne teste pas l'accès à un partage. Ne retirer le rôle qu'après contrôle des dépendances et planification ; cette fiche ne supprime pas de données.
 
 ## Référence
 

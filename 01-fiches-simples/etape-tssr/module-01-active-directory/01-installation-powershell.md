@@ -13,17 +13,25 @@ Installer AD DS et créer une nouvelle forêt avec DNS. Adapter le [plan du labo
 1. Vérifier le nom de la carte, puis renommer le serveur si nécessaire :
 
    ```powershell
+   $NomServeur = "DC01"
    Get-NetAdapter
-   Rename-Computer -NewName "DC01" -Restart
+   Rename-Computer -NewName $NomServeur -Restart
    ```
    👉 Explication : le renommage redémarre le serveur ; omettre la seconde commande si le nom est déjà correct.
 
 2. Après redémarrage, examiner la configuration. Les commandes suivantes supposent que `Ethernet` ne possède pas déjà une adresse statique ou une passerelle par défaut :
 
    ```powershell
-   Get-NetIPConfiguration
-   New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress "192.0.2.10" -PrefixLength 24 -DefaultGateway "192.0.2.1"
-   Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ServerAddresses "192.0.2.10"
+   & {
+       $Interface = "Ethernet"
+       $Adresse = "192.0.2.10"
+       $Prefixe = 24
+       $Passerelle = "192.0.2.1"
+       Get-NetIPConfiguration | Out-Host
+       if ((Read-Host "Interface et absence de configuration en conflit vérifiées ? Saisir OUI") -cne "OUI") { throw "Configuration annulée." }
+       New-NetIPAddress -InterfaceAlias $Interface -IPAddress $Adresse -PrefixLength $Prefixe -DefaultGateway $Passerelle -ErrorAction Stop
+       Set-DnsClientServerAddress -InterfaceAlias $Interface -ServerAddresses $Adresse -ErrorAction Stop
+   }
    ```
    👉 Explication : adapter les valeurs ; le premier contrôleur utilise son adresse pour son futur service DNS. Si une configuration existe déjà, l'examiner et l'adapter au lieu de créer un doublon.
 
@@ -37,15 +45,20 @@ Installer AD DS et créer une nouvelle forêt avec DNS. Adapter le [plan du labo
 4. Tester les prérequis, puis corriger toute erreur bloquante :
 
    ```powershell
-   Import-Module ADDSDeployment
-   Test-ADDSForestInstallation -DomainName "ad.example.com" -DomainNetbiosName "AD" -InstallDns
+   $Domaine = "ad.example.com"
+   $Netbios = "AD"
+   Import-Module ADDSDeployment -ErrorAction Stop
+   Test-ADDSForestInstallation -DomainName $Domaine -DomainNetbiosName $Netbios -InstallDns -ErrorAction Stop
    ```
    👉 Explication : le test demande le mot de passe DSRM et vérifie si la création de forêt est possible.
 
 5. Promouvoir le serveur :
 
    ```powershell
-   Install-ADDSForest -DomainName "ad.example.com" -DomainNetbiosName "AD" -InstallDns
+   $Domaine = "ad.example.com"
+   $Netbios = "AD"
+   Import-Module ADDSDeployment -ErrorAction Stop
+   Install-ADDSForest -DomainName $Domaine -DomainNetbiosName $Netbios -InstallDns -ErrorAction Stop
    ```
    👉 Explication : saisir le mot de passe DSRM à l'invite et confirmer. Le serveur redémarre à la fin.
 
@@ -54,12 +67,28 @@ Installer AD DS et créer une nouvelle forêt avec DNS. Adapter le [plan du labo
 Après redémarrage, se connecter comme administrateur du domaine :
 
 ```powershell
-Import-Module ActiveDirectory
-Get-ADDomain
-Get-ADForest
-Get-ADDomainController -Identity "DC01"
-Get-Service NTDS, DNS, Netlogon
-dcdiag /test:DNS /v
+& {
+    $Domaine = "ad.example.com"
+    $Controleur = "DC01"
+
+    Import-Module ActiveDirectory -ErrorAction Stop
+    $DomaineTrouve = Get-ADDomain -Identity $Domaine -ErrorAction Stop
+    $Foret = Get-ADForest -Identity $Domaine -ErrorAction Stop
+    $DC = Get-ADDomainController -Identity $Controleur -ErrorAction Stop
+    $Services = @(Get-Service NTDS, DNS, Netlogon -ErrorAction Stop)
+    $DomaineTrouve | Format-List DNSRoot
+    $Foret | Format-List Name
+    $DC | Format-List HostName, Domain
+    $Services | Format-Table Name, Status
+    if ($DomaineTrouve.DNSRoot -eq $Domaine -and $DC.Domain -eq $Domaine -and
+        @($Services | Where-Object { $_.Status -ne "Running" }).Count -eq 0) {
+        Write-Host "OK : domaine, contrôleur et services trouvés. Examiner le diagnostic DNS."
+    } else {
+        Write-Warning "Domaine, contrôleur ou services inattendus."
+    }
+    dcdiag /test:DNS /v
+    Write-Host "Code de sortie dcdiag : $LASTEXITCODE. Lire les résultats détaillés."
+}
 ```
 👉 Explication : vérifier domaine, contrôleur, services et détail des tests DNS. Pour tout échec, examiner les messages et journaux ; ne pas supprimer manuellement la base AD. La rétrogradation doit être planifiée.
 

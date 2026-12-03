@@ -38,7 +38,28 @@ mstsc /v:$Serveur
 
 ## Validation et retour arrière
 
-Contrôler la connexion et les règles avec `Get-NetFirewallRule` et `Get-NetFirewallAddressFilter`. Tester aussi un réseau non autorisé. En cas d'erreur, restaurer les valeurs et règles relevées avant modification via la console de secours.
+Sur le serveur, copier séparément ce contrôle ; adapter le nom du groupe affiché selon la langue :
+
+```powershell
+& {
+    $GroupePareFeu = "Bureau à distance"
+    $ReseauAdmin = "192.0.2.0/24"
+
+    $Rdp = Get-ItemProperty -Path "HKLM:\System\CurrentControlSet\Control\Terminal Server" -ErrorAction Stop
+    $Nla = Get-ItemProperty -Path "HKLM:\System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" -ErrorAction Stop
+    $Regles = @(Get-NetFirewallRule -DisplayGroup $GroupePareFeu -ErrorAction Stop)
+    $Regles | Format-Table DisplayName, Enabled, Direction, Action, Profile
+    $Regles | Get-NetFirewallAddressFilter -ErrorAction Stop | Format-List RemoteAddress
+    if ($Rdp.fDenyTSConnections -eq 0 -and $Nla.UserAuthentication -eq 1) {
+        Write-Host "OK : RDP et NLA activés localement. Vérifier les règles et adresses affichées."
+    } else {
+        Write-Warning "RDP ou NLA non activé localement."
+    }
+    Write-Host "Comparer chaque règle active au réseau attendu : $ReseauAdmin ; contrôler aussi les autres règles RDP et les GPO."
+}
+```
+
+Tester la connexion depuis un réseau autorisé et un réseau non autorisé. Le contrôle local ne prouve pas que le pare-feu bloque toutes les autres règles. En cas d'erreur, restaurer les valeurs et règles relevées avant modification via la console de secours.
 
 ## Référence
 

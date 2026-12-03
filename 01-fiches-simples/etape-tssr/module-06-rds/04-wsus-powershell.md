@@ -16,20 +16,30 @@ $Contenu = "D:\WSUS"
 ## Étapes
 
 ```powershell
-New-Item -ItemType Directory -Path $Contenu
-Install-WindowsFeature -Name UpdateServices -IncludeManagementTools
-& "$env:ProgramFiles\Update Services\Tools\wsusutil.exe" postinstall "CONTENT_DIR=$Contenu"
+& {
+    $Contenu = "D:\WSUS"
+    New-Item -ItemType Directory -Path $Contenu -ErrorAction Stop
+    $Installation = Install-WindowsFeature -Name UpdateServices -IncludeManagementTools -ErrorAction Stop
+    $Installation | Format-List | Out-Host
+    if (-not $Installation.Success) { throw "Installation du rôle en échec." }
+    & "$env:ProgramFiles\Update Services\Tools\wsusutil.exe" postinstall "CONTENT_DIR=$Contenu"
+    if ($LASTEXITCODE -ne 0) { throw "Post-installation WSUS en échec." }
+}
 ```
 👉 Explication : vérifier le succès de chaque étape et, notamment, le code de sortie de `wsusutil` avec `$LASTEXITCODE` ; ne pas poursuivre en cas d'erreur.
 
 ```powershell
-Import-Module UpdateServices
-Set-WsusServerSynchronization -SyncFromMU
-$Wsus = Get-WsusServer -Name $env:COMPUTERNAME -PortNumber 8530
-$Abonnement = $Wsus.GetSubscription()
-$Abonnement.StartSynchronizationForCategoryOnly()
+& {
+    $Serveur = $env:COMPUTERNAME
+    $Port = 8530
+    Import-Module UpdateServices -ErrorAction Stop
+    Set-WsusServerSynchronization -SyncFromMU -ErrorAction Stop
+    $Wsus = Get-WsusServer -Name $Serveur -PortNumber $Port -ErrorAction Stop
+    $Abonnement = $Wsus.GetSubscription()
+    $Abonnement.StartSynchronizationForCategoryOnly()
+}
 ```
-👉 Explication : attendre la fin de la synchronisation initiale des catégories en contrôlant `$Abonnement.GetSynchronizationStatus()`. Configurer proxy si nécessaire selon la documentation.
+👉 Attendre la fin de la synchronisation initiale des catégories avec la console WSUS ou le bloc de contrôle ci-dessous. Configurer proxy si nécessaire selon la documentation.
 
 ```powershell
 Get-WsusProduct | Select-Object -ExpandProperty Product | Select-Object Title
@@ -38,16 +48,23 @@ Get-WsusClassification | Select-Object -ExpandProperty Classification | Select-O
 👉 Explication : après la fin de la synchronisation initiale, relever les titres exacts affichés : ils dépendent du catalogue et de la langue.
 
 ```powershell
-$TitreProduit = "TITRE EXACT DU PRODUIT"
-$TitreClassification = "TITRE EXACT DE LA CLASSIFICATION"
-$Produit = @(Get-WsusProduct | Where-Object { $_.Product.Title -eq $TitreProduit })
-$Classification = @(Get-WsusClassification | Where-Object { $_.Classification.Title -eq $TitreClassification })
-if ($Produit.Count -ne 1 -or $Classification.Count -ne 1) {
-    throw "Choisir un titre de produit et de classification correspondant chacun à un seul résultat."
+& {
+    $TitreProduit = "TITRE EXACT DU PRODUIT"
+    $TitreClassification = "TITRE EXACT DE LA CLASSIFICATION"
+    $Serveur = $env:COMPUTERNAME
+    $Port = 8530
+    Import-Module UpdateServices -ErrorAction Stop
+    $Wsus = Get-WsusServer -Name $Serveur -PortNumber $Port -ErrorAction Stop
+    $Abonnement = $Wsus.GetSubscription()
+    $Produit = @(Get-WsusProduct -ErrorAction Stop | Where-Object { $_.Product.Title -eq $TitreProduit })
+    $Classification = @(Get-WsusClassification -ErrorAction Stop | Where-Object { $_.Classification.Title -eq $TitreClassification })
+    if ($Produit.Count -ne 1 -or $Classification.Count -ne 1) {
+        throw "Choisir un titre de produit et de classification correspondant chacun à un seul résultat."
+    }
+    $Produit | Set-WsusProduct -ErrorAction Stop
+    $Classification | Set-WsusClassification -ErrorAction Stop
+    $Abonnement.StartSynchronization()
 }
-$Produit | Set-WsusProduct
-$Classification | Set-WsusClassification
-$Abonnement.StartSynchronization()
 ```
 👉 Explication : remplacer les deux titres avant exécution. Cette sélection active ces éléments sans désactiver ceux déjà sélectionnés ; contrôler et ajuster la sélection existante. Attendre la fin de la synchronisation.
 
@@ -55,7 +72,24 @@ Cette fiche CLI ne détaille pas la configuration des langues ni de la GPO clien
 
 ## Validation et retour arrière
 
-Vérifier `$Abonnement.GetSynchronizationStatus()`, les journaux et la remontée d'un client de test. Ne pas approuver toutes les mises à jour automatiquement. Retirer d'abord la GPO de test avant un retrait WSUS planifié.
+Sur le serveur WSUS, copier séparément :
+
+```powershell
+& {
+    $Serveur = "WSUS01.ad.example.com"
+    $Port = 8530
+
+    Import-Module UpdateServices -ErrorAction Stop
+    $Wsus = Get-WsusServer -Name $Serveur -PortNumber $Port -ErrorAction Stop
+    $Abonnement = $Wsus.GetSubscription()
+    Get-WindowsFeature -Name UpdateServices -ErrorAction Stop | Format-List Name, InstallState
+    Get-Service -Name WsusService -ErrorAction Stop | Format-List Name, Status
+    Write-Host "État actuel de synchronisation : $($Abonnement.GetSynchronizationStatus())"
+    Write-Host "Lire aussi l'historique des synchronisations dans la console WSUS."
+}
+```
+
+Le statut actuel ne prouve pas qu'une synchronisation précédente a réussi : vérifier son historique, les journaux et la remontée d'un client de test. Ne pas approuver toutes les mises à jour automatiquement. Retirer d'abord la GPO de test avant un retrait WSUS planifié.
 
 ## Références
 

@@ -11,20 +11,36 @@ Installer Hyper-V sur l'hôte local `HV01`. Vérifier CPU, firmware, capacité m
 ## Étapes
 
 ```powershell
-Get-WindowsFeature Hyper-V
-Install-WindowsFeature -Name Hyper-V -IncludeManagementTools
-Restart-Computer
+& {
+    $Role = "Hyper-V"
+
+    Get-WindowsFeature -Name $Role -ErrorAction Stop | Out-Host
+    $Resultat = Install-WindowsFeature -Name $Role -IncludeManagementTools -ErrorAction Stop
+    $Resultat | Format-List | Out-Host
+    if (-not $Resultat.Success) { throw "Installation non réussie : lire le résultat." }
+    Write-Host "Installation réussie. Redémarrer manuellement avant le contrôle."
+}
 ```
-👉 Explication : installer le rôle et ses outils puis redémarrer l'hôte de test ; vérifier le succès de l'installation avant le redémarrage.
+👉 Le bloc installe le rôle et ses outils sans redémarrage automatique. Redémarrer l'hôte de test après contrôle du résultat et sauvegarde des travaux ouverts.
 
 ## Validation et retour arrière
 
 ```powershell
-Get-WindowsFeature Hyper-V
-Get-Service vmms
-Get-VMHost
+& {
+    $Role = "Hyper-V"
+    $Service = "vmms"
+
+    $Fonctionnalite = Get-WindowsFeature -Name $Role -ErrorAction Stop
+    $EtatService = Get-Service -Name $Service -ErrorAction Stop
+    Get-VMHost -ErrorAction Stop | Format-List ComputerName, VirtualMachinePath, VirtualHardDiskPath
+    if ($Fonctionnalite.Installed -and $EtatService.Status -eq "Running") {
+        Write-Host "OK : rôle installé, service actif et hôte interrogeable."
+    } else {
+        Write-Warning "Rôle absent ou service arrêté ; examiner l'hôte."
+    }
+}
 ```
-👉 Explication : vérifier le rôle, le service de gestion et l'hôte. Avant tout retrait, déplacer ou arrêter les VM et planifier la désinstallation.
+👉 Ce contrôle ne teste pas le démarrage d'une VM. Avant tout retrait, déplacer ou arrêter les VM et planifier la désinstallation.
 
 ## Référence
 
