@@ -13,7 +13,7 @@ C'est un projet **collaboratif et open source dans son esprit** : les contributi
 |---|---|
 | [00-cours-theoriques](00-cours-theoriques) | Parcours théoriques originaux, [bases et leçons tout-en-un](00-cours-theoriques/tout-en-un/readme.md), et liens vers les cours, animations et illustrations hébergés chez leurs auteurs. |
 | [00-administration](00-administration) | Pilotage du pack : guides d'import Wiki.js, matrices de contrôle, scripts de vérification et de préparation de l'import. Consulter les documents de ce dossier pour la structure à jour. |
-| [01-fiches-simples](01-fiches-simples) | Fiches courtes, une tâche = une fiche, classées par OS/plateforme (Debian, Ubuntu, Rocky Linux, Alpine, Proxmox, VMware, TrueNAS, pfSense, OPNsense, logiciels, transverses). Les bases tout-en-un sont dans `00-cours-theoriques/Tout-en-un` et se déclinent en copies propres à chaque OS/version concerné. |
+| [01-fiches-simples](01-fiches-simples) | Fiches courtes, une tâche = une fiche, classées par OS/plateforme (Debian, Ubuntu, Rocky Linux, Alpine, Proxmox, VMware, TrueNAS, pfSense, OPNsense, logiciels, transverses). Le parcours [étapes TSSR](01-fiches-simples/etape-tssr/readme.md) propose des méthodes graphique, PowerShell et mixte. Les bases tout-en-un sont dans `00-cours-theoriques/Tout-en-un` et se déclinent en copies propres à chaque OS/version concerné. |
 | [02-fiches-completes](02-fiches-completes) | Procédures complètes d'installation/configuration (présentation, paramètres machine, protocole, validation, retour arrière). |
 | [03-templates-machines](03-templates-machines) | Modèles officiels de fiches (simple, complète) et synthèse d'architecture. |
 | [04-questions-reponses](04-questions-reponses) | Fiches Q/R et de réparation/dépannage. |
