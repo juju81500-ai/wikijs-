@@ -377,7 +377,7 @@ def link_glossary_terms(pages: list[Page]) -> tuple[list[Page], int]:
                 last = protected.end()
             parts.append((line[last:], True))
 
-            def link(match: re.Match[str]) -> str:
+            def link(match: re.Match[str], seen=seen, own=own) -> str:
                 nonlocal total
                 term = match.group(1)
                 if term in seen or term in own:
