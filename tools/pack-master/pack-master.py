@@ -39,7 +39,7 @@ def find_root(start: Optional[Path] = None) -> Path:
 def run_script(root: Path, script: str, *args: str) -> int:
     cmd = [sys.executable, str(root / ADMIN / script), *args]
     print(f"$ {' '.join([Path(cmd[0]).name, script, *args])}", flush=True)
-    return subprocess.run(cmd, cwd=root).returncode
+    return subprocess.run(cmd, cwd=root, check=False).returncode
 
 
 def cmd_check(root: Path) -> int:
@@ -75,6 +75,7 @@ def _run_steps(root: Path, steps) -> int:
 def _git(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         ["git", "-C", str(root), *args],
+        check=False,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,

@@ -379,6 +379,7 @@ def link_glossary_terms(pages: list[Page]) -> tuple[list[Page], int]:
                 last = protected.end()
             parts.append((line[last:], True))
 
+            # pylint: disable=cell-var-from-loop
             def link(match: re.Match[str]) -> str:
                 nonlocal total
                 term = match.group(1)

@@ -62,7 +62,7 @@ def main() -> int:
         "Les images libres sont créditées dans le [registre des images](credits-images.md).",
         "",
     ]
-    credits = [
+    credit_lines = [
         "# Crédits des images des leçons",
         "",
         "- **Tags** : `transverse`, `tout-en-un`, `lecon`, `credits`, `licences`",
@@ -109,14 +109,14 @@ def main() -> int:
                 source = cells[1] if k.startswith("Image libre") else "Création du projet Pack Master"
                 author = f" — {cells[2]}" if k.startswith("Image libre") and cells[2] else ""
                 licence = cells[3] if k.startswith("Image libre") else "CC0 1.0"
-                credits.append(
+                credit_lines.append(
                     f"| [{name}]({rel}) | {cells[0].replace('|', '/')} | {k} | {source.replace('|', '/')}{author.replace('|', '/')} | {licence.replace('|', '/')} |"
                 )
         index.append("")
         listing = [
             f"# Leçons — {title}",
             "",
-            f"- **Tags** : `transverse`, `tout-en-un`, `lecon`, `index`",
+            "- **Tags** : `transverse`, `tout-en-un`, `lecon`, `index`",
             "",
             "Leçons originales et illustrées de la catégorie. Retour à l'[index général des leçons](../../lecons-index.md).",
             "",
@@ -128,7 +128,7 @@ def main() -> int:
         "",
     ]
     (BASE / "lecons-index.md").write_text("\n".join(index).rstrip() + "\n", encoding="utf-8")
-    (BASE / "credits-images.md").write_text("\n".join(credits).rstrip() + "\n", encoding="utf-8")
+    (BASE / "credits-images.md").write_text("\n".join(credit_lines).rstrip() + "\n", encoding="utf-8")
     print(f"{total_lessons} leçons, {total_images} images ({third_party} tierces)")
     return 0
 

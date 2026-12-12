@@ -1,3 +1,4 @@
+# pylint: disable=protected-access
 import importlib.util
 import io
 import json
