@@ -13,7 +13,7 @@ Retirer uniquement l'image de test inutilisée et pouvoir revenir à un template
 
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Conserver template, lock file, version de Packer, journaux utiles et résultat approuvé :
+1. Conserver template, versions et empreintes des plugins approuvés, version de Packer, journaux utiles et résultat approuvé :
    ```bash
    cd ~/packer-lab
    packer version > packer-version.txt
@@ -34,7 +34,7 @@ Retirer uniquement l'image de test inutilisée et pouvoir revenir à un template
    ```
    👉 Explication : jamais de `prune` ni de suppression globale sur un démon partagé.
 
-4. Retour arrière après mise à niveau : restaurer template et lock file puis réinstaller la version précédente :
+4. Retour arrière après mise à niveau : restaurer le template et les versions de plugins approuvées puis réinstaller la version précédente de Packer :
    ```bash
    apt-cache madison packer
    sudo apt install packer=VERSION_PRECEDENTE

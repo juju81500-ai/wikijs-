@@ -1,6 +1,7 @@
 import importlib.util
 import io
 import json
+import subprocess
 import tempfile
 import threading
 import unittest
@@ -204,6 +205,97 @@ class RootAndRunTests(unittest.TestCase):
             self.assertEqual(pm.main(["all"]), 0)
             check.assert_called_once()
             sources.assert_called_once()
+
+
+class PublishTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        base = Path(self.directory.name)
+        self.root = base / "work"
+        self.root.mkdir()
+        self.remote = base / "remote.git"
+        subprocess.run(["git", "init", "--bare", str(self.remote)], check=True, capture_output=True)
+        self.git("init", "-b", "main")
+        self.git("config", "user.name", "Test")
+        self.git("config", "user.email", "test@example.invalid")
+        (self.root / "page.md").write_text("initial\n", encoding="utf-8")
+        self.git("add", "page.md")
+        self.git("commit", "-m", "initial")
+        self.git("remote", "add", "origin", str(self.remote))
+        self.git("push", "origin", "HEAD:refs/heads/main")
+
+    def git(self, *args):
+        return subprocess.run(
+            ["git", "-C", str(self.root), *args], check=True, text=True, capture_output=True
+        ).stdout.strip()
+
+    def stage_change(self):
+        (self.root / "page.md").write_text("nouveau\n", encoding="utf-8")
+        self.git("add", "page.md")
+
+    def test_preview_and_publish_keep_local_copy(self):
+        self.stage_change()
+        before = self.git("rev-parse", "HEAD")
+        self.assertEqual(pm.cmd_publish(self.root, "mise a jour", False), 0)
+        self.assertEqual(self.git("rev-parse", "HEAD"), before)
+        with mock.patch.object(pm, "_github_remote", return_value=True), \
+             mock.patch.object(pm, "cmd_check", return_value=0) as check:
+            self.assertEqual(pm.cmd_publish(self.root, "mise a jour", True), 0)
+            check.assert_called_once()
+        self.assertEqual((self.root / "page.md").read_text(encoding="utf-8"), "nouveau\n")
+        remote_head = subprocess.run(
+            ["git", "--git-dir", str(self.remote), "rev-parse", "refs/heads/main"],
+            check=True, text=True, capture_output=True
+        ).stdout.strip()
+        self.assertEqual(self.git("rev-parse", "HEAD"), remote_head)
+        self.assertNotEqual(before, remote_head)
+
+    def test_check_failure_and_unstaged_files_prevent_commit(self):
+        self.stage_change()
+        before = self.git("rev-parse", "HEAD")
+        with mock.patch.object(pm, "_github_remote", return_value=True), \
+             mock.patch.object(pm, "cmd_check", return_value=3):
+            self.assertEqual(pm.cmd_publish(self.root, "test", True), 3)
+        (self.root / "other.txt").write_text("untracked", encoding="utf-8")
+        with mock.patch.object(pm, "_github_remote", return_value=True), \
+             mock.patch.object(pm, "cmd_check") as check:
+            self.assertNotEqual(pm.cmd_publish(self.root, "test", True), 0)
+            check.assert_not_called()
+        self.assertEqual(self.git("rev-parse", "HEAD"), before)
+        self.assertEqual(self.git("diff", "--cached", "--name-only"), "page.md")
+
+    def test_push_failure_keeps_commit_locally(self):
+        self.stage_change()
+        before = self.git("rev-parse", "HEAD")
+        self.git("remote", "set-url", "--push", "origin", str(self.root / "missing.git"))
+        with mock.patch.object(pm, "_github_remote", return_value=True), \
+             mock.patch.object(pm, "cmd_check", return_value=0):
+            self.assertNotEqual(pm.cmd_publish(self.root, "test", True), 0)
+        self.assertNotEqual(self.git("rev-parse", "HEAD"), before)
+        self.assertEqual(self.git("status", "--short"), "")
+        self.assertEqual((self.root / "page.md").read_text(encoding="utf-8"), "nouveau\n")
+
+    def test_unstaged_edits_and_empty_index_do_not_publish(self):
+        before = self.git("rev-parse", "HEAD")
+        with mock.patch.object(pm, "_github_remote", return_value=True), \
+             mock.patch.object(pm, "cmd_check") as check:
+            self.assertNotEqual(pm.cmd_publish(self.root, "test", True), 0)
+            self.stage_change()
+            (self.root / "page.md").write_text("non selectionne\n", encoding="utf-8")
+            self.assertNotEqual(pm.cmd_publish(self.root, "test", True), 0)
+            check.assert_not_called()
+        self.assertEqual(self.git("rev-parse", "HEAD"), before)
+        self.assertEqual(self.git("show", ":page.md"), "nouveau")
+
+    def test_github_remote_rejects_other_hosts_and_credentials(self):
+        self.assertTrue(pm._github_remote("https://github.com/example/wiki.git"))
+        self.assertTrue(pm._github_remote("git@github.com:example/wiki.git"))
+        self.assertTrue(pm._github_remote("ssh://git@github.com/example/wiki.git"))
+        for url in ("https://user:secret@github.com/example/wiki.git",
+                    "https://github.com.evil.example/example/wiki.git",
+                    "file:///tmp/wiki.git", "https://github.com/example/wiki.git?token=x"):
+            self.assertFalse(pm._github_remote(url))
 
 
 if __name__ == "__main__":

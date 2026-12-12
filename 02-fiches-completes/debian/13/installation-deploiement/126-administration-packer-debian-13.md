@@ -87,7 +87,7 @@ packer fmt -check .
 packer validate .
 ```
 
-`packer init` télécharge le plugin déclaré. Examiner le fichier `.packer.lock.hcl` créé et le conserver avec le template afin de contrôler les versions et empreintes des plugins. `packer validate` vérifie la configuration, mais ne prouve ni disponibilité des sources, ni qualité, ni sécurité de l'image produite.
+`packer init` télécharge les plugins selon `required_plugins` ; il ne faut pas compter sur un fichier `.packer.lock.hcl` pour figer leur sélection. Pour un résultat reproductible, déclarer une version exacte approuvée dans le template et conserver les références et empreintes des artefacts selon le processus de l'organisation. Voir la [référence init](https://developer.hashicorp.com/packer/docs/commands/init) et les [exigences de plugins](https://developer.hashicorp.com/packer/docs/templates/hcl_templates/blocks/packer#specifying-plugin-requirements). `packer validate` vérifie la configuration, mais ne prouve ni disponibilité des sources, ni qualité, ni sécurité de l'image produite.
 
 En cas d'erreur, ne pas lancer de build; corriger HCL, versions et dépendances, puis répéter les contrôles.
 
@@ -125,14 +125,14 @@ Remplacer les placeholders par l'identifiant exact copié de la sortie Packer. N
 
 Fiche simple de cette étape : [nettoyer le pilote et préparer le retour arrière](../../../../01-fiches-simples/debian/13/vie-du-logiciel/packer/fiche-simple-packer-debian-13-nettoyer-retour-arriere.md).
 
-Conserver le template, le lock file, la version de Packer, les journaux utiles et le résultat approuvé. Supprimer l'image de pilote uniquement après confirmation qu'elle n'est utilisée par aucun conteneur :
+Conserver le template, les versions et empreintes des plugins approuvés, la version de Packer, les journaux utiles et le résultat approuvé. Supprimer l'image de pilote uniquement après confirmation qu'elle n'est utilisée par aucun conteneur :
 
 ```bash
 docker ps -a --filter ancestor="$IMAGE_ID"
 docker image rm "$IMAGE_ID"
 ```
 
-Remplacer `IMAGE_ID` par l'identifiant exact copié de la sortie de Packer. Ne pas employer de suppression globale ou de prune sur un démon partagé. Pour revenir en arrière après une mise à niveau, restaurer le template, le lock file et la version de Packer du pilote, reconstruire une image temporaire et la valider avant toute promotion.
+Remplacer `IMAGE_ID` par l'identifiant exact copié de la sortie de Packer. Ne pas employer de suppression globale ou de prune sur un démon partagé. Pour revenir en arrière après une mise à niveau, restaurer le template, les versions approuvées des plugins et la version de Packer du pilote, reconstruire une image temporaire et la valider avant toute promotion.
 
 ## Sources
 

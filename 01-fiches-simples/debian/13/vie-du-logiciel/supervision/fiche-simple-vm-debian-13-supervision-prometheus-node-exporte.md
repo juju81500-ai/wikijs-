@@ -59,7 +59,7 @@ Installer et configurer l'agent de collecte de métriques système Prometheus No
    puis recharger systemd si une surcharge d'unité a été modifiée et redémarrer l'exporter.
 
 3. Surcharge des directives de sécurité systemd (ProtectSystem / PrivateTmp) :
-   `echo -e "[Service]\nProtectSystem=strict\nProtectHome=true\nPrivateTmp=true\nNoNewPrivileges=true" > /etc/systemd/system/prometheus-node-exporter.service.d/hardening.conf && systemctl daemon-reload && systemctl restart prometheus-node-exporter`
+   `install -d /etc/systemd/system/prometheus-node-exporter.service.d && printf '[Service]\nProtectSystem=strict\nProtectHome=true\nPrivateTmp=true\nNoNewPrivileges=true\n' > /etc/systemd/system/prometheus-node-exporter.service.d/hardening.conf && systemctl daemon-reload && systemctl restart prometheus-node-exporter`
    👉 Explication : Verrouille le service en lecture seule sur le reste du système de fichiers et isole ses répertoires temporaires.
 
 4. Autoriser [[Glossary:TCP]]/9100 uniquement depuis l'adresse du serveur Prometheus dans le pare-feu persistant géré par l'hôte. Valider et appliquer la règle par ce gestionnaire ; ne pas utiliser `nft add rule` seul comme règle de production.

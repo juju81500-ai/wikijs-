@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Pack Master : CLI tout-en-un (bibliotheque standard uniquement).
 
-Sous-commandes : check, refresh, sources, all.
+Sous-commandes : check, refresh, sources, all, publish.
 Les scripts de 00-administration sont invoques tels quels (subprocess).
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import socket
 import subprocess
 import sys
@@ -66,6 +67,116 @@ def _run_steps(root: Path, steps) -> int:
         if code != 0:
             print(f"ECHEC ({code}) : {script} {' '.join(args)}", file=sys.stderr)
             return code
+    return 0
+
+
+# --- publication GitHub ------------------------------------------------------
+
+def _git(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        ["git", "-C", str(root), *args],
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+
+def _github_remote(url: str) -> bool:
+    if re.fullmatch(r"git@github\.com:[^/\s]+/[^/\s]+", url):
+        return True
+    parts = urllib.parse.urlsplit(url)
+    if parts.query or parts.fragment or parts.password:
+        return False
+    if parts.scheme == "https":
+        valid_authority = parts.netloc.lower() == "github.com" and parts.username is None
+    elif parts.scheme == "ssh":
+        valid_authority = parts.netloc.lower() == "git@github.com"
+    else:
+        return False
+    return bool(valid_authority and re.fullmatch(r"/[^/\s]+/[^/\s]+", parts.path))
+
+
+def cmd_publish(root: Path, message: str, confirm: bool) -> int:
+    """Publie uniquement les changements deja places dans l'index Git."""
+    try:
+        return _publish(root, message, confirm)
+    except OSError as err:
+        print(f"ERREUR Git : {err}", file=sys.stderr)
+        return 2
+
+
+def _publish(root: Path, message: str, confirm: bool) -> int:
+    if not message.strip():
+        print("ERREUR : le message de commit ne peut pas etre vide.", file=sys.stderr)
+        return 2
+    status = _git(root, "status", "--short")
+    if status.returncode:
+        print(f"ERREUR git status : {status.stderr.strip()}", file=sys.stderr)
+        return status.returncode
+    staged = _git(root, "diff", "--cached", "--stat")
+    if staged.returncode:
+        print(f"ERREUR git diff : {staged.stderr.strip()}", file=sys.stderr)
+        return staged.returncode
+    print("Etat du depot :\n" + (status.stdout or "(aucun changement)\n"), flush=True)
+    print("Modifications selectionnees :\n" + (staged.stdout or "(aucune)\n"), flush=True)
+    if not confirm:
+        print("Apercu uniquement : verifier les fichiers et relancer avec --confirmer.")
+        return 0
+
+    branch = _git(root, "symbolic-ref", "--quiet", "--short", "HEAD")
+    if branch.returncode or not branch.stdout.strip():
+        print("ERREUR : une branche locale active est necessaire.", file=sys.stderr)
+        return 1
+    remote = _git(root, "remote", "get-url", "--push", "--all", "origin")
+    urls = remote.stdout.splitlines()
+    if remote.returncode or len(urls) != 1 or not _github_remote(urls[0]):
+        print("ERREUR : origin doit avoir une unique URL de publication GitHub sans secret.", file=sys.stderr)
+        return 1
+    head = _git(root, "rev-parse", "--verify", "HEAD")
+    if head.returncode:
+        print("ERREUR : un commit initial est necessaire.", file=sys.stderr)
+        return 1
+    unstaged = _git(root, "diff", "--quiet", "--ignore-submodules=none")
+    if unstaged.returncode == 1:
+        print("ERREUR : modifications non selectionnees ; rien n'a ete publie.", file=sys.stderr)
+        return 1
+    if unstaged.returncode:
+        print(f"ERREUR git diff : {unstaged.stderr.strip()}", file=sys.stderr)
+        return unstaged.returncode
+    untracked = _git(root, "ls-files", "--others", "--exclude-standard")
+    if untracked.returncode:
+        print(f"ERREUR git ls-files : {untracked.stderr.strip()}", file=sys.stderr)
+        return untracked.returncode
+    if untracked.stdout:
+        print("ERREUR : fichiers non suivis ; rien n'a ete publie.", file=sys.stderr)
+        return 1
+    pending = _git(root, "diff", "--cached", "--quiet")
+    if not pending.returncode:
+        print("ERREUR : aucune modification selectionnee.", file=sys.stderr)
+        return 1
+    if pending.returncode != 1:
+        print(f"ERREUR git diff --cached : {pending.stderr.strip()}", file=sys.stderr)
+        return pending.returncode
+    check = cmd_check(root)
+    if check:
+        print("ERREUR : controles echoues ; aucun commit cree.", file=sys.stderr)
+        return check
+    commit = _git(root, "commit", "-m", message)
+    if commit.returncode:
+        print(f"ERREUR commit : {commit.stdout.strip()}\n{commit.stderr.strip()}", file=sys.stderr)
+        return commit.returncode
+    print(commit.stdout, end="", flush=True)
+    current = _git(root, "symbolic-ref", "--quiet", "--short", "HEAD")
+    if current.returncode or current.stdout != branch.stdout:
+        print("ERREUR : branche changee ; commit local conserve, aucune publication.", file=sys.stderr)
+        return 1
+    push = _git(root, "push", "origin", f"HEAD:refs/heads/{branch.stdout.strip()}")
+    if push.returncode:
+        print(f"ERREUR push : {push.stdout.strip()}\n{push.stderr.strip()}\n"
+              "Le commit est conserve localement ; verifier le depot distant avant de relancer git push.",
+              file=sys.stderr)
+        return push.returncode
+    print("Publication GitHub terminee. Les fichiers restent sur ce PC.")
     return 0
 
 
@@ -195,6 +306,9 @@ def build_parser() -> argparse.ArgumentParser:
     sub = p.add_subparsers(dest="command", required=True)
     sub.add_parser("check", help="verifier les fiches et les liens du depot")
     sub.add_parser("refresh", help="generer les exports Wiki.js optionnels")
+    publish = sub.add_parser("publish", help="verifier et publier les changements selectionnes")
+    publish.add_argument("-m", "--message", required=True, help="message du commit")
+    publish.add_argument("--confirmer", action="store_true", help="creer le commit et pousser vers origin")
 
     def add_src(sp):
         sp.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
@@ -225,6 +339,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         return cmd_check(root)
     if args.command == "refresh":
         return cmd_refresh(root)
+    if args.command == "publish":
+        return cmd_publish(root, args.message, args.confirmer)
     code = cmd_check(root)
     if code != 0:
         return code

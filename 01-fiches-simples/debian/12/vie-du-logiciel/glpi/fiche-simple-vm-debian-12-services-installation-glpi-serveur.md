@@ -8,6 +8,8 @@
 ## 🎯 Problème précis à résoudre
 Installer la plateforme de gestion de parc et helpdesk GLPI sur Debian 12 avec la pile LAMP, configurer la base de données et sécuriser le répertoire d'installation web.
 
+**Portée :** l'exemple d'archive ci-dessous concerne GLPI 10.0.12, branche ancienne hors support officiel depuis la sortie de GLPI 12. PHP 8.2 de Debian 12 ne satisfait pas le minimum PHP 8.3 de GLPI 12. Consulter les [prérequis GLPI 10/11](https://glpi-install.readthedocs.io/en/latest/prerequisites.html) et l'[annonce GLPI 12](https://www.glpi-project.org/en/glpi-12-release/) avant de choisir une version. Procédure non testée.
+
 ---
 
 ## 🧪 1. Hors-Production (Lab / Test / POC)
@@ -34,21 +36,16 @@ Installer la plateforme de gestion de parc et helpdesk GLPI sur Debian 12 avec l
    `mysql -e "CREATE DATABASE glpidb CHARACTER SET utf8mb4;"`
    👉 Explication : Prépare la base de données glpidb pour le service.
 
-3. Exécution de l'assistant d'installation GLPI en ligne de commande :
-   `php /var/www/html/glpi/bin/console db:install --db-name=glpidb --no-interaction`
-   👉 Explication : Initialise le schéma de base de données GLPI sans passer par l'interface graphique.
+3. Créer un utilisateur SQL dédié avec les droits nécessaires sur `glpidb`, puis lancer l'installation interactive sous le compte approprié :
+   `php /var/www/html/glpi/bin/console db:install --db-name=glpidb`
+   👉 Explication : L'outil demande les paramètres de connexion manquants. Vérifier les droits du compte système et ne pas placer le mot de passe dans la ligne de commande. Voir la [documentation de la console](https://glpi-install.readthedocs.io/en/latest/command-line.html).
 
 ---
 
 ## 🔒 3. Production — Façon Sécurisée (Hardening & Isolation Enterprise)
-1. Relocalisation des dossiers sensibles (files, config, log) HORS du VirtualHost web racine :
-   `mkdir -p /var/glpi/{config,files,log} && mv /var/www/html/glpi/config/* /var/glpi/config/`
-   👉 Explication : Sort les données de configuration et fichiers joints du chemin d'accès [[Glossary:HTTP]] direct.
+1. Relocaliser les répertoires sensibles selon la [procédure officielle](https://glpi-install.readthedocs.io/en/latest/install/index.html#files-and-directories-locations), après sauvegarde. Définir séparément la configuration, les données et les journaux ; déplacer seulement `config` ne déplace ni `files` ni les journaux.
 
-2. Configuration du fichier de redirection interne :
-   `echo "<?php define('GLPI_CONFIG_DIR', '/var/glpi/config');" > /var/www/html/glpi/inc/downstream.php`
-   👉 Explication : Indique au système l'emplacement sécurisé des dossiers déplacés.
+2. Configurer `inc/downstream.php` et `local_define.php` selon cette procédure et la version retenue ; ne pas modifier un `downstream.php` fourni par un paquet. Configurer également le serveur web pour servir le répertoire public recommandé.
 
 3. Restauration des permissions système strictes sur l'arborescence :
-   `chown -R root:root /var/www/html/glpi && chown -R www-data:www-data /var/glpi`
-   👉 Explication : Empêche le serveur web d'écrire ou de modifier les fichiers de code source.
+   Attribuer au serveur web les droits nécessaires sur les répertoires de données et, pendant l'installation, de configuration ; ne pas rendre toute l'arborescence du code modifiable par le serveur web.

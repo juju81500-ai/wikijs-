@@ -14,6 +14,7 @@ python3 tools/pack-master/pack-master.py <commande> [options]
 | `refresh` | Génère les arbres d'import Wiki.js optionnels avec `prepare-wikijs-import.py`. Écrit dans `export/`; ne pas lancer si Wiki.js synchronise directement le dépôt GitHub. |
 | `sources` | Liste les URL du manifeste ; avec `--test`, les interroge en HTTPS. |
 | `all` | `check` puis test des sources publiques. Aucun export n'est généré. |
+| `publish` | Après sélection et confirmation, contrôle le pack, crée un commit et le pousse sur GitHub ; les fichiers restent sur le PC. |
 
 Options de `sources`/`all` : `--manifest FICHIER` (défaut `sources.json`), `--timeout S` (10),
 `--max-bytes N` (1 048 576), `--method HEAD|GET` (HEAD), `--only ID` (répétable).
@@ -34,6 +35,49 @@ Quand Wiki.js synchronise la branche GitHub, les dossiers source (`01-fiches-sim
 `02-fiches-completes`, etc.) sont la source de vérité. Aucun dossier `export/` n'est nécessaire.
 Utiliser `check` avant de pousser ; ne lancer `refresh` que pour un besoin explicite d'import
 manuel ou d'arbre intermédiaire.
+
+## Publier ses changements sur GitHub
+
+Cette opération est **volontaire et semi-automatique** : une seule commande effectue les contrôles,
+le commit puis le push, mais elle ne surveille pas le PC en arrière-plan. Les commandes locales
+existantes restent disponibles et ne publient rien automatiquement. Ne pas utiliser cette commande
+si les fichiers ou commits à envoyer n'ont pas été relus.
+
+1. Travailler dans son dépôt local sur la branche souhaitée et vérifier le dépôt `origin` avec
+   `git remote -v`. Il doit pointer vers le bon dépôt GitHub ; une authentification Git avec droit
+   d'écriture est nécessaire. Le script accepte une seule URL de push GitHub HTTPS ou SSH, sans
+   identifiants dans l'URL.
+2. Consulter `git status --short`, puis sélectionner **uniquement** les fichiers que l'on accepte de
+   publier, par exemple `git add -- chemin/vers/ma-fiche.md`. Contrôler leur contenu avec
+   `git diff --cached` : ne jamais sélectionner de secrets ou de données privées. Les fichiers ignorés
+   ne sont pas publiés automatiquement.
+3. Cette commande exige qu'il ne reste **aucun fichier non suivi non ignoré ni modification suivie
+   non sélectionnée**, pour que les contrôles portent sur le même état que le commit. Traiter ces
+   changements séparément, sans les supprimer ni les ajouter à l'aveugle. Un autre clone propre peut
+   aussi être utilisé.
+4. Afficher l'aperçu sans rien publier :
+
+   ```bash
+   python3 tools/pack-master/pack-master.py publish -m "Mise à jour de la documentation"
+   ```
+
+5. Si l'aperçu, le contenu sélectionné, la branche et le dépôt distant sont corrects :
+
+   ```bash
+   python3 tools/pack-master/pack-master.py publish -m "Mise à jour de la documentation" --confirmer
+   ```
+
+Le script exécute `check`, crée un commit à partir des fichiers déjà sélectionnés puis pousse la
+branche courante vers la branche GitHub de même nom, sans forcer. Un push envoie également les
+**commits locaux précédents pas encore présents sur GitHub** : les vérifier avant confirmation.
+Aucune synchronisation dans l'autre sens, fusion ou suppression locale n'est effectuée. Wiki.js
+ne se mettra à jour que si son stockage Git est configuré pour suivre ce dépôt et cette branche.
+
+Si les contrôles ou le commit échouent, aucun push n'est effectué. Si le push échoue, le commit
+reste sur le PC : lire l'erreur, vérifier l'authentification et l'état distant, puis pousser ce
+commit après résolution. Un rejet non-fast-forward ou une branche protégée ne doit pas être
+contourné par un push forcé. Le script ne détecte pas automatiquement tous les secrets et ne doit
+pas être programmé sans revue humaine.
 
 ## Glossaire Wiki.js 3
 

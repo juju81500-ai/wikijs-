@@ -69,5 +69,20 @@ class ExistingFrontMatterTests(unittest.TestCase):
         )
 
 
+class SoftwareDocumentationTests(unittest.TestCase):
+    def test_category_is_included_in_source_pages_and_navigation(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in imp.SOURCE_DIRECTORIES:
+                (root / name).mkdir()
+            (root / "07-documentation-logiciels/wikijs.md").write_text(
+                "# Wiki.js\n\n- **Tags** : `wikijs`\n", encoding="utf-8"
+            )
+            with mock.patch.object(imp, "ROOT", root):
+                pages, _ = imp.source_pages()
+            self.assertIn("07-documentation-logiciels/wikijs", [page.route for page in pages])
+            self.assertEqual(imp.CATEGORY_TITLES["07-documentation-logiciels"], "Documentation logiciels")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -6,6 +6,8 @@
 - **Rôle** : Déployer une base documentaire accessible en HTTPS, avec base persistante et secrets séparés
 - **Tags** : `wikijs`, `docker`, `compose`, `postgresql`, `traefik`, `tls`, `installation`
 
+> Cette procédure cible Wiki.js **2.x**. Pour 3.x, ne pas remplacer simplement le tag de l'image : consulter les [versions, prérequis et migration Wiki.js](../../../../07-documentation-logiciels/wikijs.md).
+
 ## 1. Préparer l'hôte et le DNS
 
 Fiche simple : [préparer l'hôte et le DNS](../../../../01-fiches-simples/transverses/docker/wikijs/fiche-simple-docker-wikijs-preparer-hote-dns.md).

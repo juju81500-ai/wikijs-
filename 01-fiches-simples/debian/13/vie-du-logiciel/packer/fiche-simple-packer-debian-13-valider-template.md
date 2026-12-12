@@ -3,7 +3,7 @@
 - **Environnement** : répertoire de template Packer avec connectivité aux dépôts de plugins approuvés
 - **OS / Version** : Debian 13; Packer HCL2
 - **Catégorie** : automatisation / validation
-- **Tags** : `debian13`, `packer`, `init`, `validate`, `lock-file`
+- **Tags** : `debian13`, `packer`, `init`, `validate`, `plugins`
 
 ---
 
@@ -18,7 +18,7 @@ Initialiser les plugins déclarés et vérifier le format et la configuration sa
    cd ~/packer-lab
    packer init .
    ```
-   👉 Explication : crée `.packer.lock.hcl`, à conserver avec le template pour figer versions et empreintes des plugins.
+   👉 Explication : installe les plugins selon les contraintes `required_plugins` du template.
 
 2. Contrôler le format puis la configuration :
    ```bash
@@ -27,11 +27,9 @@ Initialiser les plugins déclarés et vérifier le format et la configuration sa
    ```
    👉 Explication : `validate` vérifie la configuration mais ne prouve pas que le build réussira.
 
-3. Examiner le fichier de verrouillage :
-   ```bash
-   cat .packer.lock.hcl
-   ```
-   👉 Explication : en cas d'erreur, ne pas lancer de build; corriger [[Glossary:HCL]], versions et dépendances, puis répéter.
+3. Contrôler les sources et contraintes `required_plugins` du template. Une contrainte minimale ne fige pas la version : pour une chaîne reproductible, choisir une version exacte approuvée et conserver les références et empreintes des artefacts selon le processus interne. Ne pas compter sur un fichier `.packer.lock.hcl`.
+
+En cas d'erreur, ne pas lancer de build; corriger [[Glossary:HCL]], versions et dépendances, puis répéter.
 
 ## 2. Production — Contrôles
 
@@ -46,11 +44,12 @@ Pour une chaîne d’images de production, approuver le builder, les images de b
 
 ## Validation et retour arrière
 
-- **Validation** : initialisation réussie, lock file revu, format et validation sans erreur.
-- **Retour arrière** : restaurer template et lock file depuis une révision connue; ne pas supprimer le verrou pour contourner un échec.
+- **Validation** : initialisation réussie, contraintes et provenance revues, format et validation sans erreur.
+- **Retour arrière** : restaurer le template et les versions de plugins approuvés depuis une révision connue.
 
 ## Si le problème n'est pas résolu
 
 - [HashiCorp — plugins Packer](https://developer.hashicorp.com/packer/docs/plugins/install)
+- [HashiCorp — commande init](https://developer.hashicorp.com/packer/docs/commands/init)
 - [HashiCorp — commande validate](https://developer.hashicorp.com/packer/docs/commands/validate)
 - [Guide complet Packer Debian 13](../../../../../02-fiches-completes/debian/13/installation-deploiement/126-administration-packer-debian-13.md#4-initialiser-et-valider-le-template-sans-construire)

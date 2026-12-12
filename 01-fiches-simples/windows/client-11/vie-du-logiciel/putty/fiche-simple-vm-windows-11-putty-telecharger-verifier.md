@@ -18,8 +18,8 @@ Obtenir le [[Glossary:MSI]] officiel et prouver son intégrité.
    $download = Join-Path $HOME 'Downloads\putty-0.85'
    New-Item -ItemType Directory -Force -Path $download | Out-Null
    Set-Location $download
-   Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi' -OutFile '.\putty-64bit-0.85-installer.msi'
-   Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi.gpg' -OutFile '.\putty-64bit-0.85-installer.msi.gpg'
+   Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi' -OutFile '.\putty-64bit-0.85-installer.msi'
+   Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi.gpg' -OutFile '.\putty-64bit-0.85-installer.msi.gpg'
    Invoke-WebRequest -Uri 'https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2026.asc' -OutFile '.\release-2026.asc'
    ```
    👉 Explication : récupère les trois fichiers depuis les URL officielles du guide.

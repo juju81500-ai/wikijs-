@@ -4,6 +4,7 @@ Catalogue de ressources hébergées hors du pack. Les liens externes sont des pi
 
 ## Catalogues disponibles
 
+- [Documentation des logiciels](../07-documentation-logiciels/readme.md) : catalogue des fiches du pack et repères par version et méthode d'installation.
 - [Cours théoriques](../00-cours-theoriques/readme.md) : parcours originaux du pack et redirections vers les cours et médias d'origine.
 - [Fiches d'aide informatique](01-aide-memoire/fiches-aide-informatique.md) : références rapides et aide-mémoire avec précautions d'exécution.
 - [Documentation officielle des logiciels](02-documentation-officielle/liens-docs-logicielles.md) : références éditeurs et projets, avec le [guide des méthodes d'installation officielles](02-documentation-officielle/methodes-installation-logiciels.md) par OS, version et produit.

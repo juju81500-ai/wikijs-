@@ -25,6 +25,7 @@ SOURCE_DIRECTORIES = (
     "04-questions-reponses",
     "05-hardening-ais-cyber",
     "06-documentation-ext",
+    "07-documentation-logiciels",
 )
 CATEGORY_TITLES = {
     "00-cours-theoriques": "Cours theoriques",
@@ -35,6 +36,7 @@ CATEGORY_TITLES = {
     "04-questions-reponses": "Questions et reponses",
     "05-hardening-ais-cyber": "Hardening AIS Cyber",
     "06-documentation-ext": "Documentation externe",
+    "07-documentation-logiciels": "Documentation logiciels",
 }
 TAG_LINE = re.compile(r"(?im)^\s*[-*]?\s*\*\*Tags\*\*\s*:\s*(.*?)\s*$")
 HEADING = re.compile(r"^#\s+(.+?)\s*#*\s*$")

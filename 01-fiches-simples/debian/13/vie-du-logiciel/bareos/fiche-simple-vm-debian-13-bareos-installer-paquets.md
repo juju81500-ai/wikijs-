@@ -1,6 +1,6 @@
 # fiche-simple-vm-debian-13-bareos-installer-paquets.md
 
-- **Environnement** : Debian 13 Trixie; dépôt officiel Bareos 25 Community
+- **Environnement** : Debian 13 Trixie; Bareos 25 visé, dépôt à confirmer
 - **OS / Version** : Debian 13; Bareos 25 et PostgreSQL
 - **Catégorie** : sauvegarde réseau / installation
 - **Tags** : `debian13`, `bareos`, `apt`, `postgresql`, `installation`
@@ -10,6 +10,8 @@
 ## Problème précis à résoudre
 
 Installer les composants Bareos depuis un dépôt vérifié sans exécuter aveuglément un script téléchargé.
+
+Le dépôt communautaire `current` n'est pas figé sur la branche 25 : ses [métadonnées Debian 13](https://download.bareos.org/current/Debian_13/Release) indiquaient `26.0.0~pre1810.f7376a7a1` le 11 décembre 2026. Un dépôt communautaire 25 pour Debian 13 n'a pas été confirmé ici ; le [manuel officiel](https://docs.bareos.org/IntroductionAndTutorial/InstallingBareos.html) montre un dépôt 25 sur abonnement. Sans dépôt officiel correspondant à la version et à la licence, arrêter avant installation.
 
 ## 1. Hors-Production (Lab / Test / POC)
 

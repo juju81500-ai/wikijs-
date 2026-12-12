@@ -11,6 +11,8 @@
 
 Écrire le fichier Compose Wiki.js + PostgreSQL derrière Traefik sans publier de port.
 
+> Cette fiche cible Wiki.js **2.x**, pas 3.x. Ne remplacez pas simplement le tag de l'image pour migrer : consulter les [versions et la migration Wiki.js](../../../../07-documentation-logiciels/wikijs.md).
+
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. Créer le fichier Compose (remplacer `wiki.example.net`, `websecure`, `letsencrypt` et `traefik_proxy` par les noms définis dans Traefik) :

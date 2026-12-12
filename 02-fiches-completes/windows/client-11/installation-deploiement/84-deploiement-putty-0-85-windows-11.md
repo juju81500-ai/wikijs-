@@ -24,8 +24,8 @@ Télécharger le MSI x64, sa signature détachée et la clé de publication depu
 $download = Join-Path $HOME 'Downloads\putty-0.85'
 New-Item -ItemType Directory -Force -Path $download | Out-Null
 Set-Location $download
-Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi' -OutFile '.\putty-64bit-0.85-installer.msi'
-Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.85-installer.msi.gpg' -OutFile '.\putty-64bit-0.85-installer.msi.gpg'
+Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi' -OutFile '.\putty-64bit-0.85-installer.msi'
+Invoke-WebRequest -Uri 'https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi.gpg' -OutFile '.\putty-64bit-0.85-installer.msi.gpg'
 Invoke-WebRequest -Uri 'https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2026.asc' -OutFile '.\release-2026.asc'
 ```
 

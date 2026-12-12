@@ -30,67 +30,68 @@ Déployer la plateforme de cloud privé Nextcloud en conteneurs Docker avec base
    ```yaml
    services:
      db:
-          image: mariadb:<VERSION_MAJEURE_VALIDEE>
+       image: mariadb:<VERSION_MAJEURE_VALIDEE>
        container_name: nextcloud-db
        command: --transaction-isolation=READ-COMMITTED --log-bin=binlog --binlog-format=ROW
        restart: always
        volumes:
          - ./db:/var/lib/mysql
-          environment:
-             MYSQL_DATABASE: nextcloud
-             MYSQL_USER: nextcloud
-             MYSQL_PASSWORD_FILE: /run/secrets/db_password
-             MYSQL_ROOT_PASSWORD_FILE: /run/secrets/db_root_password
-          secrets:
-             - db_password
-             - db_root_password
+       environment:
+         MYSQL_DATABASE: nextcloud
+         MYSQL_USER: nextcloud
+         MYSQL_PASSWORD_FILE: /run/secrets/db_password
+         MYSQL_ROOT_PASSWORD_FILE: /run/secrets/db_root_password
+       secrets:
+         - db_password
+         - db_root_password
 
      redis:
-      image: redis:<VERSION_VALIDEE>
+       image: redis:<VERSION_VALIDEE>
        container_name: nextcloud-redis
        restart: always
 
      app:
-      image: nextcloud:<VERSION_VALIDEE>-apache
+       image: nextcloud:<VERSION_VALIDEE>-apache
        container_name: nextcloud-app
        restart: always
-          depends_on:
-             - db
-             - redis
+       depends_on:
+         - db
+         - redis
        volumes:
          - ./app:/var/www/html
          - ./data:/var/www/html/data
        environment:
-             MYSQL_HOST: db
-             MYSQL_DATABASE: nextcloud
-             MYSQL_USER: nextcloud
-             MYSQL_PASSWORD_FILE: /run/secrets/db_password
-             REDIS_HOST: redis
-             NEXTCLOUD_TRUSTED_DOMAINS: cloud.example.net
-          ports:
-             - "127.0.0.1:8080:80"
-          secrets:
-             - db_password
+         MYSQL_HOST: db
+         MYSQL_DATABASE: nextcloud
+         MYSQL_USER: nextcloud
+         MYSQL_PASSWORD_FILE: /run/secrets/db_password
+         REDIS_HOST: redis
+         NEXTCLOUD_TRUSTED_DOMAINS: cloud.example.net
+       ports:
+         - "127.0.0.1:8080:80"
+       secrets:
+         - db_password
 
-       cron:
-          image: nextcloud:<VERSION_VALIDEE>-apache
-          restart: unless-stopped
-          entrypoint: /cron.sh
-          depends_on:
-             - app
-          volumes:
-             - ./app:/var/www/html
-             - ./data:/var/www/html/data
+     cron:
+       image: nextcloud:<VERSION_VALIDEE>-apache
+       restart: unless-stopped
+       entrypoint: /cron.sh
+       depends_on:
+         - app
+       volumes:
+         - ./app:/var/www/html
+         - ./data:/var/www/html/data
 
-    secrets:
-       db_password:
-          file: ./secrets/db_password
-       db_root_password:
-          file: ./secrets/db_root_password
+   secrets:
+     db_password:
+       file: ./secrets/db_password
+     db_root_password:
+       file: ./secrets/db_root_password
    ```
    👉 Explication : Déploie l'architecture multi-conteneurs Nextcloud recommandée avec base MariaDB et cache Redis.
 
 3. Démarrage de la stack :
+   Créer au préalable les fichiers de secrets décrits à l'étape 4 ci-dessous et remplacer les versions indicatives ; vérifier `docker compose config --quiet`.
    `docker compose up -d`
    👉 Explication : Lance l'ensemble des conteneurs interconnectés en arrière-plan.
 
@@ -103,11 +104,11 @@ Déployer la plateforme de cloud privé Nextcloud en conteneurs Docker avec base
 
 2. Configurer APCu pour le cache local et Redis pour le verrouillage transactionnel après vérification de leur disponibilité :
    ```bash
-   docker compose exec -u www-data app php occ config:system:set memcache.local --value='\\OC\\Memcache\\APCu'
-   docker compose exec -u www-data app php occ config:system:set memcache.locking --value='\\OC\\Memcache\\Redis'
+   docker compose exec -u www-data app php occ config:system:set memcache.local --value='\OC\Memcache\APCu'
+   docker compose exec -u www-data app php occ config:system:set memcache.locking --value='\OC\Memcache\Redis'
    docker compose exec -u www-data app php occ config:system:set redis host --value=redis
    ```
-   👉 Explication : Évite les conflits d'accès simultanés aux fichiers et accélère le chargement de l'interface Web.
+   👉 Explication : Configure le cache local et le verrouillage transactionnel ; voir la [documentation officielle](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/caching_configuration.html).
 
 3. Le service `cron` défini dans Compose exécute `/cron.sh`, qui lance les tâches Nextcloud. Vérifier le journal et l'état de cette tâche ; ne pas utiliser `occ status` comme tâche cron.
 

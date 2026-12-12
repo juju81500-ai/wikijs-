@@ -1,6 +1,6 @@
 # Déployer Bareos 25 sur Debian 13
 
-- **OS / Version** : Debian 13 Trixie x86-64; Bareos 25 community, dépôt validé
+- **OS / Version** : Debian 13 Trixie x86-64; Bareos 25 visé, disponibilité du dépôt à confirmer
 - **Type de fiche** : Installation/Déploiement
 - **Périmètre** : Director, Storage Daemon, File Daemon et catalogue PostgreSQL dans un lab
 - **Catégorie** : Sauvegarde réseau et restauration granulaire
@@ -18,7 +18,7 @@ Définir clients, FileSets, schedules, pools/volumes, rétention catalogue et [[
 
 Fiche simple : [installer les paquets Bareos](../../../../01-fiches-simples/debian/13/vie-du-logiciel/bareos/fiche-simple-vm-debian-13-bareos-installer-paquets.md).
 
-Choisir Bareos 25 et le dépôt communautaire stable/current compatible avec Trixie. Télécharger le script de dépôt officiel dans un fichier, vérifier l'origine et lire les modifications avant exécution; ne pas lancer un script réseau non inspecté en root.
+Le dépôt communautaire `current` n'est pas figé sur Bareos 25 : ses [métadonnées Debian 13](https://download.bareos.org/current/Debian_13/Release) indiquaient `26.0.0~pre1810.f7376a7a1` le 11 décembre 2026. Ne pas suivre ce dépôt pour installer 25 sans vérifier sa version candidate. La disponibilité d'un dépôt communautaire 25 pour Debian 13 n'est pas établie ici ; le [manuel Bareos](https://docs.bareos.org/IntroductionAndTutorial/InstallingBareos.html) donne un exemple de dépôt 25 sur abonnement. Avant de poursuivre, obtenir un dépôt officiel correspondant à la version et à la licence ; sinon arrêter. Télécharger son script dans un fichier, vérifier l'origine et lire les modifications avant exécution ; ne pas lancer un script réseau non inspecté en root.
 
 ```bash
 sudo apt update

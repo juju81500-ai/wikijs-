@@ -19,6 +19,9 @@ C'est un projet **collaboratif et open source dans son esprit** : les contributi
 | [04-questions-reponses](04-questions-reponses) | Fiches Q/R et de réparation/dépannage. |
 | [05-hardening-ais-cyber](05-hardening-ais-cyber) | Durcissement et bonnes pratiques de cybersécurité. |
 | [06-documentation-ext](06-documentation-ext) | Aide-mémoire, liens vers documentations officielles, communautés, veille CVE (liens et résumés, pas de copie). |
+| [07-documentation-logiciels](07-documentation-logiciels/readme.md) | Catalogue des logiciels, fiches existantes, versions et méthodes d'installation documentées. |
+
+Pour apprendre depuis le début : [terminal Linux, PowerShell et automatisation](00-cours-theoriques/terminal-automatisation/readme.md).
 
 La structure et les responsabilités de `00-administration` sont décrites dans son [index](00-administration/readme.md).
 
@@ -48,6 +51,7 @@ Prérequis : une instance Wiki.js 2.x fonctionnelle, Python 3.
 > L'organisation des documents et les anciens chemins compatibles sont récapitulés dans l'[index de `00-administration`](00-administration/readme.md).
 
 Pour lancer les contrôles et suivre les sources publiques, consulter l'[outil CLI Pack Master](tools/pack-master/readme.md).
+Sa commande `publish` propose aussi une [publication GitHub après sélection et confirmation](tools/pack-master/readme.md#publier-ses-changements-sur-github), sans supprimer la copie locale.
 
 ## Contribuer, sécurité
 

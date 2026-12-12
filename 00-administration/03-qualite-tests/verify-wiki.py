@@ -15,6 +15,7 @@ DOCUMENT_DIRECTORIES = (
     "04-questions-reponses",
     "05-hardening-ais-cyber",
     "06-documentation-ext",
+    "07-documentation-logiciels",
 )
 ASSET_SUFFIXES = {".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp"}
 IMPORTED_EXTERNAL_REPOSITORIES = (Path("05-referentiel-github/nivvlem-tssr"),)
