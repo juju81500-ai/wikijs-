@@ -19,9 +19,9 @@ Identifier les erreurs système et les blocages de pare-feu sur pfSense CE, à p
 2. Contrôler les blocages du pare-feu :
    `Status > System Logs > Firewall` : filtrer par interface et par action `block`
    👉 Explication : Permet de vérifier qu'un flux bloqué l'est par une règle attendue.
-3. Lire les dernières lignes du journal système depuis le shell (option 8) :
-   `clog /var/log/system.log | tail -n 100`
-   👉 Explication : `clog` lit le fichier de journal avec sa signature interne ; `tail` limite l'affichage aux événements récents.
+3. Lire les dernières lignes du journal système depuis le shell (option 8), sur CE 2.5.0 et versions ultérieures :
+   `tail -n 100 /var/log/system.log`
+   👉 Explication : avant CE 2.5.0, utiliser `clog /var/log/system.log | tail -n 100` pour le format circulaire ([Netgate](https://docs.netgate.com/pfsense/en/latest/monitoring/logs/manage.html)).
 4. Rechercher les erreurs noyau :
    `dmesg | grep -iE 'error|fail|panic' | tail -n 50`
    👉 Explication : Détecte les erreurs matérielles ou pilotes (interfaces vtnet, disques) absentes des journaux applicatifs.

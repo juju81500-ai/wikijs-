@@ -15,13 +15,12 @@ Prouver que l'image n'est ni corrompue ni modifiée.
 
 1. Comparer l'empreinte SHA-256 de l'archive :
    ```sh
-   sha256sum -c pfSense-CE-VERSION-RELEASE-amd64.iso.gz.sha256
-   sha256sum pfSense-CE-VERSION-RELEASE-amd64.iso.gz
+   sha256sum netgate-installer-VERSION-amd64.iso.gz
    ```
-   👉 Explication : doit afficher `OK`; sous FreeBSD utiliser `sha256` et comparer à la valeur du fichier `.sha256`.
+   👉 Explication : remplacer `VERSION` selon le nom téléchargé ; sous FreeBSD utiliser `sha256`. Comparer la valeur à celle de la [page officielle des sommes de contrôle](https://www.netgate.com/hubfs/pfSense-plus-installer-checksums.txt) pour ce fichier.
 
-2. Comparer l'empreinte avec celle affichée sur la page officielle de téléchargement ou de la documentation Netgate, obtenue par un second canal.
-   👉 Explication : pfSense CE ne fournit pas de signature [[Glossary:GPG]] pour l'ISO : la somme de contrôle issue de deux canaux HTTPS distincts limite le risque.
+2. Vérifier la somme avant décompression conformément à la [documentation Netgate](https://docs.netgate.com/pfsense/en/latest/install/download-installer-image.html).
+   👉 Explication : la somme publiée correspond à l'archive compressée.
 
 ## 2. Production — Contrôles
 
@@ -29,11 +28,11 @@ Conserver la preuve de vérification avec l'image archivée.
 
 ## 3. Production — Sécurité
 
-Une empreinte différente impose de supprimer l'ISO et de la retélécharger depuis un autre miroir.
+Une empreinte différente impose de supprimer l'archive et de la retélécharger depuis Netgate.
 
 ## Validation et retour arrière
 
-- **Validation** : `OK` pour le SHA-256.
+- **Validation** : les deux valeurs SHA-256 sont identiques.
 - **Retour arrière** : restaurer le snapshot ou la sauvegarde pris avant l'étape; consigner l'écart avant de poursuivre.
 
 ## Si le problème n'est pas résolu

@@ -1,17 +1,17 @@
 # Elastic Stack
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-elk-stack.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés pour Elasticsearch : 9.5.0 et 9.4.0, parmi les versions du [journal Elasticsearch](https://www.elastic.co/docs/release-notes/elasticsearch). Les autres composants ont leurs propres notes de version.
+Dans la branche stable **9.5**, les versions Elasticsearch, Kibana et Logstash vérifiées sont **9.5.9** (22 décembre 2026). Les autres composants Elastic possèdent leurs propres notes et calendriers ; ne pas déduire leur numéro de celui d'un composant sans le vérifier.
 
-- [Historique, versions ou notes de l'éditeur](https://www.elastic.co/docs/release-notes/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Elasticsearch 9.5.9 (archive officielle)](https://www.elastic.co/downloads/past-releases/elasticsearch-9-5-9).
+- [Notes de version Elastic](https://www.elastic.co/docs/release-notes/).
 ## Installation et exploitation
 
 Installer Elasticsearch puis Kibana et les collecteurs selon les guides propres à chaque composant ; activer authentification et TLS, tester l'ingestion.

@@ -31,7 +31,7 @@ Référence : [Microsoft Learn — Joindre un ordinateur à un domaine](https://
 
 ## 🧪 1. Hors-Production (Lab / Test / POC)
 1. Vérification de la résolution DNS du domaine :
-   `Test-Connection -TargetName "lab.local" -Count 2`
+   `Test-Connection -ComputerName "lab.local" -Count 2`
    👉 Explication : S'assure que le poste client interroge bien le contrôleur de domaine DNS.
 2. Jonction simple au domaine sans ciblage d'OU :
    `Add-Computer -DomainName "lab.local" -Credential (Get-Credential) -Restart`
@@ -48,5 +48,7 @@ Référence : [Microsoft Learn — Joindre un ordinateur à un domaine](https://
 
 ## 🔒 3. Production — Façon Sécurisée (Hardening & Isolation Enterprise)
 1. Pré-création sécurisée du compte ordinateur (Offline Domain Join / Provisioning dsa.msc) :
-   `djoin.exe /provision /domain "lab.local" /machine "WIN11-PC01" /policypaths "OU=Postes_Windows11,DC=lab,DC=local" /savefile "C:\provision.txt"`
-   👉 Explication : Prépare le jeton de jonction chiffré sur le contrôleur de domaine sans transmettre d'identifiants d'administration sur le réseau client.
+   `djoin.exe /provision /domain "lab.local" /machine "WIN11-PC01" /machineou "OU=Postes_Windows11,DC=lab,DC=local" /savefile "C:\provision.txt"`
+   👉 Explication : Prépare les données de jonction sans transmettre d'identifiants d'administration au client. Protéger le fichier et le transférer par un canal sécurisé.
+
+Références : [Test-Connection Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-connection?view=powershell-5.1) ; [Djoin](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/ff793312(v=ws.11)) ; [jonction hors ligne](https://learn.microsoft.com/en-us/windows-server/remote/remote-access/directaccess/directaccess-offline-domain-join).

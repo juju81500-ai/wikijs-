@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-haproxy.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-L’index des manuels expose les différentes branches, dont 2.8 et 3.0 ; choisir exactement celle du binaire.
+Contrôle du 2026-12-27 : la branche stable la plus récente est HAProxy [3.5.2](https://www.haproxy.org/#docs) ; la branche LTS courante est [3.4.11](https://www.haproxy.org/#docs). La 3.6-dev2 est en développement, pas une version de production. Les manuels 2.8 et 3.0 conservés ci-dessous sont des références historiques.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la branche et le cycle de vie avant intervention.
 
 ## Installation et exploitation
 

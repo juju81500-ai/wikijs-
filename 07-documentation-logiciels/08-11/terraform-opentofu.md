@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-OpenTofu : [v1.13.11](https://github.com/opentofu/opentofu/releases/tag/v1.13.11) (2026-11-30), [v1.10.8](https://github.com/opentofu/opentofu/releases/tag/v1.10.8) (2025-12-08), [v1.7.0](https://github.com/opentofu/opentofu/releases/tag/v1.7.0) (2024-04-30). Terraform : les [archives HashiCorp](https://releases.hashicorp.com/terraform/) contiennent notamment 0.12.0, 1.0.0 et 1.17.3.
+Terraform : dernière version référencée dans les archives officielles, [1.17.3](https://releases.hashicorp.com/terraform/1.17.3/). OpenTofu : dernière publication vérifiée, [v1.13.13](https://github.com/opentofu/opentofu/releases/tag/v1.13.13) (2026-12-22). Ces deux outils ont des cycles de versions distincts.
 
 [Guide officiel d’installation ou de téléchargement](https://developer.hashicorp.com/terraform/install) · [Historique, versions ou compatibilité](https://opentofu.org/docs/intro/install/).
 - [Versions Terraform](https://github.com/hashicorp/terraform/releases)
@@ -29,7 +30,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- La fiche complète vise **OpenTofu 1.13.2 sur Debian 13 amd64** ; son installation APT ne fixe pas automatiquement cette version. Contrôler et épingler la version retenue selon le [guide OpenTofu 1.13 pour Debian](https://opentofu.org/docs/v1.13/intro/install/deb/). Les fiches Terraform ci-dessous concernent l'autre produit.
+- La fiche complète vise **OpenTofu 1.13.2 sur Debian 13 amd64**, antérieure à la 1.13.13 courante ; son installation APT ne fixe pas automatiquement cette version. Contrôler et épingler la version retenue selon le [guide OpenTofu 1.13 pour Debian](https://opentofu.org/docs/v1.13/intro/install/deb/). Les fiches Terraform ci-dessous concernent l'autre produit.
 - [Terraform / OpenTofu](../../01-fiches-simples/logiciels/09-automatisation-deploiement-et-iac/fiche-simple-terraform-opentofu.md)
 - [OpenTofu 1.13 sur Debian 13](../../02-fiches-completes/debian/13/installation-deploiement/120-deploiement-opentofu-1-13-debian-13.md)
 - [OpenTofu Cadrer Version](../../01-fiches-simples/debian/13/vie-du-logiciel/opentofu/fiche-simple-vm-debian-13-opentofu-cadrer-version.md)

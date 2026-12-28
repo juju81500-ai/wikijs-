@@ -22,8 +22,8 @@ Télécharger le Compose et le `.env` officiels dans un dossier protégé.
 
 2. Télécharger les fichiers :
    ```bash
-   sudo curl -fL https://raw.githubusercontent.com/grokability/snipe-it/master/docker-compose.yml -o docker-compose.yml
-   sudo curl -fL https://raw.githubusercontent.com/grokability/snipe-it/master/.env.docker -o .env
+   sudo curl -fL https://raw.githubusercontent.com/grokability/snipe-it/v8.8.3/docker-compose.yml -o docker-compose.yml
+   sudo curl -fL https://raw.githubusercontent.com/grokability/snipe-it/v8.8.3/.env.docker -o .env
    sudo chmod 0600 .env
    ```
    👉 Explication : Récupère les fichiers amont et protège `.env`, qui contiendra des secrets.

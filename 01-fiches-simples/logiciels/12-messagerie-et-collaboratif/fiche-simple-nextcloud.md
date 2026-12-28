@@ -2,7 +2,7 @@
 
 - **Environnement** : [[Glossary:VM]] (Debian 12)
 - **OS / Version** : Debian 12 (bookworm)
-- **Version** : Nextcloud 29.x (archive officielle, à vérifier sur la version déployée)
+- **Version** : Nextcloud 33.0.12 (archive officielle ; fin de maintenance prévue en février 2027)
 - **Catégorie** : Messagerie et collaboratif
 - **Tags** : `[debian-12]`, `[nextcloud]`, `[cloud]`, `[php]`, `[hardening]`
 
@@ -30,11 +30,11 @@ sudo mysql -e "GRANT ALL PRIVILEGES ON nextcloud.* TO 'nc_user'@'localhost';"
 3. Téléchargement et extraction de l'archive officielle :
 ```bash
 cd /tmp
-wget https://download.nextcloud.com/server/releases/latest.tar.bz2
-sudo tar -xjf latest.tar.bz2 -C /var/www/
+wget https://download.nextcloud.com/server/releases/nextcloud-33.0.12.tar.bz2
+sudo tar -xjf nextcloud-33.0.12.tar.bz2 -C /var/www/
 sudo chown -R www-data:www-data /var/www/nextcloud
 ```
-👉 Explication : Télécharge la dernière version stable depuis le site officiel de Nextcloud et place l'application dans `/var/www/nextcloud`, propriété de l'utilisateur du serveur web. Vérifier la somme de contrôle publiée par l'éditeur sur la version déployée.
+👉 Explication : Télécharge la version 33.0.12 compatible avec PHP 8.2 de Debian 12 et place l'application dans `/var/www/nextcloud`. Vérifier la somme de contrôle publiée par l'éditeur.
 
 4. Installation en ligne de commande via `occ` :
 ```bash

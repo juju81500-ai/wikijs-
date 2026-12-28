@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-phpipam.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases identifiées : 1.9.1, 1.9.2 et 1.9.3. Consulter les archives et vérifier la compatibilité PHP/base avant installation ou migration.
+Contrôle du 2026-12-27 : la dernière release phpIPAM repérée est [1.9.5](https://github.com/phpipam/phpipam/releases/tag/1.9.5). Les références 1.9.1 à 1.9.3 sont dépassées ; consulter les archives et vérifier la compatibilité PHP/base avant installation ou migration.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la compatibilité PHP/base et le cycle de vie avant migration.
 
 ## Installation et exploitation
 

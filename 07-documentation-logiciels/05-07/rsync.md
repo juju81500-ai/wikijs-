@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'archive officielle conserve notamment les versions source 0.1, 1.0 et 2.0.0 ainsi que leurs successeurs ; vérifier la version locale et celle de l'hôte distant.
+**Suivi des versions : 2026-12**
+
+La dernière version publiée par le projet est rsync 3.4.4 (2026-06-08), après la série de correctifs de sécurité 3.4.1. Vérifier les correctifs de sécurité, la version locale et celle de l'hôte distant ; les anciennes archives 0.x et 1.x sont historiques. [Historique officiel rsync](https://download.samba.org/pub/unpacked/rsync/rsync-web/).
 
 ## Installation et mise en service
 

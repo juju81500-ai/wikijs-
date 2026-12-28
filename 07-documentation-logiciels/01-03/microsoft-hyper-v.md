@@ -1,17 +1,17 @@
 # Microsoft Hyper-V
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-microsoft-hyper-v.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : le [guide d'installation Microsoft](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v) cite Windows Server 2016, 2019, 2022 et 2025. Ce sont des versions de Windows Server, pas des numéros indépendants d'Hyper-V.
+Hyper-V n'a pas de numéro de version indépendant : c'est un rôle/fonctionnalité de Windows. Le système hôte Windows Server le plus récent documenté est **Windows Server 2025** ; 2016, 2019 et 2022 sont des générations antérieures, pas des versions d'Hyper-V. Les fonctions dépendent de l'édition et de la version de Windows hôte.
 
+- [Présentation officielle Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview).
 - [Historique, versions ou notes de l'éditeur](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Sur Windows Server compatible, vérifier virtualisation matérielle, installer le rôle Hyper-V, redémarrer puis créer réseau virtuel et VM pilote.

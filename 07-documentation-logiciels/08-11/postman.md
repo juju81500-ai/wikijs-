@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Les notes de l’application et de la CLI sont séparées. La liste de versions de l’application n’était pas lisible dans le contenu serveur consulté ; numéros historiques à compléter depuis la page interactive.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Postman est une plateforme SaaS et une application qui reçoit des mises à jour continues ; l’application et la CLI ont des notes de version distinctes. La page officielle de notes consultée ne donne pas de numéro stable global et le numéro de version courant de l’application n’a pas pu être confirmé : référence non confirmée à cette date. Vérifier la page des notes au moment du téléchargement.
 
 [Guide officiel d’installation ou de téléchargement](https://learning.postman.com/docs/getting-started/installation/installation-and-updates/) · [Historique, versions ou compatibilité](https://www.postman.com/release-notes/).
 - [Notes de l’application Postman](https://www.postman.com/release-notes/postman-app/)

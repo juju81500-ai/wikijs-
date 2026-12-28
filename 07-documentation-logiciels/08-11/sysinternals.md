@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Aucun numéro global de suite fiable identifié : relever la version propre à chaque outil. La fiche Sysmon identifie la version 15.3 et distingue aussi son édition Linux.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Sysinternals est une suite d’outils aux versions indépendantes, sans numéro global. Pour Sysmon sur Windows, la page Microsoft indique [v15.31](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) ; vérifier séparément l’édition Linux et les versions de chaque autre utilitaire.
 
 [Guide officiel d’installation ou de téléchargement](https://learn.microsoft.com/en-us/sysinternals/downloads/) · [Historique, versions ou compatibilité](https://learn.microsoft.com/en-us/sysinternals/).
 - [Sysmon, produit individuel et édition Linux](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)

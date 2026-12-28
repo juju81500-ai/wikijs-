@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/13-poste-de-travail-et-vdi/fiche-logiciel-citrix-virtual-apps-and-desktops.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-La documentation distingue versions courantes et LTSR ; le guide courant identifié porte sur Virtual Apps and Desktops 7 2603. Choisir le portail correspondant aux composants installés.
+Contrôle du 2026-12-27 : la documentation courante est publiée sous le nom Citrix DaaS Local [2611](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/current-release/current-release.html) (publication indiquée le 25 décembre 2026). Choisir séparément la branche LTSR applicable et vérifier les composants centraux et VDA ; la documentation de la version courante n’est pas une référence LTSR.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la branche, les composants et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 
@@ -20,7 +22,7 @@ Avant toute opération : vérifier les prérequis officiels, les droits et licen
 
 ## Procédures existantes dans le pack
 
-Les fiches simples ci-dessous visent Windows Server 2022 ; elles ne figent pas de version CVAD. Le [parcours Citrix 2603](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/current-release/install-configure.html) distingue composants centraux et VDA : vérifier séparément leur matrice OS et leur branche LTSR ou Current Release. Aucune compatibilité précise n'est déduite des fiches locales.
+Les fiches simples ci-dessous visent Windows Server 2022 ; elles ne figent pas de version CVAD. Le [parcours Citrix 2611](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/current-release/current-release.html) distingue composants centraux et VDA : vérifier séparément leur matrice OS et la version LTSR applicable, dont le numéro n’est pas confirmé ici. Aucune compatibilité précise n'est déduite des fiches locales.
 
 - [prérequis et limites Citrix CVAD](../../01-fiches-simples/windows/server-2022/vie-du-logiciel/citrix-virtual-apps-and-desktops/fiche-simple-windows-server-2022-citrix-cvad-prerequis-limites.md)
 - [installer Citrix CVAD](../../01-fiches-simples/windows/server-2022/vie-du-logiciel/citrix-virtual-apps-and-desktops/fiche-simple-windows-server-2022-citrix-cvad-installer.md)

@@ -24,7 +24,6 @@ Périmètre : uniquement les fiches produit `fiche-logiciel-*` des familles gest
 
 - [Cacti](cacti.md)
 - [Centreon](centreon.md)
-- [Splunk Cloud](cloud.md)
 - [Datadog](datadog.md)
 - [Dynatrace](dynatrace.md)
 - [Elastic Stack](elk-stack.md)
@@ -33,6 +32,7 @@ Périmètre : uniquement les fiches produit `fiche-logiciel-*` des familles gest
 - [Observium](observium.md)
 - [Prometheus + Grafana](prometheus-grafana.md)
 - [PRTG Network Monitor](prtg-network-monitor.md)
+- [Splunk Cloud](cloud.md)
 - [Splunk Enterprise](splunk-enterprise.md)
 - [Zabbix](zabbix.md)
 ## 03 — Virtualisation et conteneurisation

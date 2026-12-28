@@ -1,17 +1,17 @@
 # Zabbix
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-zabbix.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 7.0 et les branches précédentes citées dans le guide de migration 7.0.
+La documentation officielle actuelle est celle de la branche **Zabbix 8.0**, qui succède à la branche 7.0 citée précédemment. Cette page de nouveautés confirme la branche ; le dernier numéro de correctif de maintenance n'est pas confirmé ici.
 
+- [Nouveautés de Zabbix 8.0](https://www.zabbix.com/documentation/current/en/manual/whatsnew).
 - [Historique, versions ou notes de l'éditeur](https://www.zabbix.com/documentation/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Choisir version, OS, base et serveur web sur la page de téléchargement ; installer serveur, interface et agent suivant les instructions générées.

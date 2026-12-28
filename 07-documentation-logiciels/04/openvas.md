@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-openvas.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ OpenVAS est le scanner au sein d'un ensemble Greenbone ; distinguer scanner, ges
 
 ## Versions et historique
 
-Le scanner publie notamment 23.53.1 et 23.52.16 ; ces numéros ne sont pas ceux de tous les composants GVM.
+Pour le composant scanner OpenVAS, la dernière publication est **23.54.2** (22 décembre 2026), qui remplace 23.53.1 ; les numéros restent propres à chaque composant GVM : [publication officielle du scanner](https://github.com/greenbone/openvas-scanner/releases/tag/v23.54.2).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -36,4 +38,4 @@ Voir les fiches complémentaires ci-dessous.
 - [Documentation Greenbone](https://docs.greenbone.net/)
 - [Versions du scanner](https://github.com/greenbone/openvas-scanner/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

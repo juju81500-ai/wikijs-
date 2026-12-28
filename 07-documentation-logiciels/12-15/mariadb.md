@@ -2,15 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-mariadb.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les notes officielles recensent notamment les séries 10.6, 10.11, 11.4, 11.8 et 12.3, avec archives des anciennes versions. Le pack contient une procédure MariaDB 11, à vérifier contre la version installée.
+Contrôle du 2026-12-27 : les notes officielles identifient [MariaDB 12.3](https://mariadb.com/docs/release-notes/community-server/12.3) comme série LTS, [13.1](https://mariadb.com/docs/release-notes/community-server/13.1) comme rolling et [13.2](https://mariadb.com/docs/release-notes/community-server/13.2) comme développement. Le numéro de correctif courant n’est pas confirmé dans la page d’index ; vérifier le paquet exact et son support avant mise à niveau. La procédure MariaDB 11 du pack n’est pas une consigne pour les branches plus récentes.
 
-Les [notes Community Server](https://mariadb.com/docs/release-notes/community-server/) distinguent 12.3 (série stable à long terme), 13.1 (rolling) et 13.2 (développement). Une version historique mentionnée ne préjuge pas de son cycle de maintenance ni de la version des paquets de distribution.
-
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence de branche ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier le numéro de correctif, l’édition et le cycle de maintenance avant intervention.
 
 ## Installation et exploitation
 

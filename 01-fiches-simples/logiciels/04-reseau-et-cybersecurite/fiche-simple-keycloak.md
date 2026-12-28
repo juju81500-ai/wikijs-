@@ -23,12 +23,12 @@ java -version
 2. Téléchargement et extraction de la distribution :
 ```bash
 cd /opt
-sudo curl -LO https://github.com/keycloak/keycloak/releases/download/26.0.7/keycloak-26.0.7.zip
-sudo unzip keycloak-26.0.7.zip
-sudo ln -s /opt/keycloak-26.0.7 /opt/keycloak
+sudo curl -fLO https://github.com/keycloak/keycloak/releases/download/26.8.4/keycloak-26.8.4.zip
+sudo unzip keycloak-26.8.4.zip
+sudo ln -s /opt/keycloak-26.8.4 /opt/keycloak
 ls /opt/keycloak/bin
 ```
-👉 Explication : Télécharge la version 26.0.7 (numéro à vérifier, une version plus récente peut être publiée), l'extrait dans `/opt` et crée le lien `/opt/keycloak`. La commande `ls` doit afficher `kc.sh`.
+👉 Explication : Télécharge la version 26.8.4 (numéro à vérifier, une version plus récente peut être publiée), l'extrait dans `/opt` et crée le lien `/opt/keycloak`. La commande `ls` doit afficher `kc.sh`.
 
 3. Démarrage en mode développement avec un administrateur de démonstration :
 ```bash
@@ -49,7 +49,7 @@ curl -I http://127.0.0.1:8080/admin/
 1. Création d'un compte de service et d'un dossier de données :
 ```bash
 sudo useradd --system --home /opt/keycloak --shell /usr/sbin/nologin keycloak
-sudo chown -R keycloak:keycloak /opt/keycloak-26.0.7
+sudo chown -R keycloak:keycloak /opt/keycloak-26.8.4
 ```
 👉 Explication : Crée un compte système sans shell pour exécuter Keycloak et lui donne la propriété de sa distribution.
 
@@ -78,9 +78,9 @@ curl -I https://auth.entreprise.lan/admin/
 
 2. Restriction des droits sur la distribution et sur la configuration :
 ```bash
-sudo chown -R root:keycloak /opt/keycloak-26.0.7
-sudo chmod -R o-rwx /opt/keycloak-26.0.7
-ls -ld /opt/keycloak-26.0.7
+sudo chown -R root:keycloak /opt/keycloak-26.8.4
+sudo chmod -R o-rwx /opt/keycloak-26.8.4
+ls -ld /opt/keycloak-26.8.4
 ```
 👉 Explication : Seul root modifie les fichiers, le compte `keycloak` les lit et les exécute. Les autres utilisateurs n'ont aucun accès.
 

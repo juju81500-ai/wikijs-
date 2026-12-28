@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-La page des versions associe les noms de versions aux branches et à leur état ; consulter les notes de la version ciblée avant une montée de version.
+**Suivi des versions : 2026-12**
+
+La branche stable la plus récente est Umbrella 21.2.2 ; Tentacle 20.2.6 reste une branche active. Squid 19.2.8 a atteint sa fin de vie estimée le 2026-12-02. Pour la production, retenir une branche stable encore maintenue et vérifier les notes de mise à niveau. [Versions et état des branches Ceph](https://docs.ceph.com/en/latest/releases/).
 
 ## Installation et mise en service
 

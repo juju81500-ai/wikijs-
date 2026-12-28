@@ -1,18 +1,18 @@
 # OCS Inventory
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-ocs-inventory.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : ocsreports 2.12.6 et 2.12.5 ; le portail principal annonce également OCS Inventory 3.0.
+Le projet annonce **OCS Inventory 3.0** comme nouvelle version majeure (documentation officielle 3.x). Le dépôt officiel des versions de **ocsreports 2.x** publie **2.12.7** ; il s'agit d'une branche/commande distincte et ce numéro ne remplace pas la référence majeure 3.0. Le numéro de correctif de la branche 3.0 n'est pas indiqué par l'annonce consultée.
 
+- [Annonce officielle OCS Inventory 3.0](https://github.com/OCSInventory-NG/.github/blob/main/profile/README.md).
+- [ocsreports 2.12.7 (branche 2.x)](https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases/tag/2.12.7).
 - [Historique, versions ou notes de l'éditeur](https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases).
-- [Annonce et documentation OCS 3.0](https://wiki.ocsinventory-ng.org/) : ne pas confondre avec l'archive ocsreports 2.x.
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Identifier précisément génération serveur et agents, vérifier les prérequis de l'éditeur, installer serveur et base correspondants, puis enrôler un agent pilote.

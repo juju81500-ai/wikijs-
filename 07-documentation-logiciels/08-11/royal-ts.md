@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Les notes officielles identifient Royal TS pour Windows 7.00 à 7.04 ; cela ne versionne pas Royal TSX pour macOS.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La page officielle de téléchargement distingue les éditions : [Royal TS pour Windows 26.0](https://royalapps.com/ts/win/download) et [Royal TSX pour macOS 26.0.1](https://royalapps.com/ts/mac/download). Ces versions ne sont pas interchangeables.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.royalapps.com/) · [Historique, versions ou compatibilité](https://royalapps.com/ts/win/download).
 - [Téléchargement Royal TSX](https://royalapps.com/ts/mac/download)

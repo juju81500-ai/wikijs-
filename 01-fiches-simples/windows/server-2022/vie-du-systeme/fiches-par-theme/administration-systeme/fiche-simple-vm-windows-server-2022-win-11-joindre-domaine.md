@@ -40,9 +40,11 @@ Joindre un serveur ou un poste client à un domaine Active Directory (ex: `lab.l
 
 1. **Vérifier au préalable la résolution [[Glossary:DNS]] du domaine** :
    ```powershell
-   Test-Connection -TargetName "lab.local" -Count 2
+   Test-Connection -ComputerName "lab.local" -Count 2
    ```
    👉 *Explication : Tu contrôles que la machine communique bien avec les contrôleurs de domaine DNS.*
+
+   [Microsoft Learn — Test-Connection Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-connection?view=powershell-5.1)
 
 2. **Lancer la jonction au domaine et redémarrer** :
    ```powershell

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-La page des changements et celle des téléchargements retracent les versions, notamment la branche 2.6. Choisir le manuel correspondant à la branche réellement déployée.
+**Suivi des versions : 2026-12**
+
+Le projet publie OpenLDAP 2.7.2 comme version fonctionnelle courante et 2.6.16 comme version LTS courante. La branche 2.6 demeure donc pertinente lorsqu'une branche maintenue à long terme est requise ; choisir le manuel et les paquets correspondant à la branche déployée. [Téléchargements et versions OpenLDAP](https://www.openldap.org/software/download/).
 
 ## Installation et mise en service
 

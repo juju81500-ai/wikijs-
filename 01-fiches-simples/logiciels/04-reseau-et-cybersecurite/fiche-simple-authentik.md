@@ -2,7 +2,7 @@
 
 - **Environnement** : [[Glossary:VM]] (Debian 12)
 - **OS / Version** : Debian 12 (bookworm)
-- **Version** : Authentik 2024.x (conteneurs officiels via Docker Compose, tag à vérifier sur la version déployée)
+- **Version** : Authentik (conteneurs officiels via Docker Compose, tag à vérifier dans le fichier téléchargé)
 - **Catégorie** : Réseau et cybersécurité
 - **Tags** : `[debian-12]`, `[authentik]`, `[sso]`, `[mfa]`, `[docker]`, `[hardening]`
 
@@ -15,17 +15,23 @@ Déployer Authentik sur Debian 12 avec Docker Compose comme fournisseur d'identi
 1. Installation de Docker et de Docker Compose :
 ```bash
 sudo apt update
-sudo apt install -y docker.io docker-compose-plugin curl openssl
+sudo apt install -y ca-certificates curl openssl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian bookworm stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt update
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 sudo systemctl enable --now docker
 docker compose version
 ```
-👉 Explication : Installe Docker et le plugin Compose, active le démarrage du moteur Docker, puis affiche la version de Compose. Le paquet `docker-compose-plugin` n'est pas garanti dans les dépôts Debian 12 : si `apt` ne le trouve pas, utiliser le dépôt officiel Docker, à vérifier.
+👉 Explication : Ajoute le dépôt officiel Docker pour Debian 12, installe Docker et le plugin Compose, puis vérifie Compose.
 
 2. Création du dossier de déploiement et téléchargement du fichier Compose officiel :
 ```bash
 sudo mkdir -p /opt/authentik
 cd /opt/authentik
-sudo curl -L -o /opt/authentik/docker-compose.yml https://goauthentik.io/docker-compose.yml
+sudo curl -fL -o /opt/authentik/docker-compose.yml https://docs.goauthentik.io/compose.yml
 ```
 👉 Explication : Crée `/opt/authentik` et récupère le fichier Compose publié par le projet. Le fichier désigne les images et les volumes à utiliser, à vérifier sur la version déployée.
 
@@ -46,7 +52,7 @@ sudo docker compose pull
 sudo docker compose up -d
 sudo docker compose ps
 ```
-👉 Explication : Télécharge les images, lance la base PostgreSQL, Redis et le serveur Authentik, puis affiche l'état des conteneurs. Les services `server` et `worker` doivent être à l'état `running`.
+👉 Explication : Télécharge les images, lance PostgreSQL et Authentik, puis affiche l'état des conteneurs. Les services `server` et `worker` doivent être à l'état `running`.
 
 5. Première configuration du compte administrateur :
 ```bash

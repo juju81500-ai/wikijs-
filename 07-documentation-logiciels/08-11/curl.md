@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), [curl-8_23_0](https://github.com/curl/curl/releases/tag/curl-8_23_0), [curl-8_22_0](https://github.com/curl/curl/releases/tag/curl-8_22_0).
+Dernière version publiée vérifiée : [curl 8.24.0](https://github.com/curl/curl/releases/tag/curl-8_24_0) (2026-12-09). Les paquets des systèmes d’exploitation peuvent suivre un calendrier et un niveau de correctifs différents.
 
 [Guide officiel d’installation ou de téléchargement](https://curl.se/download.html) · [Historique, versions ou compatibilité](https://curl.se/changes.html).
 

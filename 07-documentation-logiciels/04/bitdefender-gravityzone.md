@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-bitdefender-gravityzone.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Console et agents de protection ; distinguer service cloud, appliance et composa
 
 ## Versions et historique
 
-Les notes Control Center mentionnent par exemple les versions d’agent 7.9.29.589 pour Windows et 7.8.0.200265 pour Linux. Ne pas les confondre avec la version de console.
+GravityZone est un service mis à jour en continu ; les notes publiques de décembre indiquent la livraison Control Center **6.79** ([notes éditeur](https://www.bitdefender.com/en-us/blog/businessinsights/whats-new-in-gravityzone-december-2026)). Les numéros d’agents dépendent de l’OS et du canal/tenant : les exemples Windows 7.9.29.589 et Linux 7.8.0.200265 déjà cités la dernière version des agents reste non confirmée au 27 décembre 2026 ; relever ceux proposés dans la console.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -34,4 +36,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Documentation GravityZone](https://www.bitdefender.com/business/support/en/77209-85158-gravityzone.html)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

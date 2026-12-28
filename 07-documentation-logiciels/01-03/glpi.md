@@ -1,17 +1,17 @@
 # GLPI
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-glpi.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 12.0.3 et 11.0.14.
+Dernière version publiée vérifiée : **GLPI 12.0.3**.
 
+- [GLPI 12.0.3](https://github.com/glpi-project/glpi/releases/tag/12.0.3).
 - [Historique, versions ou notes de l'éditeur](https://github.com/glpi-project/glpi/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Serveur web/PHP et base de données : suivre les prérequis puis l'assistant ; sauvegarder fichiers et base avant mise à niveau.

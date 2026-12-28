@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [1.150.0](https://github.com/microsoft/vscode/releases/tag/1.150.0), [1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1), [1.149.0](https://github.com/microsoft/vscode/releases/tag/1.149.0).
+Dernière version Stable publiée vérifiée : [Visual Studio Code 1.151.1](https://github.com/microsoft/vscode/releases/tag/1.151.1). Le canal Insiders et les extensions ont leurs versions distinctes.
 
 [Guide officiel d’installation ou de téléchargement](https://code.visualstudio.com/docs/setup/setup-overview) · [Historique, versions ou compatibilité](https://code.visualstudio.com/updates).
 
@@ -25,7 +26,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- La fiche complète vise **VS Code Stable 1.143.1 sur Debian 13 amd64** ; le dépôt APT Stable peut désormais proposer une version ultérieure et la commande d'installation ne fige pas 1.143.1. Contrôler le candidat, les extensions et les [notes de version](https://code.visualstudio.com/updates) avant toute mise à niveau.
+- La fiche complète vise **VS Code Stable 1.143.1 sur Debian 13 amd64**, version antérieure à la 1.151.1 courante ; le dépôt APT Stable peut proposer une version ultérieure et la commande d'installation ne fige pas 1.143.1. Contrôler le candidat, les extensions et les [notes de version](https://code.visualstudio.com/updates) avant toute mise à niveau.
 - [guide d'installation et de sécurisation des espaces de travail/extensions](../../02-fiches-completes/debian/13/installation-deploiement/80-deploiement-visual-studio-code-1-143-1-debian-13.md)
 - [fiche simple de validation](../../01-fiches-simples/debian/13/vie-du-logiciel/vs-code/fiche-simple-vm-debian-13-vscode-valider-installation.md)
 - [cadrer version et périmètre](../../01-fiches-simples/debian/13/vie-du-logiciel/vs-code/fiche-simple-vm-debian-13-vscode-version.md)

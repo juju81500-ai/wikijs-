@@ -1,17 +1,17 @@
 # OTRS
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-otrs.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères historiques : OTRS 2025.2.1 et 2024.7.1 ; [OTRS 2026.8.6](https://otrs.com/releasenote/otrs-2026-8-6/) est publié le 7 décembre 2026.
+Dernière version publiée vérifiée : **OTRS 2026.8.6**, note de version datée du 7 décembre 2026.
 
+- [OTRS 2026.8.6](https://otrs.com/releasenote/otrs-2026-8-6/).
 - [Historique, versions ou notes de l'éditeur](https://otrs.com/otrs-software-solutions/otrs/overview-release-notes-security-advisories/release-notes/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Identifier l'édition et le contrat, puis suivre les instructions propres à l'offre fournie par l'éditeur.

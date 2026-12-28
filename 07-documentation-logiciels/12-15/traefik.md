@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-traefik.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Branches 2.11 et 3.x documentées : exemples de releases identifiées 2.11.66, 3.7.22 et 3.8.2. Vérifier les changements de configuration avant migration.
+Contrôle du 2026-12-27 : la dernière release stable repérée est [Traefik Proxy 3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3). Les branches 2.11 et 3.0 ci-dessous documentent des références historiques ; vérifier les changements de configuration avant migration.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la branche et les changements requis avant migration.
 
 ## Installation et exploitation
 

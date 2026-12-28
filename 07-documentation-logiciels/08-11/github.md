@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-La page de notes Enterprise Server identifie la série 3.22 et ses correctifs 3.22.0 à 3.22.8 ; sélectionner une autre version dans le sélecteur GitHub Docs. GitHub.com évolue séparément.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La dernière publication vérifiée de GitHub Enterprise Server est [3.23.0](https://docs.github.com/en/enterprise-server@3.23/admin/release-notes) (2026-12-15). GitHub.com est un service à mises à jour continues sans numéro de version global public ; ses cycles sont distincts de ceux de GitHub Enterprise Server.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.github.com/en/enterprise-server/admin/installation) · [Historique, versions ou compatibilité](https://docs.github.com/en/enterprise-server/admin/release-notes).
 
@@ -24,7 +26,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- Les fiches simples ci-dessous concernent GitHub.com : elles ne constituent pas une installation GitHub Enterprise Server 3.22 ni un guide pour une ancienne appliance. Aucune fiche complète dédiée GitHub identifiée dans le pack.
+- Les fiches simples ci-dessous concernent GitHub.com : elles ne constituent pas une installation GitHub Enterprise Server 3.23 ni un guide pour une ancienne appliance. Aucune fiche complète dédiée GitHub identifiée dans le pack.
 - [Actions Secrets](../../01-fiches-simples/transverses/cloud-saas/github/fiche-simple-github-actions-secrets.md)
 - [Cles SSH](../../01-fiches-simples/transverses/cloud-saas/github/fiche-simple-github-cles-ssh.md)
 - [Compte](../../01-fiches-simples/transverses/cloud-saas/github/fiche-simple-github-compte.md)

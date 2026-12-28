@@ -18,9 +18,9 @@ Installer Snort depuis un dépôt approuvé et identifier la branche livrée.
    sudo apt update
    apt-cache policy snort
    ```
-   👉 Explication : Confirmer origine, branche, maintenance et dépendances avant installation.
+   👉 Explication : Debian 13 ne fournit pas de paquet `snort` dans ses dépôts. Si aucun paquet candidat ne provient d'un dépôt tiers approuvé, arrêter ici; confirmer origine, branche, maintenance et dépendances avant installation.
 
-2. Installer puis relever la version :
+2. Si un paquet candidat approuvé est disponible, l'installer puis relever la version :
    ```bash
    sudo apt install snort
    snort -V
@@ -49,4 +49,5 @@ Consigner version, origine du paquet, fichier de configuration et unité systemd
 ## Si le problème n’est pas résolu
 
 - [Snort IDS passif — documentation officielle](https://www.snort.org/documents)
+- [Debian — disponibilité du paquet Snort](https://packages.debian.org/trixie/snort)
 - [Étape suivante du guide](./fiche-simple-vm-debian-13-snort-configurer.md)

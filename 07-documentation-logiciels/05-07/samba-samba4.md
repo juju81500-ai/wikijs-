@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'historique du projet publie les notes des versions Samba, notamment 4.22, 4.23 et 4.24 ; relever la version exacte du paquet avant intervention.
+**Suivi des versions : 2026-12**
+
+Les correctifs de sécurité publiés le 2026-12-17 concernent Samba 4.25.4, 4.24.11 et 4.23.15 ; 4.25.4 est la branche la plus récente. Relever la version exacte du paquet et appliquer le correctif adapté à sa branche. [Historique et annonces officielles Samba](https://www.samba.org/samba/history/).
 
 ## Installation et mise en service
 

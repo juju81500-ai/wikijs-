@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-redis.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases identifiées : 8.8.6, 8.10.5 et 8.12.2. Contrôler édition et version du serveur avant de suivre les instructions.
+Contrôle du 2026-12-27 : la dernière release officielle repérée est [Redis 8.12.2](https://github.com/redis/redis/releases/tag/8.12.2). Les références 8.8.6 et 8.10.5 sont dépassées ; contrôler la version et l’offre Redis réellement déployées avant de suivre les instructions.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’offre, l’édition et le cycle de vie du serveur déployé.
 
 ## Installation et exploitation
 

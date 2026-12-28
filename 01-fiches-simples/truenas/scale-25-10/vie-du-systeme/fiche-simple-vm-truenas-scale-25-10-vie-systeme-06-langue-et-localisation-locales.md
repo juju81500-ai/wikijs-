@@ -14,16 +14,10 @@ Choisir la langue de l'interface et du système.
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. L'installateur TrueNAS est en anglais ; régler la langue de l'interface web dans : Système > Général > Localisation > Langue (Français).
-   ```bash
-   sudo midclt call system.general.config | python3 -m json.tool | grep -i language
-   ```
    👉 Explication : l'interface web s'affiche dans la langue choisie ; le système reste en anglais.
 
-2. Définir la langue en ligne de commande :
-   ```bash
-   sudo midclt call system.general.update '{"language": "fr"}'
-   ```
-   👉 Explication : équivalent de la modification dans la [[Glossary:GUI]].
+2. Utiliser le réglage de localisation de l'interface pour la langue.
+   👉 Explication : `language` n'est pas un champ de `system.general.update` dans l'[API 25.10](https://api.truenas.com/v25.10.0/api_methods_system.general.update.html).
 
 ## 2. Production — Contrôles
 

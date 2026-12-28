@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [azure-cli-2.94.1](https://github.com/Azure/azure-cli/releases/tag/azure-cli-2.94.1) (2026-12-07), [azure-cli-2.51.0](https://github.com/Azure/azure-cli/releases/tag/azure-cli-2.51.0) (2023-08-01), [azure-cli-2.17.0](https://github.com/Azure/azure-cli/releases/tag/azure-cli-2.17.0) (2020-12-29).
+Azure n’a pas de version globale de plateforme. La dernière version d’Azure CLI publiée vérifiée est [2.94.1](https://github.com/Azure/azure-cli/releases/tag/azure-cli-2.94.1) (2026-12-07) ; services, API et agents Azure ont leurs propres cycles.
 
 [Guide officiel d’installation ou de téléchargement](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) · [Historique, versions ou compatibilité](https://learn.microsoft.com/en-us/cli/azure/release-notes-azure-cli).
 - [Azure CLI en conteneur](https://learn.microsoft.com/en-us/cli/azure/run-azure-cli-docker)

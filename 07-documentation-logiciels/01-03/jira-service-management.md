@@ -1,17 +1,17 @@
 # Jira Service Management
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-jira-service-management.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Jira Service Management 5.12 et 4.20 pour la branche Data Center/Server.
+Pour **Jira Service Management Data Center**, la branche de notes la plus récente est **11.3.x**. Les anciennes branches 5.12 et 4.20 citées précédemment ne représentent plus la version courante ; le numéro de correctif le plus récent n'est pas confirmé par la page de synthèse consultée. Jira Service Management Cloud suit des déploiements continus et n'a pas de version client fixe.
 
+- [Notes Data Center 11.3.x](https://confluence.atlassian.com/servicemanagement/jira-service-management-11-3-x-release-notes-1689288960.html).
 - [Historique, versions ou notes de l'éditeur](https://confluence.atlassian.com/servicemanagement/jira-service-management-release-notes-780083086.html).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Cloud : créer le site et l'espace de service, configurer accès, canaux et files, puis tester avec un client pilote.

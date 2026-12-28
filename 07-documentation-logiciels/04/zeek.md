@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-zeek.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Analyse réseau produisant des journaux ; définir périmètre de capture, inter
 
 ## Versions et historique
 
-Les versions officielles incluent 9.0.2 et 8.0.12 ; sélectionner la documentation adaptée à la branche avant changement.
+La dernière version stable est **Zeek 9.0.2** ; la série 8 est distincte (8.0.12 dans les publications consultées). La référence 9.0.2 reste actuelle : [publication officielle](https://github.com/zeek/zeek/releases/tag/v9.0.2).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -57,4 +59,4 @@ Avant déploiement : inventorier système, architecture et dépendances, vérifi
 - [Installation](https://docs.zeek.org/en/current/install.html)
 - [Versions](https://github.com/zeek/zeek/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les publications du projet recensent notamment 1.4.3, 1.4.4, 1.4.5 et 1.4.6 ; vérifier la compatibilité entre versions de client et de dépôt avant mise à jour.
+**Suivi des versions : 2026-12**
+
+La dernière version stable confirmée est Borg 1.4.5 ; 1.4.6rc1 (2026-11-16) est une préversion, et 2.0.0b25 (2026-09-27) une bêta incompatible à traiter comme non-production. Vérifier la compatibilité entre clients et dépôts avant mise à jour. [Publications officielles du projet](https://github.com/borgbackup/borg/releases).
 
 ## Installation et mise en service
 

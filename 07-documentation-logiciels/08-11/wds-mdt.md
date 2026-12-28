@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-WDS est un rôle Windows Server, pas une version indépendante unique ; le tableau Microsoft distingue notamment Windows Server 2016, 2019, 2022 et 2025 et Windows 10/11. MDT et ADK ont leurs propres versions.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+WDS est un rôle de Windows Server, sans version indépendante du système ; la branche serveur la plus récente est Windows Server 2025 ([informations de version](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-windows-server-2025)). MDT et Windows ADK ont des versions séparées, mais leur version courante et leur statut de support n’ont pas pu être confirmés auprès d’une source officielle fiable lors de ce contrôle : références non confirmées.
 
 [Guide officiel d’installation ou de téléchargement](https://learn.microsoft.com/en-us/windows/deployment/windows-deployment-scenarios-and-tools) · [Historique, versions ou compatibilité](https://learn.microsoft.com/en-us/windows/deployment/wds-boot-support).
 

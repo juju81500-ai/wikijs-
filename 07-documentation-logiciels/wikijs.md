@@ -1,11 +1,18 @@
 # Wiki.js : versions et installations
 
 - **Tags** : `wikijs`, `versions`, `installation`, `docker`, `migration`
-- **Sources consultées** : 12 décembre 2026 ; vérifier les prérequis et notes de version avant déploiement.
+- **Suivi des versions** : 2026-12
 
 Wiki.js est un logiciel de documentation Web. Cette fiche oriente vers les procédures par branche ; elle ne suppose pas que les configurations 2.x et 3.x sont interchangeables.
 
 ## Versions et documentation
+
+Dernières références vérifiées dans les sources officielles en décembre 2026 :
+
+| Branche | Version de référence | Source officielle |
+|---|---|---|
+| 2.x | v2.5.317 (publication du 23 octobre 2026) | [Publication v2.5.317](https://github.com/requarks/wiki-v2/releases/tag/v2.5.317) |
+| 3.x | 3.12.0 (tag vérifié le 24 décembre 2026) | [Tags du dépôt officiel](https://github.com/Requarks/wiki/tags) |
 
 | Branche | Installations et sources | Couverture dans le pack |
 |---|---|---|

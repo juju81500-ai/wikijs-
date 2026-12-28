@@ -16,11 +16,8 @@ Utiliser des identifiants dédiés pour les automatisations.
 1. Créer un compte dédié : System > User Manager > Users > Add, nom `ADMIN-API`, groupe aux privilèges limités, sans accès shell.
    👉 Explication : permet d'automatiser sans utiliser de mot de passe humain.
 
-2. Installer le paquet `API` ou utiliser `pfSsh.php` en lecture et tester l'accès :
-   ```sh
-   curl -sk -u ADMIN-API:MOT_DE_PASSE_API https://IP_LAN/api/v2/status/system
-   ```
-   👉 Explication : `MOT_DE_PASSE_API` est le secret du compte dédié; la réponse [[Glossary:JSON]] prouve l'accès (selon le paquet [[Glossary:API]] installé).
+2. Choisir une solution d'automatisation compatible avec l'édition et la version installées, puis tester les droits du compte. [Netgate Nexus](https://docs.netgate.com/pfsense/en/latest/nexus/index.html) fournit une API pour pfSense Plus 25.07 et versions ultérieures.
+   👉 Explication : ne pas supposer qu'un paquet ou un point d'accès API tiers est installé sur pfSense CE ou Plus.
 
 ## 2. Production — Contrôles
 

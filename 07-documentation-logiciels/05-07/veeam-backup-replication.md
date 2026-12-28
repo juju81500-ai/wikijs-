@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'article de suivi constructeur présente les builds et versions, notamment 5, 6, 7, 8, 9, 10, 11, 12 et 13 ; les prérequis changent avec la version et le composant installé.
+**Suivi des versions : 2026-12**
+
+La version courante publiée de Veeam Backup & Replication est 13.2.0.193 (2026-12-01), branche 13.2 ; elle dépasse les générations 5 à 13 précédemment recensées. Les prérequis et chemins de mise à niveau varient selon la version et le composant installé. [Téléchargements et versions courantes Veeam](https://www.veeam.com/products/downloads/latest-version.html).
 
 ## Installation et mise en service
 

@@ -16,12 +16,12 @@ Repérer les erreurs et blocages anormaux.
 1. Consulter Status > System Logs > Firewall (filtre `block`) et Status > System Logs > System > General.
    👉 Explication : montre les paquets bloqués et les erreurs système.
 
-2. Rechercher en shell :
+2. Rechercher en shell (pfSense CE 2.5.0 / Plus 21.02 et versions ultérieures) :
    ```sh
-   clog /var/log/system.log | grep -iE 'error|fail|panic' | tail
-   clog /var/log/filter.log | grep block | tail -5
+   grep -iE 'error|fail|panic' /var/log/system.log | tail
+   grep block /var/log/filter.log | tail -5
    ```
-   👉 Explication : extrait les erreurs et les derniers blocages.
+   👉 Explication : extrait les erreurs et les derniers blocages. Avant CE 2.5.0 / Plus 21.02, utiliser `clog` sur chaque fichier avant le filtrage ([Netgate](https://docs.netgate.com/pfsense/en/latest/monitoring/logs/manage.html)).
 
 ## 2. Production — Contrôles
 

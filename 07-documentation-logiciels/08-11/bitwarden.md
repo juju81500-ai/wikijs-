@@ -6,9 +6,9 @@
 
 ## Versions et documentation
 
-Les versions ci-dessous concernent le serveur, et non chaque client Bitwarden.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v2026.11.3](https://github.com/bitwarden/server/releases/tag/v2026.11.3) (2026-12-09), [v2025.5.2](https://github.com/bitwarden/server/releases/tag/v2025.5.2) (2025-05-28), [v2024.1.0](https://github.com/bitwarden/server/releases/tag/v2024.1.0) (2024-01-09).
+Les versions concernent le serveur auto-hébergé, pas chaque client Bitwarden. Dernière publication officielle vérifiée : [v2026.11.4](https://github.com/bitwarden/server/releases/tag/v2026.11.4) (2026-12-15). Le service Bitwarden hébergé et les applications clientes suivent leurs propres cycles.
 
 [Guide officiel d’installation ou de téléchargement](https://bitwarden.com/help/install-on-premise-linux/) · [Historique, versions ou compatibilité](https://bitwarden.com/help/releasenotes/).
 - [Auto-hébergement Windows](https://bitwarden.com/help/install-on-premise-windows/)

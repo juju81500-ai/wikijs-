@@ -13,19 +13,14 @@ Obtenir l'image officielle de pfSense CE.
 
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Télécharger l'ISO depuis https://www.pfsense.org/download/ (Architecture [[Glossary:AMD64]], Installer = DVD Image (ISO), miroir au choix) puis sa somme de contrôle. En shell :
-   ```sh
-   mkdir -p ~/iso && cd ~/iso
-   curl -fLO https://MIROIR/pfSense-CE-VERSION-RELEASE-amd64.iso.gz
-   curl -fLO https://MIROIR/pfSense-CE-VERSION-RELEASE-amd64.iso.gz.sha256
-   ```
-   👉 Explication : `MIROIR` est l'adresse du miroir proposé par le site officiel et `VERSION` la version publiée (ex. 2.8.0); l'archive est compressée en gzip.
+1. Télécharger l'image AMD64 ISO du [Netgate Installer](https://docs.netgate.com/pfsense/en/latest/install/download-installer-image.html) depuis la boutique Netgate ; le téléchargement est gratuit mais nécessite un compte.
+   👉 Explication : l'installateur permet de choisir pfSense CE lors de l'installation ; vérifier l'archive compressée avant de la décompresser (étape 03).
 
 2. Décompresser l'image :
    ```sh
-   gunzip -k pfSense-CE-VERSION-RELEASE-amd64.iso.gz
+   gunzip -k netgate-installer-VERSION-amd64.iso.gz
    ```
-   👉 Explication : produit l'`.iso` utilisable par l'hyperviseur (`-k` conserve l'archive pour la vérification).
+   👉 Explication : remplacer `VERSION` selon le nom téléchargé, par exemple `v1.2-RELEASE` ; `-k` conserve l'archive vérifiée.
 
 3. Ranger l'ISO dans le stockage de l'hyperviseur (Proxmox : Datacenter > Stockage > ISO Images > Upload).
    👉 Explication : l'image devient sélectionnable à la création de la VM.
@@ -40,7 +35,7 @@ Télécharger uniquement depuis le site officiel de Netgate, en HTTPS.
 
 ## Validation et retour arrière
 
-- **Validation** : Fichiers `.iso.gz` et `.sha256` présents, taille cohérente (`ls -lh`).
+- **Validation** : Archive vérifiée et fichier `.iso` présent, taille cohérente (`ls -lh`).
 - **Retour arrière** : restaurer le snapshot ou la sauvegarde pris avant l'étape; consigner l'écart avant de poursuivre.
 
 ## Si le problème n'est pas résolu

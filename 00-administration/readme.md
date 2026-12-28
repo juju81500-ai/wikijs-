@@ -1,16 +1,24 @@
-# 00-administration — index
+# Administration du pack
 
-Ce dossier regroupe la gouvernance, l'exploitation Wiki.js, les contrôles qualité et les référentiels du pack. Les fiches simples (`01-fiches-simples/`) et les fiches complètes (`02-fiches-completes/`) ne sont pas concernées par cette réorganisation ; leurs chemins restent inchangés.
+Retrouvez ici les documents et outils pour organiser le pack, gérer Wiki.js et contrôler les fiches. Les documents restent à leurs emplacements actuels.
 
-## Arborescence
+## Accès rapide
 
-| Dossier | Rôle | Contenu |
-|---|---|---|
-| [01-gouvernance-architecture/](01-gouvernance-architecture) | Gouvernance et architecture | [Actions par phase](01-gouvernance-architecture/actions-par-phase.md), [Cycle de vie en 50 étapes](01-gouvernance-architecture/cycle-de-vie-50-etapes.md), [Vie du système](01-gouvernance-architecture/vie-du-systeme.md), [Arborescence Debian et RedHat](01-gouvernance-architecture/arborescence-mise-a-jour-familles-debian-et-redhat.md), [Parcours installation à production](01-gouvernance-architecture/parcours-installation-production-couverture-fiches-simples.md) |
-| [02-operations-wikijs/](02-operations-wikijs) | Opérations Wiki.js | [Import SSH Docker](02-operations-wikijs/guide-import-wikijs-2-5-317-par-ssh-docker.md), [Intégration Git](02-operations-wikijs/integration-wikijs-git.md), [Réinitialisation](02-operations-wikijs/reinitialiser-wikijs-docker-et-stockage-local.md), [Gestion des IDs](02-operations-wikijs/gestion-ids-import.md), [Règles d'automatisation](02-operations-wikijs/script-et-regles-d-automatisation-wiki.js), scripts `prepare-wikijs-import.py` et `verify-command-import.py` |
-| [03-qualite-tests/](03-qualite-tests) | Qualité et tests | [Liste de contrôle des tests](03-qualite-tests/liste-controle-tests-fiches-simples.md), [Rapport de test statique](03-qualite-tests/rapport-test-statique-fiches.md), [Rapport réel Debian 12](03-qualite-tests/rapport-test-reel-debian-12-laboratoire.md), [Matrice de contrôle fiches complètes et Q/R](03-qualite-tests/matrice-controle-fiches-completes-et-questions-reponses.md), scripts `verify-wiki.py` et `check-links.py` |
-| [04-referentiels-mapping/](04-referentiels-mapping) | Référentiels et mappings | [Matrice de contrôle des fiches simples (46 tâches)](04-referentiels-mapping/matrice-de-controle-des-fiches-simples-par-os-mise-a-jour-46-t.md), [Couverture logiciels](04-referentiels-mapping/matrice-couverture-logiciels-production-tssr-ais.md), [Catalogue des fiches](04-referentiels-mapping/catalogue-propositions-fiches-simples-par-os.md), [Compatibilité des versions](04-referentiels-mapping/compatibilite-versions-os-paquets-base.md), [mapping/](04-referentiels-mapping/mapping), données `txt.txt` (command blocks) |
-| [90-archives/](90-archives/readme.md) | Archives | Documents remplacés ou obsolètes, conservés tels quels ; voir l'[index des archives](90-archives/readme.md) |
+| Besoin | Où aller ? |
+|---|---|
+| Créer ou organiser une fiche | [Gouvernance et architecture](01-gouvernance-architecture/readme.md) |
+| Retrouver un sujet ou suivre une nouvelle fiche | [Suivi des sujets et logiciels](04-referentiels-mapping/suivi-sujets-logiciels.md) |
+| Importer le contenu ou gérer Wiki.js | [Opérations Wiki.js](02-operations-wikijs/readme.md) |
+| Vérifier une fiche ou consulter les tests | [Qualité et tests](03-qualite-tests/readme.md) |
+| Consulter les matrices, compatibilités et mappings | [Référentiels et mapping](04-referentiels-mapping/readme.md) |
+| Retrouver un ancien document | [Archives](90-archives/readme.md) — documents remplacés ou obsolètes |
+
+## GitHub et Wiki.js
+
+- [Publier des changements sur GitHub](../tools/pack-master/readme.md#publier-ses-changements-sur-github) : sélection des fichiers, aperçu, contrôles et confirmation.
+- [Préparer un arbre d'import Wiki.js pour Git ou copier-coller](02-operations-wikijs/integration-wikijs-git.md) : méthode avec export intermédiaire ; ne pas confondre avec la synchronisation directe du dépôt.
+- [Guide d'import par SSH et Docker](02-operations-wikijs/guide-import-wikijs-2-5-317-par-ssh-docker.md).
+- [Retour à l'accueil du pack](../readme.md).
 
 ## Scripts et rétrocompatibilité
 
@@ -41,7 +49,7 @@ Les contrôles `--check` nécessitent des arbres déjà générés. Pour créer 
 ## Maintenance périodique
 
 À chaque ajout ou déplacement :
-1. Placer le document dans le dossier correspondant à son rôle ; mettre à jour le tableau ci-dessus.
+1. Placer le document dans le dossier correspondant à son rôle ; mettre à jour l'index de cette rubrique.
 2. Lancer les quatre contrôles de la section « Scripts » et corriger tout écart avant de valider.
 
 Chaque trimestre :

@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [1.37.5](https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.5) (2026-11-01), [1.26.0](https://github.com/dani-garcia/vaultwarden/releases/tag/1.26.0) (2022-10-14), [0.10.0](https://github.com/dani-garcia/vaultwarden/releases/tag/0.10.0) (2018-07-13).
+Dernière version publiée vérifiée : [1.38.0](https://github.com/dani-garcia/vaultwarden/releases/tag/1.38.0) (2026-12-20). Le serveur communautaire et les clients officiels Bitwarden ont des calendriers et des compatibilités propres.
 
 [Guide officiel d’installation ou de téléchargement](https://github.com/dani-garcia/vaultwarden/wiki/Using-Docker-Compose) · [Historique, versions ou compatibilité](https://github.com/dani-garcia/vaultwarden/releases).
 

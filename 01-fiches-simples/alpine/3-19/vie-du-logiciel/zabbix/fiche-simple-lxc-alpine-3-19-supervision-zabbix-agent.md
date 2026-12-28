@@ -22,7 +22,7 @@ Installer l'agent Zabbix sur un conteneur Alpine Linux, le déclarer auprès du 
 
 2. Lister les fichiers installés pour repérer le fichier de configuration et le script de service :
    ```sh
-   apk info -L zabbix-agent | grep -E 'conf|init.d|bin/'
+   apk info -L zabbix-agent zabbix-agent-openrc | grep -E 'conf|init.d|bin/'
    ls /etc/init.d | grep zabbix
    ```
    👉 Explication : Les chemins réels dépendent du paquet installé. Les utiliser à la place de chemins supposés, et reprendre le chemin du fichier `.conf` dans les étapes suivantes.
@@ -63,8 +63,10 @@ Installer l'agent Zabbix sur un conteneur Alpine Linux, le déclarer auprès du 
 ## 🔒 3. Production — Façon Sécurisée
 1. Vérifier que les commandes distantes restent désactivées et que les sources sont limitées :
    ```sh
-   grep -E '^(EnableRemoteCommands|Server|ServerActive|Hostname)=' <fichier_conf>
+   grep -E '^(EnableRemoteCommands|AllowKey|DenyKey|Include|Server|ServerActive|Hostname)=' <fichier_conf>
    ```
-   👉 Explication : `EnableRemoteCommands=0` empêche le serveur d'exécuter des commandes shell sur le conteneur. Les valeurs `Server` et `ServerActive` ne doivent contenir que l'adresse du serveur Zabbix.
+   👉 Explication : les clés `system.run[*]` sont refusées par défaut; vérifier l'ordre des règles `AllowKey` et `DenyKey` et l'absence de `EnableRemoteCommands=1` (paramètre obsolète), y compris dans les fichiers `Include`. Les valeurs `Server` et `ServerActive` ne doivent contenir que l'adresse du serveur Zabbix.
 
 2. Ne pas exposer le port 10050 à Internet ni à des réseaux clients, et consigner le conteneur dans l'inventaire (étape 49 du cycle de vie).
+
+Sources : [paquet Alpine et service OpenRC](https://pkgs.alpinelinux.org/package/v3.19/community/x86_64/zabbix-agent-openrc), [règles de contrôle Zabbix](https://www.zabbix.com/documentation/6.4/en/manual/config/items/restrict_checks).

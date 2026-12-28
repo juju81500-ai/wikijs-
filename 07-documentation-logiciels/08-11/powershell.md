@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v7.7.1](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1), [v7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11), [v7.7.0](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0).
+Dernières versions publiées vérifiées : [PowerShell 7.7.1](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1) (branche STS) et [7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11) (branche LTS), toutes deux publiées le 2026-12-08. Vérifier la politique de support pour choisir la branche.
 
 [Guide officiel d’installation ou de téléchargement](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell) · [Historique, versions ou compatibilité](https://github.com/PowerShell/PowerShell/releases).
 
@@ -26,7 +27,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 ## Procédures du pack
 
 - [Parcours débutant : PowerShell et automatisation](../../00-cours-theoriques/terminal-automatisation/02-terminal-powershell.md).
-- [Fiche complète : PowerShell 7.6.9 MSI sur Windows 11 x64](../../02-fiches-completes/windows/client-11/installation-deploiement/85-administration-powershell-7-6-9-windows-11.md) ; ce jalon est distinct de Windows PowerShell 5.1. Les fiches Linux et Windows ci-dessous sont liées à leur OS respectif : aucune compatibilité des modules entre versions ou OS n'est garantie.
+- [Fiche complète : PowerShell 7.6.9 MSI sur Windows 11 x64](../../02-fiches-completes/windows/client-11/installation-deploiement/85-administration-powershell-7-6-9-windows-11.md) ; elle documente une version antérieure à la LTS 7.6.11 courante et distincte de Windows PowerShell 5.1. Les fiches Linux et Windows ci-dessous sont liées à leur OS respectif : aucune compatibilité des modules entre versions ou OS n'est garantie.
 - [PowerShell](../../01-fiches-simples/logiciels/11-scripting-developpement-et-administration/fiche-simple-powershell.md)
 - [PowerShell Configurer](../../01-fiches-simples/debian/13/vie-du-logiciel/powershell/fiche-simple-vm-debian-13-powershell-configurer.md)
 - [PowerShell Installer](../../01-fiches-simples/debian/13/vie-du-logiciel/powershell/fiche-simple-vm-debian-13-powershell-installer.md)

@@ -1,17 +1,18 @@
 # Kubernetes / K3s
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-kubernetes-k3s.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : K3s 1.37.3+k3s1, basé sur Kubernetes 1.37.3.
+Derniers repères publiés : **Kubernetes 1.38.0** et **K3s v1.37.4+k3s1** (basé sur Kubernetes 1.37.4). K3s suit son propre calendrier : son mineur courant n'est pas nécessairement celui de Kubernetes amont.
 
+- [Kubernetes 1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0).
+- [K3s v1.37.4+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1).
 - [Historique, versions ou notes de l'éditeur](https://kubernetes.io/releases/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Pour kubeadm préparer machines et runtime compatible puis initialiser le cluster ; pour K3s suivre séparément les prérequis et le guide K3s.

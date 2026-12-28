@@ -21,9 +21,9 @@ Vérifier l'amorçage du système installé.
 
 2. Lister les environnements d'amorçage : [[Glossary:GUI]] Système > Environnements d'amorçage.
    ```bash
-   sudo midclt call bootenv.query | python3 -m json.tool | head -30
+   sudo midclt call boot.environment.query | python3 -m json.tool | head -30
    ```
-   👉 Explication : chaque mise à jour crée un environnement permettant le retour arrière.
+   👉 Explication : chaque mise à jour crée un environnement permettant le retour arrière ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_boot.environment.query.html)).
 
 ## 2. Production — Contrôles
 

@@ -26,11 +26,8 @@ Sauvegarder les données et la configuration.
    ```
    👉 Explication : envoie les snapshots vers un autre [[Glossary:NAS]] ([[Glossary:ZFS]] send/recv).
 
-3. Configuration : GUI Système > Général > Gérer la configuration > Télécharger le fichier.
-   ```bash
-   sudo midclt call config.save '{"secretseed": true}'
-   ```
-   👉 Explication : exporte la configuration (à stocker chiffrée hors du NAS).
+3. Configuration : GUI Système > Général > Gérer la configuration > Télécharger le fichier ; sélectionner l'export du secret seed.
+   👉 Explication : stocker la configuration chiffrée hors du NAS. L'API `config.save` produit un fichier à télécharger via `core.download`, pas par un appel `midclt` seul ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_config.save.html)).
 
 ## 2. Production — Contrôles
 

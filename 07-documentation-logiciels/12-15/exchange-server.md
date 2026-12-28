@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-exchange-server.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Documentation Microsoft pour Exchange Server 2016, 2019 et Subscription Edition (SE) ; consulter les numéros de build et leur cycle de vie.
+Contrôle du 2026-12-27 : pour un serveur sur site, Exchange Server Subscription Edition (SE) est la branche à utiliser ; le dernier build repéré est [SE CU1 Dec26SU, 15.02.2956.6](https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates) (10 décembre 2026). Microsoft indique que les versions antérieures, dont 2016 et 2019, ne sont plus prises en charge.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, le build et le cycle de vie avant intervention.
 
 ## Installation et exploitation
 

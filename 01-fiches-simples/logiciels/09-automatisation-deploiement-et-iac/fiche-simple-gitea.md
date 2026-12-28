@@ -2,7 +2,7 @@
 
 - **Environnement** : [[Glossary:VM]] (Debian 12)
 - **OS / Version** : Debian 12 (bookworm)
-- **Version** : Gitea 1.22.x (binaire officiel, version exacte à vérifier sur la version déployée)
+- **Version** : Gitea 28.5.0 (binaire officiel, version exacte à vérifier sur la version déployée)
 - **Catégorie** : Automatisation, déploiement et IaC
 - **Tags** : `[debian-12]`, `[gitea]`, `[forge]`, `[git]`, `[sauvegarde]`, `[hardening]`
 
@@ -19,17 +19,18 @@ sudo apt install -y git sqlite3 wget
 sudo adduser --system --group --shell /bin/bash --home /var/lib/gitea --disabled-password git
 sudo mkdir -p /var/lib/gitea/custom /var/lib/gitea/data /var/log/gitea /etc/gitea
 sudo chown -R git:git /var/lib/gitea /var/log/gitea
-sudo chmod 750 /etc/gitea
+sudo chown root:git /etc/gitea
+sudo chmod 770 /etc/gitea
 ```
 👉 Explication : Installe Git et l'outil `sqlite3`, crée un compte système `git` sans mot de passe et prépare les dossiers de données, de journaux et de configuration.
 
 2. Téléchargement et installation du binaire :
 ```bash
-sudo wget -O /usr/local/bin/gitea "https://dl.gitea.com/gitea/1.22.6/gitea-1.22.6-linux-amd64"
+sudo wget -O /usr/local/bin/gitea "https://dl.gitea.com/gitea/28.5.0/gitea-28.5.0-linux-amd64"
 sudo chmod 755 /usr/local/bin/gitea
 gitea --version
 ```
-👉 Explication : Télécharge le binaire officiel depuis le serveur Gitea. La version `1.22.6` est à vérifier sur https://dl.gitea.com avant installation. `gitea --version` confirme la version.
+👉 Explication : Télécharge le binaire officiel depuis le serveur Gitea. La version `28.5.0` est à vérifier sur https://dl.gitea.com avant installation. `gitea --version` confirme la version.
 
 3. Création du service systemd :
 ```bash

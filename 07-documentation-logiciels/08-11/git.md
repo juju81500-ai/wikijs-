@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Le sélecteur du manuel référence notamment Git 2.49.0, 2.53.0 et 2.56.0 ; il permet de consulter d’autres versions.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La page d’installation officielle référence [Git 2.98.0](https://git-scm.com/install/) comme dernière version ; voir aussi ses [notes de version amont](https://gitlab.com/git-scm/git/-/blob/HEAD/Documentation/RelNotes/2.98.0.adoc). Les paquets de distribution peuvent différer.
 
 [Guide officiel d’installation ou de téléchargement](https://git-scm.com/install/) · [Historique, versions ou compatibilité](https://git-scm.com/docs).
 - [Historique Git](https://github.com/git/git/releases)

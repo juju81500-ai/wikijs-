@@ -14,10 +14,7 @@ Créer un compte nominatif pour chaque administrateur.
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. [[Glossary:GUI]] : Identifiants > Utilisateurs > Ajouter (nom, mot de passe, rôle Administrateur complet).
-   ```bash
-   sudo midclt call user.create '{"username":"ADMIN1","full_name":"Prénom Nom","password":"MOT_DE_PASSE","group_create":true,"roles":["FULL_ADMIN"]}'
-   ```
-   👉 Explication : ADMIN1 est le nom du compte ; MOT_DE_PASSE à saisir sans l'enregistrer dans l'historique.
+   👉 Explication : ADMIN1 est le nom du compte ; les rôles sont associés aux groupes, et `roles` n'est pas un paramètre de création d'utilisateur dans l'[API 25.10](https://api.truenas.com/v25.10.0/api_methods_user.create.html).
 
 2. Contrôler :
    ```bash

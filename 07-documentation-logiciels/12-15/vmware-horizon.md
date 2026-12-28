@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/13-poste-de-travail-et-vdi/fiche-logiciel-vmware-horizon.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Distinguer Horizon 7, Horizon 8 et versions actuelles Omnissa ; sélectionner la documentation exacte, ne pas supposer l’équivalence entre branches.
+Contrôle du 2026-12-27 : Horizon est désormais documenté par Omnissa ; les branches VMware Horizon 7/8 ne sont pas interchangeables avec les versions actuelles. Le portail officiel consulté ne permet pas de confirmer le dernier numéro de version : référence précise non confirmée. Vérifier les notes de version Omnissa correspondant aux composants installés.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La version précise n’étant pas confirmée, vérifier auprès d’Omnissa les notes de version, composants et matrices de support applicables.
 
 ## Installation et exploitation
 

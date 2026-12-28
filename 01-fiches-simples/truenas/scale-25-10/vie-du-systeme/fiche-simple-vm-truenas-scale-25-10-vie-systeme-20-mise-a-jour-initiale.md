@@ -15,15 +15,15 @@ Mettre le [[Glossary:NAS]] à jour dès l'installation.
 
 1. [[Glossary:GUI]] : Système > Mise à jour > Rechercher les mises à jour > Télécharger puis Appliquer.
    ```bash
-   sudo midclt call update.check_available | python3 -m json.tool
+   sudo midclt call update.status | python3 -m json.tool
    ```
    👉 Explication : indique si une version est disponible.
 
 2. Appliquer en ligne de commande :
    ```bash
-   sudo midclt call update.update '{"reboot": true}' 
+   sudo midclt call update.run '{"reboot": true}'
    ```
-   👉 Explication : télécharge, installe et redémarre ; à lancer en fenêtre de maintenance.
+   👉 Explication : télécharge, installe et redémarre ; à lancer en fenêtre de maintenance. Vérifier la cible du profil avant de lancer la tâche ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_update.run.html)).
 
 3. Après redémarrage, vérifier la version :
    ```bash

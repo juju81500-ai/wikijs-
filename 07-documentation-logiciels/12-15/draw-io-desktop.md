@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-draw-io-desktop.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases identifiées : 32.6.10, 32.7.4 et 32.8.0. Le dépôt donne accès aux archives ; vérifier la compatibilité du format des diagrammes.
+Contrôle du 2026-12-27 : la dernière release officielle de draw.io Desktop repérée est [33.0.9](https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.9). Les références 32.x sont dépassées ; consulter les archives pour les versions antérieures et vérifier la compatibilité des diagrammes lors d’une mise à niveau.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, la plateforme et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 

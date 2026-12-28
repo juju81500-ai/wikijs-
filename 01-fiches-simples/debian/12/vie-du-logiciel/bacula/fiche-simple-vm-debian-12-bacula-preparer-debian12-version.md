@@ -11,22 +11,20 @@
 
 Installer Bacula 15.0.3 depuis bookworm-backports sans mélanger les versions.
 
+> **Historique :** `bookworm-backports` n'est plus maintenu depuis le 9 août 2026. Ne pas utiliser cette procédure pour une nouvelle installation en production. Étudier une migration vers Debian 13, qui fournit Bacula 15, et tester la migration et la restauration.
+
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Mettre à jour l'index et contrôler la version candidate (le dépôt `bookworm-backports` doit déjà être configuré selon la documentation Debian) :
+1. Mettre à jour l'index et contrôler les versions disponibles (le dépôt `bookworm-backports` doit déjà être configuré) :
    ```bash
    sudo apt update
    apt-cache policy bacula-director-pgsql bacula-sd bacula-client bacula-console
    ```
-   👉 Explication : le candidat doit venir de Bookworm Backports et valoir `15.0.3-3~bpo12+1`; sinon arrêter et revoir les sources [[Glossary:APT]].
+   👉 Explication : si le dépôt historique est encore disponible, vérifier la présence de `15.0.3-3~bpo12+1` dans la table des versions. Les backports ne sont normalement pas candidats par défaut; leur présence ne signifie pas qu'ils sont encore maintenus.
 
-2. Installer les composants depuis les backports :
-   ```bash
-   sudo apt install -t bookworm-backports postgresql bacula-director-pgsql bacula-sd bacula-client bacula-console
-   ```
-   👉 Explication : `-t bookworm-backports` force la version 15.0.3; choisir le catalogue PostgreSQL et garder la configuration générée.
+2. Ne pas installer les composants depuis ces backports non maintenus. Pour une installation maintenue de Bacula 15, préparer et valider une migration vers Debian 13 avant de suivre les instructions adaptées à cette version.
 
-3. Confirmer paquets et PostgreSQL :
+3. Pour une installation existante, contrôler les paquets et PostgreSQL :
    ```bash
    dpkg-query -W 'bacula*' postgresql
    systemctl --no-pager status postgresql
@@ -51,4 +49,5 @@ Figer la version par la politique de mise à jour et tester toute montée de ver
 
 - [Bacula — manuels 15.0.x](https://www.bacula.org/15.0.x-manuals/en/main/)
 - [Debian Backports](https://backports.debian.org/Instructions/)
+- [Debian 13 — paquet Bacula Director PostgreSQL](https://packages.debian.org/trixie/bacula-director-pgsql)
 - [Guide complet Bacula Debian 12](../../../../../02-fiches-completes/debian/12/installation-deploiement/68-deploiement-bacula-15-debian-12-backports.md#2-preparer-debian-12-et-verifier-la-version)

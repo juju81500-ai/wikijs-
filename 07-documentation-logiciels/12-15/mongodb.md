@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-mongodb.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Le manuel officiel est versionné ; choisir édition Community ou Enterprise et version, notamment avant une mise à niveau majeure.
+Contrôle du 2026-12-27 : MongoDB [9.0.9](https://www.mongodb.com/docs/manual/release-notes/9.0/) est le dernier correctif stable publié repéré (8 décembre 2026) ; les branches 8.3 et 8.0 figurent comme versions stables précédentes. La 9.0.10 est annoncée « upcoming » et n’est pas comptée comme publiée. Choisir l’édition Community ou Enterprise et vérifier le chemin de mise à niveau.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, le chemin de mise à niveau et le cycle de vie avant intervention.
 
 ## Installation et exploitation
 

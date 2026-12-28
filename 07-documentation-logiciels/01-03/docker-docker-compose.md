@@ -1,17 +1,18 @@
 # Docker / Docker Compose
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-docker-docker-compose.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Docker Engine 28 et 29 ; consulter séparément l'historique Compose.
+Repères courants distincts : **Docker Engine 29.10.2** (10 décembre 2026) et **Docker Compose 5.8.1** (27 novembre 2026). Compose est versionné indépendamment de l'Engine.
 
+- [Docker Engine 29.10.2](https://docs.docker.com/engine/release-notes/29/).
+- [Docker Compose 5.8.1](https://github.com/docker/compose/releases/tag/v5.8.1).
 - [Historique, versions ou notes de l'éditeur](https://docs.docker.com/engine/release-notes/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Sur Linux choisir la distribution et installer Engine puis le plugin Compose selon les guides ; sur Windows/macOS suivre Docker Desktop et ses conditions propres.

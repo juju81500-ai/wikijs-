@@ -2,15 +2,17 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-iis.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-IIS est associé à Windows ; IIS 10.0 équipe notamment Windows Server 2016, 2019 et 2022. Vérifier la version réelle du système.
+Contrôle du 2026-12-27 : IIS n’a pas de cycle de publication autonome ; la version actuelle de la fonctionnalité serveur est [IIS 10.0](https://learn.microsoft.com/en-us/iis/get-started/whats-new-in-iis-10/new-features-introduced-in-iis-10), incluse dans Windows Server (notamment 2025, 2022, 2019 et 2016). Il faut donc relever le build du système hôte.
 
 Pour l'ancien système Windows Server 2012 R2, Microsoft documente [l'installation du rôle IIS 8.5](https://learn.microsoft.com/en-us/iis/install/installing-iis-85/installing-iis-85-on-windows-server-2012-r2) ; ce n'est pas le même périmètre que les fiches Windows Server 2022 ci-dessous. Vérifier le cycle de vie de l'OS.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, le build Windows Server et son cycle de vie.
 
 ## Installation et exploitation
 

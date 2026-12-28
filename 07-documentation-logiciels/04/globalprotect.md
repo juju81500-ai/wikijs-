@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-globalprotect.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Client d'accès distant Palo Alto Networks ; vérifier compatibilité avec porta
 
 ## Versions et historique
 
-Le portail identifie notamment les applications GlobalProtect 6.3, 6.2, 6.1 et 6.0 ; ces numéros ne sont pas ceux de PAN-OS. Consulter les notes de la combinaison déployée.
+La dernière branche GlobalProtect publiquement documentée reste **6.3** ; 6.2, 6.1 et 6.0 sont des branches précédentes, et 6.3 ne désigne pas PAN-OS. La référence exacte du correctif/build est non confirmée par la page de documentation : vérifier le build offert pour le système et la passerelle dans les [notes GlobalProtect 6.3](https://docs.paloaltonetworks.com/globalprotect/6-3/globalprotect-app-release-notes/features-introduced-in-gp-app-63).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -34,4 +36,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Documentation GlobalProtect](https://docs.paloaltonetworks.com/globalprotect)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

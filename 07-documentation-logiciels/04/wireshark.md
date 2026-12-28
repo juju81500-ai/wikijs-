@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-wireshark.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Analyseur de captures ; limiter droits de capture et diffusion des fichiers, qui
 
 ## Versions et historique
 
-Les téléchargements officiels distinguent 5.0.0 stable et 4.6.10 ancienne stable ; les archives distinguent versions et plateformes. Associer si nécessaire une version compatible de Npcap sous Windows.
+Les téléchargements officiels indiquent **Wireshark 5.0.1** comme version stable et **4.6.11** comme ancienne stable ; 5.0.0 et 4.6.10 sont dépassées. Associer une version compatible de Npcap sous Windows : [téléchargements et notes officielles](https://www.wireshark.org/download.html).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -49,4 +51,4 @@ Avant déploiement : inventorier système, architecture et dépendances, vérifi
 - [Téléchargements et archives](https://www.wireshark.org/download.html)
 - [Guide utilisateur](https://www.wireshark.org/docs/wsug_html_chunked/)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

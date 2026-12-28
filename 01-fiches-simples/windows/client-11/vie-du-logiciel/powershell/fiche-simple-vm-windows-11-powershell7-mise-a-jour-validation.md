@@ -1,7 +1,7 @@
 # fiche-simple-vm-windows-11-powershell7-mise-a-jour-validation.md
 
 - **Environnement** : [[Glossary:VM]] ou poste Windows 11 de test; compte standard puis élévation uniquement si requise
-- **OS / Version** : Windows 11 x64; PowerShell 7.6.9 Stable ([[Glossary:LTS]])
+- **OS / Version** : Windows 11 x64; PowerShell 7.6.11 Stable ([[Glossary:LTS]])
 - **Catégorie** : administration / PowerShell
 - **Tags** : `windows-11`, `powershell`, `pwsh`, `administration`, `scripts`, `securite`
 
@@ -47,5 +47,5 @@ Vérifier que les modules employés sont connus, approuvés et compatibles.
 ## Si le problème n'est pas résolu
 
 - [Microsoft Learn — Installer PowerShell 7 sur Windows](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows)
-- [PowerShell — publication v7.6.9](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.9)
+- [PowerShell — publication v7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11)
 - [Guide complet PowerShell 7.6.9 Windows 11](../../../../../02-fiches-completes/windows/client-11/installation-deploiement/85-administration-powershell-7-6-9-windows-11.md#8-mise-a-jour-et-validation)

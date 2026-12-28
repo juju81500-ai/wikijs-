@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-microsoft-visio.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les éditions et licences Visio Plan 1/2 et versions perpétuelles sont distinctes ; vérifier la version et le canal du poste.
+Contrôle du 2026-12-27 : pour l’abonnement Microsoft 365, la version dépend du canal ; le Current Channel est [2612, build 20729.20116](https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date) (24 décembre 2026), contre 2611, build 20625.20254 sur Monthly Enterprise. Visio LTSC 2024 est l’édition perpétuelle distincte ; ne pas mélanger son cycle de vie avec les versions d’abonnement.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier le canal, l’édition et le build installés.
 
 ## Installation et exploitation
 

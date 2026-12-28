@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-influxdb.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les documentations distinctes OSS 1.x, OSS 2.x et 3 Core exposent des architectures et procédures différentes ; choisir la version réelle avant migration.
+Contrôle du 2026-12-27 : InfluxDB 3 Core est la voie documentée actuelle ; l’installateur et l’image `3-core` suivent la dernière build, mais la documentation officielle consultée ne donne pas de numéro de release courant. Référence de build précise non confirmée. OSS 1.x et OSS 2.x restent des branches documentées séparément, avec procédures de migration distinctes.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence de build courante n’étant pas confirmée, vérifier le tag ou le paquet exact dans la documentation officielle avant installation ou migration.
 
 ## Installation et exploitation
 

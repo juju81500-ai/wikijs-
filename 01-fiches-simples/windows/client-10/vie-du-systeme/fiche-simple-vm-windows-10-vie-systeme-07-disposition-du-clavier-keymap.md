@@ -30,9 +30,8 @@ Régler la disposition du clavier AZERTY français.
 3. Changer de clavier au quotidien : **Windows + Espace**; régler le raccourci : **Paramètres > Heure et langue > Saisie > Paramètres avancés du clavier > Touches d'accès rapide de la langue de saisie**.
    👉 Explication : évite une saisie incorrecte du mot de passe.
 
-4. Appliquer le clavier à l'écran de connexion.
+4. Appliquer le clavier à l'écran de connexion : **Panneau de configuration > Région > Administratif > Copier les paramètres**; cocher les options pour l'écran d'accueil et les nouveaux comptes, puis valider. Vérifier la liste de l'utilisateur :
    ```powershell
-   Copy-UserInternationalSettingsToSystem -WelcomeScreen $true -NewUser $true
    Get-WinUserLanguageList | Select-Object LanguageTag,InputMethodTips
    ```
    👉 Explication : rend la disposition identique avant et après connexion.
@@ -55,3 +54,4 @@ Vérifier le clavier avant de saisir un mot de passe, notamment le code PIN ou B
 - [Vie du système : les 50 étapes, tous OS](../../../../00-administration/01-gouvernance-architecture/vie-du-systeme.md)
 - [Sommaire Windows 10](./sommaire-vie-du-systeme-windows-10.md)
 - [Documentation officielle](https://learn.microsoft.com/fr-fr/windows/)
+- [Microsoft Learn — Copy-UserInternationalSettingsToSystem (Windows 11 et ultérieur)](https://learn.microsoft.com/en-us/powershell/module/international/copy-userinternationalsettingstosystem?view=windowsserver2022-ps)

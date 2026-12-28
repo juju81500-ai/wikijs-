@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-gns3.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de versions du client identifiées : 2.2.62, 2.2.63 et 3.1.0a8 (préversion). Garder client et serveur compatibles et consulter les archives.
+Contrôle du 2026-12-27 : les releases stables du client et du serveur sont toutes deux [GNS3 2.2.64](https://github.com/GNS3/gns3-gui/releases/tag/v2.2.64) et [2.2.64](https://github.com/GNS3/gns3-server/releases/tag/v2.2.64), publiées le 26 décembre 2026. Les anciennes 2.2.62/2.2.63 sont dépassées ; toute version 3.x alpha reste une préversion, à ne pas confondre avec la stable.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’alignement client/serveur et les exigences des appliances utilisées.
 
 ## Installation et exploitation
 

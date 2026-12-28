@@ -30,7 +30,8 @@ Forcer l'application immédiate des stratégies de groupe Active Directory (GPO)
 ### Vérifier le résultat dans GPMC
 1. Dans GPMC, clic droit sur **Résultats de stratégie de groupe** > **Assistant Résultats de stratégie de groupe**.
 2. Choisir l'ordinateur et, si nécessaire, l'utilisateur ciblé ; terminer l'assistant et vérifier **GPO appliquées**, **GPO refusées** et les raisons de filtrage.
-3. Pour conserver un rapport, utiliser **Enregistrer le rapport**. En alternative CMD, ```cmd
+3. Pour conserver un rapport, utiliser **Enregistrer le rapport**. En alternative CMD :
+   ```cmd
    gpresult /h C:\Rapport_GPO.html /f
    ```
    👉 Explication : produit un rapport local (`/f` écrase l'ancien) ; ouvrir le fichier avec un navigateur disposant des droits de lecture.

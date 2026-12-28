@@ -55,17 +55,17 @@ Installer un serveur WSUS sur Windows Server 2022 pour distribuer les mises à j
 ---
 
 ## 🔒 3. Production — Façon Sécurisée (Hardening & Isolation Enterprise)
-1. Lister les correctifs critiques et de sécurité non approuvés sur le WSUS :
+1. Lister les correctifs critiques non approuvés sur le WSUS :
    ```powershell
    Import-Module UpdateServices
-   Get-WsusUpdate -Classification "Critical Updates" -Approval Unapproved | Select-Object -First 20
+   Get-WsusUpdate -Classification Critical -Approval Unapproved | Select-Object -First 20
    ```
    👉 Explication : Prépare la liste des correctifs à valider. Les mises à jour ne doivent pas être approuvées directement pour tout le parc.
 2. Approuver les correctifs critiques uniquement pour un groupe pilote, après test :
    ```powershell
-   Get-WsusUpdate -Classification "Critical Updates" -Approval Unapproved | Approve-WsusUpdate -Action Install -TargetGroupName "<nom_groupe_pilote>"
+   Get-WsusUpdate -Classification Critical -Approval Unapproved | Approve-WsusUpdate -Action Install -TargetGroupName "<nom_groupe_pilote>"
    ```
-   👉 Explication : Installe les correctifs sur le groupe pilote, avant un déploiement progressif vers les autres groupes d'ordinateurs.
+   👉 Explication : Approuve les correctifs pour le groupe pilote, avant un déploiement progressif vers les autres groupes d'ordinateurs.
 3. Contrôler la politique de redémarrage automatique et le mode de mise à jour :
    ```powershell
    $au = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU"
@@ -73,3 +73,5 @@ Installer un serveur WSUS sur Windows Server 2022 pour distribuer les mises à j
    Set-ItemProperty -Path $au -Name "NoAutoRebootWithLoggedOnUsers" -Value 1 -Type DWord
    ```
    👉 Explication : AUOptions 4 télécharge et planifie l'installation automatiquement. NoAutoRebootWithLoggedOnUsers évite un redémarrage pendant qu'un utilisateur est connecté.
+
+   [Microsoft Learn — Get-WsusUpdate](https://learn.microsoft.com/en-us/powershell/module/updateservices/get-wsusupdate?view=windowsserver2022-ps) ; [Approve-WsusUpdate](https://learn.microsoft.com/en-us/powershell/module/updateservices/approve-wsusupdate?view=windowsserver2022-ps).

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les notes de version ONTAP permettent notamment de sélectionner les branches 9.19.1 et 9.20.1 et leurs correctifs ; vérifier la compatibilité avec la plateforme physique ou virtuelle précise.
+**Suivi des versions : 2026-12**
+
+La documentation de version NetApp consultée au 2026-12-27 est celle d'ONTAP 9.20.1 ; la branche 9.19.1 n'est donc plus la référence la plus récente. Vérifier la matrice de compatibilité et le correctif recommandé pour le système physique ou virtuel concerné avant mise à niveau. [Notes de version ONTAP](https://docs.netapp.com/us-en/ontap/release-notes/).
 
 ## Installation et mise en service
 

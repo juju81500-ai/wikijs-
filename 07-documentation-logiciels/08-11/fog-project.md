@@ -8,7 +8,9 @@
 
 Attention : le guide d’installation lié décrit la branche 1.6. Pour 1.5, ouvrir le guide historique dédié ; pour une autre branche, sélectionner la documentation correspondante.
 
-Jalons vérifiés dans les publications officielles : [1.7.1](https://github.com/FOGProject/fogproject/releases/tag/1.7.1) (2026-12-11), [1.5.10.1734](https://github.com/FOGProject/fogproject/releases/tag/1.5.10.1734) (2025-12-15), [1.3.0](https://github.com/FOGProject/fogproject/releases/tag/1.3.0) (2016-12-24).
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Dernière publication officielle vérifiée : [1.8.1.30](https://github.com/FOGProject/fogproject/releases/tag/1.8.1.30) (2026-12-18). Elle remplace les références 1.7.1 et antérieures comme version courante ; [1.5.10.1734](https://github.com/FOGProject/fogproject/releases/tag/1.5.10.1734) reste un jalon de la branche historique 1.5.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.fogproject.org/en/latest/1.6/installation/server/install-fog-server/) · [Historique, versions ou compatibilité](https://github.com/FOGProject/fogproject/releases).
 - [Installation historique 1.5](https://docs.fogproject.org/en/latest/1.5/installation/server/install-fog-server/)
@@ -27,7 +29,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- Les fiches simples Debian 13 ci-dessous ne fixent pas une combinaison FOG/OS officiellement vérifiée. Le guide 1.6 ne valide ni une installation 1.5 ni 1.7 sur Debian 13 ; consulter la documentation de la branche et valider avant déploiement. Aucune fiche complète dédiée FOG identifiée dans le pack.
+- Les fiches simples Debian 13 ci-dessous ne fixent pas une combinaison FOG/OS officiellement vérifiée. Le guide 1.6 ne valide pas les branches 1.5 ou 1.8 sur Debian 13 ; consulter la documentation de la branche et valider avant déploiement. Aucune fiche complète dédiée FOG identifiée dans le pack.
 - [prérequis et limites](../../01-fiches-simples/debian/13/vie-du-logiciel/fog-project/fiche-simple-vm-debian-13-fog-project-prerequis-limites.md)
 - [installation](../../01-fiches-simples/debian/13/vie-du-logiciel/fog-project/fiche-simple-vm-debian-13-fog-project-installer.md)
 - [configuration](../../01-fiches-simples/debian/13/vie-du-logiciel/fog-project/fiche-simple-vm-debian-13-fog-project-configurer.md)

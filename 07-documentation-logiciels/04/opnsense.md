@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-opnsense.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Pare-feu et routeur : préparer interfaces, réseau d'administration, sauvegarde
 
 ## Versions et historique
 
-Les notes officielles répertorient notamment les séries Community Edition 15.1, 24.7, 25.1 et 26.1, ainsi que des séries Business distinctes. Relever le numéro exact et vérifier la succession des mises à jour avant intervention.
+Les dernières versions officiellement publiées relevées sont **Community Edition 26.7.11** (8 décembre 2026) et **Business Edition 26.10.1** (10 décembre 2026) ; elles remplacent respectivement les références 26.1 et 26.10 sans correctif. Voir les [notes CE 26.7](https://docs.opnsense.org/releases/CE_26.7.html) et [notes Business 26.10](https://docs.opnsense.org/releases/BE_26.10.html).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -48,4 +50,4 @@ Ces guides et ceux liés ci-dessus sont rangés sous « toutes versions » mais 
 - [Guide d'installation](https://docs.opnsense.org/manual/install.html)
 - [Notes de versions](https://docs.opnsense.org/releases.html)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

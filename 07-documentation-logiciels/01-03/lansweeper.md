@@ -1,17 +1,16 @@
 # Lansweeper
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-lansweeper.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Classic 13.1.1.3 ; composants LsAgent 13.1.1.0 et LsPush 8.4.100.1.
+Dernière version vérifiée de **Lansweeper Classic : 13.2.0.2** (22 décembre 2026), incluant **LsPush 8.4.100.1** et **LsAgent Windows 13.1.1.0**. Les numéros des composants ne sont pas alignés sur celui de Classic.
 
-- [Historique, versions ou notes de l'éditeur](https://docs.lansweeper.com/docs/classic-changelog).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Changelog Lansweeper Classic 13.2.0.2](https://docs.lansweeper.com/docs/classic-changelog).
 ## Installation et exploitation
 
 Classic : préparer Windows et la base selon l'éditeur, installer le serveur, limiter le premier périmètre de scan et vérifier les droits.

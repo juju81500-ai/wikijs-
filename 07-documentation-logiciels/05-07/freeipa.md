@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les étiquettes du projet incluent notamment 4.12.5 et 4.13.0 à 4.13.7 ; les notes 4.12.0 décrivent les changements de cette branche. Choisir un paquet compatible avec la distribution et la version de serveur.
+**Suivi des versions : 2026-12**
+
+La dernière version amont confirmée est FreeIPA 4.13.7 (étiquette publiée le 2026-12-01), plus récente que 4.12.5 et les premières versions 4.13 précédemment relevées. Choisir un paquet compatible avec la distribution et la version de serveur. [Étiquettes officielles du projet](https://github.com/freeipa/freeipa/tags) · [Notes FreeIPA 4.13.7](https://www.freeipa.org/release-notes/4-13-7.html).
 
 ## Installation et mise en service
 

@@ -14,10 +14,7 @@ Limiter l'accès aux interfaces d'administration.
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. [[Glossary:GUI]] : Réseau > Paramètres globaux > Accès à l'interface web (adresses [[Glossary:IP]] d'écoute) et Système > Général > GUI [[Glossary:SSL]].
-   ```bash
-   sudo midclt call system.general.update '{"ui_address": ["ADRESSE_NAS"]}'
-   ```
-   👉 Explication : limite l'écoute de l'interface à l'adresse d'administration ; ne pas se couper l'accès.
+   👉 Explication : limite l'écoute de l'interface à l'adresse d'administration ; ne pas se couper l'accès. En API, une modification de `ui_address` nécessite aussi l'application des paramètres UI ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_system.general.update.html)).
 
 2. Contrôler les ports ouverts :
    ```bash

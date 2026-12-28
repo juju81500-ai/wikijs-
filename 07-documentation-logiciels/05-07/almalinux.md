@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les branches 8, 9 et 10 et leurs versions mineures figurent dans les notes officielles, avec dates et noyaux. Les mineures cessent d'être maintenues au passage à la suivante.
+**Suivi des versions : 2026-12**
+
+Au contrôle du 2026-12-27, les versions mineures les plus récentes sont AlmaLinux 10.3 et 9.9 (toutes deux publiées le 2026-11-16) ; les branches 8, 9 et 10 ont des cycles de support distincts. La branche mineure précédente cesse d'être maintenue au lancement de la suivante. [Notes de version officielles](https://wiki.almalinux.org/release-notes/).
 
 ## Installation et mise en service
 

@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-wazuh.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Plateforme de surveillance et agents : distinguer manager, indexer, dashboard et
 
 ## Versions et historique
 
-Versions publiées : 4.14.11 et 4.14.10 ; suivre les instructions de migration de l'ensemble des composants, pas seulement celles d'un agent.
+La documentation officielle d’installation courante décrit **Wazuh 5.0** ; la référence exacte du correctif n’est pas précisée sur cette page. La liste GitHub accessible présente pour sa part v4.10.6 et ne confirme pas les versions 4.14.11/4.14.10 indiquées précédemment : la référence exacte de publication est donc **non confirmée** au 27 décembre 2026. Suivre la version et les prérequis indiqués pour manager, indexer, dashboard et agents dans la [documentation d’installation actuelle](https://documentation.wazuh.com/current/installation-guide/index.html) et vérifier les [publications GitHub](https://github.com/wazuh/wazuh/releases) avant de figer les paquets.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -41,4 +43,4 @@ Le guide lié ci-dessus cible **Wazuh 4.x sur Debian 12** sans fixer chaque comp
 - [Déploiement Docker](https://documentation.wazuh.com/current/deployment-options/docker/index.html)
 - [Versions](https://github.com/wazuh/wazuh/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

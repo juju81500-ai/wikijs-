@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-La page des versions recense notamment 22.02, 22.12, 23.10, 24.04, 24.10, 25.04 et 25.10 ; choisir la documentation de la version installée avant migration ou mise à jour.
+**Suivi des versions : 2026-12**
+
+La version stable courante documentée est TrueNAS 25.10 (Goldeye) ; les notes de version sont à jour jusqu'à 25.10.10 au 2026-12-22. TrueNAS 27 est en préversion et TrueNAS 28 en développement : ne pas les confondre avec la branche stable. Choisir les notes de la version installée avant migration. [Notes 25.10 officielles](https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/) · [Notes de développement](https://www.truenas.com/docs/scale/gettingstarted/versionnotes/).
 
 ## Installation et mise en service
 

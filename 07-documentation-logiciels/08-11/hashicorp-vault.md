@@ -6,9 +6,9 @@
 
 ## Versions et documentation
 
-Les tags ent-changelog concernent l’édition Enterprise ; distinguer ces notes des versions du serveur communautaire.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v2.2.2](https://github.com/hashicorp/vault/releases/tag/v2.2.2) (2026-11-12), [v1.13.2](https://github.com/hashicorp/vault/releases/tag/v1.13.2) (2023-04-26).
+La page officielle d’installation de Vault Community Edition propose [2.2.3](https://developer.hashicorp.com/vault/install) ; la note de publication indique le 2026-12-21. Ne pas confondre Community Edition, Enterprise et HCP Vault Dedicated, dont les offres et cycles ne sont pas identiques.
 
 [Guide officiel d’installation ou de téléchargement](https://developer.hashicorp.com/vault/install) · [Historique, versions ou compatibilité](https://developer.hashicorp.com/vault/docs/updates/release-notes).
 - [Image officielle Vault](https://hub.docker.com/_/vault)
@@ -27,7 +27,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- La fiche complète et les fiches simples ci-dessous visent Vault Raft sur Debian 13 ; édition et version du serveur restent à fixer. Les jalons 1.13.2 et 2.2.2 ne démontrent pas à eux seuls leur prise en charge sur cet OS ni une procédure de migration directe.
+- La fiche complète et les fiches simples ci-dessous visent Vault Raft sur Debian 13 ; édition et version du serveur restent à fixer. La version 2.2.3 est la référence courante au contrôle ; un jalon ancien comme 1.13.2 ne démontre ni prise en charge sur cet OS ni possibilité de migration directe.
 - [guide Vault Raft](../../02-fiches-completes/debian/13/installation-deploiement/61-deploiement-hashicorp-vault-raft-debian-13.md)
 - [cadrer l'architecture Vault Raft](../../01-fiches-simples/debian/13/vie-du-logiciel/hashicorp-vault/fiche-simple-vm-debian-13-vault-architecture.md)
 - [installer Vault](../../01-fiches-simples/debian/13/vie-du-logiciel/hashicorp-vault/fiche-simple-vm-debian-13-vault-installer.md)

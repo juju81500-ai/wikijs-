@@ -1,17 +1,17 @@
 # Dynatrace
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-dynatrace.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : OneAgent 1.349 et 1.347.
+La dernière référence publiée pour **Dynatrace OneAgent** est **1.351** (déploiement commencé le 1er décembre 2026). Les déploiements sont progressifs selon les environnements.
 
+- [OneAgent 1.351 et historique de déploiement](https://docs.dynatrace.com/classic/news/oneagent).
 - [Historique, versions ou notes de l'éditeur](https://docs.dynatrace.com/docs/whats-new/oneagent).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Depuis le tenant, générer l'installateur OneAgent adapté, déployer sur un hôte pilote et vérifier la remontée.

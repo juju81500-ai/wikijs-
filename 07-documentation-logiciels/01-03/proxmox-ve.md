@@ -1,17 +1,17 @@
 # Proxmox VE
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-proxmox-ve.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Proxmox VE 9.3 et 9.0.
+Dernière version publiée vérifiée : **Proxmox VE 9.3** (25 novembre 2026). La branche 9.0 citée précédemment n'est plus le repère courant.
 
+- [Annonce Proxmox VE 9.3](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-3).
 - [Historique, versions ou notes de l'éditeur](https://pve.proxmox.com/wiki/Roadmap).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Installer l'hyperviseur par ISO ou selon la méthode Debian documentée pour la version, configurer réseau et stockage puis vérifier sauvegarde avant cluster.

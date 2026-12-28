@@ -1,17 +1,17 @@
 # Datadog
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-datadog.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Datadog Agent 7.86.1 et 7.85.5.
+Le service **Datadog SaaS** est mis à jour en continu et n'expose pas de numéro de version unique publiquement. Pour l'agent installable, la dernière version publiée consultée est **Datadog Agent 7.87.0**.
 
+- [Datadog Agent 7.87.0](https://github.com/DataDog/datadog-agent/releases/tag/7.87.0).
 - [Historique, versions ou notes de l'éditeur](https://github.com/DataDog/datadog-agent/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Créer le tenant, obtenir une clé d'API à droits adaptés et installer l'Agent sur un hôte pilote ; contrôler télémétrie et étiquettes.

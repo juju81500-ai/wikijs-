@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-google-workspace.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Service SaaS : les versions applicatives évoluent côté fournisseur ; pas de serveur Workspace à installer localement identifié.
+Contrôle du 2026-12-27 : Google Workspace est un service SaaS dont les applications évoluent côté fournisseur ; aucun numéro de version serveur installable par le client n’est publié. Le suivi public pertinent est le [journal officiel des mises à jour Workspace](https://workspaceupdates.googleblog.com/) ; contrôle daté, version serveur sans objet.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Le service n’ayant pas de version publique installable, vérifier les informations de service et de cycle de vie auprès de Google au moment du déploiement.
 
 ## Installation et exploitation
 

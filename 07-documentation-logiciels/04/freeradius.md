@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-freeradius.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Serveur RADIUS ; préparer clients, secrets partagés, certificats et annuaire o
 
 ## Versions et historique
 
-Les versions 3.2.11 et 3.0.29 figurent dans les publications officielles ; consulter l'historique pour les migrations et limites de support.
+La dernière version publiée de la branche actuelle est **FreeRADIUS 3.2.11** ([publication officielle](https://github.com/FreeRADIUS/freeradius-server/releases/tag/release_3_2_11)). Elle remplace 3.2.10 ; le projet indique que les versions antérieures de la branche 3.2 sont dépréciées. La référence 3.0.29 est une ancienne branche, pas la version courante.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -31,9 +33,9 @@ Voir les fiches complémentaires ci-dessous.
 
 ## Sources officielles
 
-- [Paquets FreeRADIUS 3.2.8](https://www.freeradius.org/documentation/freeradius-server/3.2.8/installation/packages.html)
+- [Paquets FreeRADIUS 3.2.11](https://www.freeradius.org/documentation/freeradius-server/3.2.11/installation/packages.html)
 
 - [Documentation officielle](https://www.freeradius.org/documentation/)
 - [Versions](https://github.com/FreeRADIUS/freeradius-server/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

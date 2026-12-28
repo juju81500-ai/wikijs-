@@ -1,17 +1,16 @@
 # Observium
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-observium.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Aucun numéro historique n'a pu être confirmé dans les sources consultées ; consulter l'historique officiel.
+La page officielle renvoie vers un changelog externe dont l'accès a nécessité une authentification lors du contrôle. Aucun numéro courant n'a pu être confirmé à partir d'une source officielle fiable : **référence de version non confirmée** au 27 décembre 2026.
 
 - [Historique, versions ou notes de l'éditeur](https://docs.observium.org/changelog/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Sous Debian, préparer dépendances et base, déployer l'édition choisie, configurer découverte et collecte, puis tester un hôte SNMP.

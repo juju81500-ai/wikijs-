@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Le projet annonce openmediavault 8.0.1 et cite la série précédente 7 ; le pack contient un guide explicitement nommé openmediavault 8 sur Debian 13. Historique complet des versions non établi ici.
+**Suivi des versions : 2026-12**
+
+La série stable actuelle est openmediavault 8.x (Synchrony), basée sur Debian 13 ; la version finale initialement annoncée est 8.0.1 le 2025-12-24. Les correctifs de paquets sont fournis par les dépôts et évoluent après installation ; la révision cumulative courante au 2026-12-27 n'est pas confirmée par l'historique officiel des versions consulté. [Historique officiel des versions](https://docs.openmediavault.org/en/latest/releases.html) · [Annonce OMV 8.0.1](https://www.openmediavault.org/blog/2025/12/omv8-synchrony-released/).
 
 ## Installation et mise en service
 

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les publications officielles recensent notamment 0.16.5, 0.17, 0.18, 0.19 et 0.20 ; choisir une version compatible avec l'architecture et le dépôt.
+**Suivi des versions : 2026-12**
+
+La dernière version stable publiée par le projet est restic 0.20.0 (2026-11-19), après les séries 0.16 à 0.19 précédemment relevées. Choisir une version compatible avec l'architecture et le dépôt. [Publications officielles restic](https://github.com/restic/restic/releases).
 
 ## Installation et mise en service
 

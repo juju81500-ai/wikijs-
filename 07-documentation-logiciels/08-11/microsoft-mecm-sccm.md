@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-La branche courante comprend notamment les versions 2303 et 2403 ; les notes liées détaillent leurs prérequis et évolutions.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Pour Configuration Manager (current branch), la dernière version indiquée comme disponible et prise en charge est [2609](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/updates) (5.00.9152.1000, disponibilité 2026-09-28). Microsoft répertorie aussi 2603 et 2509 comme versions prises en charge ; 2303 et 2403 ne sont plus les références courantes.
 
 [Guide officiel d’installation ou de téléchargement](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/installing-sites) · [Historique, versions ou compatibilité](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-incremental-versions).
 

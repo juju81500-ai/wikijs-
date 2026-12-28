@@ -13,18 +13,18 @@ Rendre l'image amorçable sur le matériel ou l'hyperviseur.
 
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Sur un matériel physique, identifier la clé [[Glossary:USB]] puis y écrire l'image `Memstick` (remplacer `/dev/sdX`) :
+1. Sur un matériel physique, télécharger et vérifier l'image AMD64 Memstick du Netgate Installer, puis décompresser l'archive. Identifier la clé [[Glossary:USB]] et y écrire l'image (remplacer `/dev/sdX`) :
    ```sh
    lsblk -o NAME,SIZE,MODEL,TRAN
-   sudo dd if=pfSense-CE-memstick-VERSION-RELEASE-amd64.img of=/dev/sdX bs=4M status=progress oflag=sync
+   sudo dd if=netgate-installer-VERSION-amd64.img of=/dev/sdX bs=4M status=progress oflag=sync
    ```
-   👉 Explication : `/dev/sdX` est le disque entier de la clé (sans numéro de partition); une erreur effacerait un autre disque.
+   👉 Explication : remplacer `VERSION` selon le nom téléchargé ; `/dev/sdX` est le disque entier de la clé (sans numéro de partition); une erreur effacerait un autre disque.
 
 2. Sur un hyperviseur, attacher l'ISO comme lecteur CD-ROM de la VM (Proxmox : VM > Matériel > Lecteur CD/DVD > Utiliser un fichier ISO).
    👉 Explication : évite de créer une clé physique.
 
-3. Pour un équipement sans écran, choisir l'image `Memstick Serial`.
-   👉 Explication : l'installateur s'affiche sur le port série (115200 bauds).
+3. Pour un équipement sans écran, utiliser la console série.
+   👉 Explication : l'image AMD64 Memstick actuelle prend en charge les consoles série et VGA ([Netgate](https://docs.netgate.com/pfsense/en/latest/install/download-installer-image.html)).
 
 ## 2. Production — Contrôles
 

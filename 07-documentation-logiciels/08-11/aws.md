@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-La source AWS distingue CLI v1 et v2 ; leurs numéros ne versionnent pas l’ensemble de la plateforme.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+AWS n’a pas de numéro de version global : les services évoluent indépendamment. Pour AWS CLI, l’historique officiel de la branche v2 indique [2.44.8](https://github.com/aws/aws-cli/blob/v2/CHANGELOG.rst) comme dernière version stable vérifiée ; les préversions ne sont pas à confondre avec celle-ci. CLI v1 et v2 ont des cycles distincts.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) · [Historique, versions ou compatibilité](https://docs.aws.amazon.com/cli/latest/userguide/cliv2-migration.html).
 - [Image officielle AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-docker.html)

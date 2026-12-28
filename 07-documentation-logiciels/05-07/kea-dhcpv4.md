@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'archive ISC contient notamment Kea 0.9, 1.0, 1.6, 1.8 et 2.0 ; les composants et la disponibilité des paquets dépendent de la version.
+**Suivi des versions : 2026-12**
+
+ISC publie Kea 3.2.1 comme version stable courante (2026-09-30) et 3.0.5 comme autre branche stable maintenue ; 3.3.4 est la branche de développement, non destinée à la production. Les archives 0.9 à 2.0 sont historiques. [État des versions ISC](https://www.isc.org/versions.json) · [Téléchargements ISC](https://www.isc.org/download/).
 
 ## Installation et mise en service
 

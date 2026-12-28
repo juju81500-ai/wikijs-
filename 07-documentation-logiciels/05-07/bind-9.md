@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'archive ISC classe les versions BIND 9 par répertoire et inclut notamment 9.0.0, 9.1 et 9.2 ; choisir la branche et le correctif correspondant au système et au support recherchés.
+**Suivi des versions : 2026-12**
+
+Au 2026-12-27, ISC indique BIND 9.20.32 (publié le 2026-12-16) comme branche stable prise en charge ; 9.21.29 est la branche expérimentale de développement. Les anciennes archives 9.0 à 9.2 ne représentent pas les versions actuelles. [État des versions ISC](https://www.isc.org/versions.json) · [Annonce BIND 9.20.32 / 9.21.29](https://lists.isc.org/pipermail/bind-announce/2026-December/001308.html).
 
 ## Installation et mise en service
 

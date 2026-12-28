@@ -19,11 +19,11 @@ S'assurer que l'ISO n'est ni corrompue ni modifiée.
    ```
    👉 Explication : affiche l'empreinte à comparer.
 
-2. Comparer avec la valeur publiée sur la page de téléchargement (fichier `.sha256` ou valeur affichée) :
+2. Télécharger le fichier `.sha256` depuis le [répertoire officiel de la version](https://download.truenas.com/TrueNAS-SCALE-Goldeye/), puis comparer sa valeur :
    ```bash
-   sha256sum -c TrueNAS-SCALE-VERSION.iso.sha256
+   cat TrueNAS-SCALE-VERSION.iso.sha256
    ```
-   👉 Explication : répond `OK` si l'empreinte correspond ; VERSION est la version téléchargée.
+   👉 Explication : le fichier contient uniquement l'empreinte ; les deux valeurs doivent être identiques. VERSION est la version téléchargée.
 
 3. Consigner l'empreinte validée dans le dossier du projet.
    👉 Explication : preuve de l'image utilisée.
@@ -38,7 +38,7 @@ La comparaison doit se faire avec une valeur lue sur le site officiel, pas avec 
 
 ## Validation et retour arrière
 
-- **Validation** : `sha256sum -c` affiche OK.
+- **Validation** : les deux empreintes SHA-256 sont identiques.
 - **Retour arrière** : restaurer le snapshot ou la sauvegarde pris avant l'étape; consigner l'écart avant de poursuivre.
 
 ## Si le problème n'est pas résolu

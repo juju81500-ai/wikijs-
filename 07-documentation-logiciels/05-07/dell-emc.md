@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Dell EMC désigne plusieurs familles et non un produit ou une numérotation uniques : l'historique dépend du modèle et de son logiciel. À titre d'exemple seulement, Dell décrit PowerStoreOS 3.0 et 3.6 pour la famille PowerStore ; ne pas appliquer ces numéros aux autres baies.
+**Suivi des versions : 2026-12**
+
+Dell EMC couvre plusieurs gammes, sans version unique applicable à tous les produits. Pour PowerStore seulement, la matrice Dell répertorie PowerStoreOS 4.3.1.3 LTS2026 (publié le 2026-11-17), qui remplace les exemples 3.0/3.6 précédemment cités. Pour les autres gammes, la version courante dépend du modèle et reste non confirmée ici ; consulter sa matrice constructeur. [Matrice officielle PowerStoreOS](https://www.dell.com/support/kbdoc/en-gb/000175213/powerstoreos-matrix?c=uk).
 
 ## Installation et mise en service
 

@@ -15,9 +15,10 @@ Choisir le canal de mises à jour.
 
 1. [[Glossary:GUI]] : Système > Mise à jour > Paramètres > Train de mise à jour (stable recommandé).
    ```bash
-   sudo midclt call update.get_trains | python3 -m json.tool | head -30
+   sudo midclt call update.config | python3 -m json.tool
+   sudo midclt call update.available_versions | python3 -m json.tool
    ```
-   👉 Explication : liste les trains disponibles et le train courant.
+   👉 Explication : affiche le profil configuré et les versions disponibles par train ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_update.available_versions.html)).
 
 2. Ne jamais modifier les dépôts Debian du système.
    👉 Explication : `apt` est désactivé ; le système se met à jour comme un ensemble.

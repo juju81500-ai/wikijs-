@@ -34,11 +34,10 @@ Sur le **serveur DHCP**, copier séparément :
 ```powershell
 & {
     $Serveur = "DHCP01.ad.example.com"
-    $Reseau = "192.0.2.0"
     $Adresse = "192.0.2.120"
     $ClientId = "00-11-22-33-44-55"
 
-    $Reservation = Get-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse -ErrorAction Stop
+    $Reservation = Get-DhcpServerv4Reservation -ComputerName $Serveur -IPAddress $Adresse -ErrorAction Stop
     $Reservation | Format-List IPAddress, ClientId, Name
     if ("$($Reservation.IPAddress)" -eq $Adresse -and $Reservation.ClientId -eq $ClientId) {
         Write-Host "OK : réservation et identifiant trouvés. Tester ensuite le client."
@@ -61,12 +60,15 @@ L'adresse, le serveur DHCP et les options reçues doivent être corrects. Pour s
 
 ```powershell
 $Serveur = "DHCP01.ad.example.com"
-$Reseau = "192.0.2.0"
 $Adresse = "192.0.2.120"
-Remove-DhcpServerv4Reservation -ComputerName $Serveur -ScopeId $Reseau -IPAddress $Adresse
+Remove-DhcpServerv4Reservation -ComputerName $Serveur -IPAddress $Adresse
 ```
 👉 Explication : confirmer la suppression puis renouveler le bail du client.
 
 ## Référence
 
 [Microsoft — Add-DhcpServerv4Reservation](https://learn.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4reservation?view=windowsserver2025-ps)
+
+[Microsoft — Get-DhcpServerv4Reservation](https://learn.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4reservation?view=windowsserver2025-ps)
+
+[Microsoft — Remove-DhcpServerv4Reservation](https://learn.microsoft.com/en-us/powershell/module/dhcpserver/remove-dhcpserverv4reservation?view=windowsserver2025-ps)

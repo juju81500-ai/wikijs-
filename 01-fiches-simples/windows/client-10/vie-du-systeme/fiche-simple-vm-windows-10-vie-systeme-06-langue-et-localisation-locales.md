@@ -29,10 +29,7 @@ Régler la langue d'affichage, le format régional et la localisation en frança
    ```
    👉 Explication : `GeoId 84` correspond à la France; la culture règle dates, nombres et devise; la locale système sert aux programmes non Unicode (redémarrage requis).
 
-3. Appliquer les réglages aux écrans d'accueil et aux nouveaux comptes : **Panneau de configuration > Région > Administratif > Copier les paramètres**.
-   ```powershell
-   Copy-UserInternationalSettingsToSystem -WelcomeScreen $true -NewUser $true
-   ```
+3. Appliquer les réglages aux écrans d'accueil et aux nouveaux comptes : **Panneau de configuration > Région > Administratif > Copier les paramètres**; cocher les deux options et valider.
    👉 Explication : reproduit les paramètres de langue sur l'écran de connexion et les futurs profils.
 
 4. Vérifier le résultat.
@@ -62,3 +59,4 @@ Ne rien installer comme pack de langue depuis une source non officielle; `Instal
 - [Vie du système : les 50 étapes, tous OS](../../../../00-administration/01-gouvernance-architecture/vie-du-systeme.md)
 - [Sommaire Windows 10](./sommaire-vie-du-systeme-windows-10.md)
 - [Documentation officielle](https://learn.microsoft.com/fr-fr/windows/)
+- [Microsoft Learn — Copy-UserInternationalSettingsToSystem (Windows 11 et ultérieur)](https://learn.microsoft.com/en-us/powershell/module/international/copy-userinternationalsettingstosystem?view=windowsserver2022-ps)

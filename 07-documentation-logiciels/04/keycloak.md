@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-keycloak.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Fournisseur d'identité ; préparer base, DNS, TLS, sauvegardes et protection de
 
 ## Versions et historique
 
-Les versions publiées incluent 26.8.2 et 26.7.5 ; lire les guides de migration entre versions et vérifier l'extension éventuelle utilisée.
+La dernière version stable est **26.8.4**, publiée le 21 décembre 2026 ; elle remplace 26.8.2. La branche de maintenance 26.7 existe séparément : [publication officielle Keycloak 26.8.4](https://github.com/keycloak/keycloak/releases/tag/26.8.4). Lire le guide de migration avant mise à niveau.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -35,4 +37,4 @@ Voir les fiches complémentaires ci-dessous.
 - [Guide conteneur](https://www.keycloak.org/server/containers)
 - [Versions](https://github.com/keycloak/keycloak/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

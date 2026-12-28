@@ -6,9 +6,9 @@
 
 ## Versions et documentation
 
-KeePass : 1.44, 2.60 et 2.62 sont répertoriées dans les actualités ; les versions KeePassXC ci-dessous concernent le projet distinct.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [2.8.0](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0) (2026-10-21), [2.5.2](https://github.com/keepassxreboot/keepassxc/releases/tag/2.5.2) (2020-01-04), [2.1.0](https://github.com/keepassxreboot/keepassxc/releases/tag/2.1.0) (2017-01-22).
+KeePass et KeePassXC sont deux projets distincts. La dernière version KeePass publiée dans les actualités officielles est [2.62](https://keepass.info/news/n261104_2.62.html). Pour KeePassXC, la dernière publication vérifiée reste [2.8.0](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0) (2026-10-21).
 
 [Guide officiel d’installation ou de téléchargement](https://keepass.info/download.html) · [Historique, versions ou compatibilité](https://keepass.info/news/news_all.html).
 - [Téléchargements KeePassXC](https://keepassxc.org/download/)

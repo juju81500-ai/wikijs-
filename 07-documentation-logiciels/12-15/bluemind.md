@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-bluemind.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Documentation identifiée : branche 5.7 ; consulter le sélecteur pour les autres branches.
+Contrôle du 2026-12-27 : la documentation éditeur accessible identifie la branche [BlueMind 5.7](https://doc.bluemind.net/release/5.7/). Aucune branche supérieure n’a été confirmée dans le sélecteur consulté ; numéro de correctif le plus récent non confirmé.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, la plateforme et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 

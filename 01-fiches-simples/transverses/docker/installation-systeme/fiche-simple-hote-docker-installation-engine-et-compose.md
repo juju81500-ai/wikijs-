@@ -12,8 +12,8 @@ Installer le moteur officiel Docker Engine et le plugin Docker Compose v2 depuis
 
 ## 🧪 1. Hors-Production (Lab / Test / POC)
 1. Installation rapide depuis les dépôts par défaut de la distribution :
-   `apt-get update && apt-get install -y docker.io docker-compose-v2`
-   👉 Explication : Télécharge et installe la version pré-paquetée par la distribution pour un test immédiat.
+   `apt-get update && apt-get install -y docker.io && if [ "$(. /etc/os-release; echo "$ID")" = ubuntu ]; then apt-get install -y docker-compose-v2; else apt-get install -y docker-compose; fi`
+   👉 Explication : Installe les paquets de la distribution ; Debian 12 fournit Compose v1, Ubuntu 24-04 Compose v2.
 2. Lancement d'un conteneur de test :
    `docker run --rm hello-world`
    👉 Explication : Télécharge l'image de test, l'exécute et détruit le conteneur à la fin.
@@ -25,8 +25,16 @@ Installer le moteur officiel Docker Engine et le plugin Docker Compose v2 depuis
    `apt-get update && apt-get install -y ca-certificates curl gnupg`
    👉 Explication : Prépare le système pour le téléchargement et la vérification des paquets sécurisés.
 2. Déclaration de la source officielle du dépôt Docker :
+   ```bash
+   . /etc/os-release
+   install -m 0755 -d /etc/apt/keyrings
+   curl -fsSL "https://download.docker.com/linux/$ID/gpg" -o /etc/apt/keyrings/docker.asc
+   chmod a+r /etc/apt/keyrings/docker.asc
+   echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/$ID $VERSION_CODENAME stable" > /etc/apt/sources.list.d/docker.list
+   apt-get update
+   ```
    `apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
-   👉 Explication : Installe l'ensemble de la suite officielle Docker CE et Docker Compose.
+   👉 Explication : Installe Docker CE et Compose. En cas de paquets de distribution déjà présents, traiter les conflits selon la documentation Docker avant installation.
 3. Activation du service système :
    `systemctl enable --now docker`
    👉 Explication : Active et démarre le moteur Docker au lancement du serveur.

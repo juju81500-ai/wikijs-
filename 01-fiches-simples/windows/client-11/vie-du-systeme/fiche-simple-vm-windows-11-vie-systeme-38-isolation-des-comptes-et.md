@@ -22,9 +22,10 @@ Faire tourner les services avec des comptes à moindres privilèges (gMSA ou com
 2. Préférer un compte de service géré (gMSA) quand l'annuaire le permet; sinon un compte local sans droit d'ouverture de session interactive.
    ```powershell
    Test-ADServiceAccount -Identity 'GMSA_SERVICE$'
-   Set-Service -Name NOM_SERVICE -Credential (Get-Credential)
    ```
-   👉 Explication : `GMSA_SERVICE$` est le compte géré fourni par l'équipe annuaire; la saisie reste interactive.
+   Dans **services.msc > propriétés du service > Connexion**, renseigner `DOMAINE\GMSA_SERVICE$` et laisser le mot de passe vide, après installation du gMSA et attribution du droit d'ouverture de session en tant que service.
+   👉 Explication : le mot de passe du gMSA est géré automatiquement. Le test exige le module ActiveDirectory et une configuration préalable par l'équipe annuaire.
+   [Microsoft Learn — Test-ADServiceAccount](https://learn.microsoft.com/en-us/powershell/module/activedirectory/test-adserviceaccount?view=windowsserver2022-ps) ; [Set-Service sous Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-service?view=powershell-5.1).
 
 3. Retirer les droits superflus : **secpol.msc > Stratégies locales > Attribution des droits utilisateur > Interdire l'ouverture d'une session locale**.
    ```powershell

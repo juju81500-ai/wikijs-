@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-crowdstrike-falcon.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Protection des terminaux pilotée par console ; les capteurs, modules et systèm
 
 ## Versions et historique
 
-Les notes du portail éditeur, souvent authentifié, font foi pour chaque capteur et système ; historique complet non vérifiable publiquement ici.
+Falcon est un service SaaS à mises à jour continues, sans numéro public unique de version applicable à la console et à tous les capteurs. Au contrôle du 27 décembre 2026, la référence publique de version du capteur est non confirmée : elle dépend de l’OS, du canal et du tenant ; consulter les notes et téléchargements authentifiés du [portail technique Falcon](https://www.crowdstrike.com/en-us/resources/tech-hub/).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -32,4 +34,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Ressources techniques Falcon](https://www.crowdstrike.com/en-us/resources/tech-hub/)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

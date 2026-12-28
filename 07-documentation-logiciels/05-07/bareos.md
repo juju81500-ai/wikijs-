@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les notes officielles recensent notamment les versions 20 à 25 et leurs changements. Vérifier la compatibilité des composants et du catalogue entre versions.
+**Suivi des versions : 2026-12**
+
+Bareos 26.0.0 est la version majeure annoncée le 2026-12-18 ; elle succède aux branches 20 à 25 documentées précédemment. Vérifier la compatibilité des composants et du catalogue avant mise à niveau. [Annonce officielle Bareos 26.0.0](https://www.bareos.com/bareos-26-0-0-released/).
 
 ## Installation et mise en service
 

@@ -2,15 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-postfix.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les annonces officielles recensent notamment les branches 3.5 à 3.11 et leurs correctifs historiques ; ne pas confondre version de la distribution et version amont.
+Contrôle du 2026-12-27 : la dernière stable amont est [Postfix 3.11.8](https://www.postfix.org/announcements/postfix-3.11.8.html) (22 novembre 2026) ; l’annonce donne aussi les correctifs des branches historiques. Ne pas confondre la version amont et celle des paquets Debian 13, Ubuntu 24.04 ou Rocky Linux 9.
 
-L'[annonce du 22 novembre 2026](https://www.postfix.org/announcements/postfix-3.11.8.html) distingue la branche stable 3.11 des branches historiques 3.5 à 3.10. Cela ne garantit pas la version des paquets des fiches Debian 13, Ubuntu 24.04 ou Rocky Linux 9.
-
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la version de paquet et le cycle de vie de la distribution.
 
 ## Installation et exploitation
 

@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-L’historique officiel décrit notamment les versions 0.78, 0.83, 0.84 et 0.85.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La dernière version stable publiée vérifiée est [PuTTY 0.85](https://www.chiark.greenend.org.uk/~sgtatham/putty/releases/0.85.html) (2026-08-16). La page de changements distingue cette version des snapshots de développement.
 
 [Guide officiel d’installation ou de téléchargement](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) · [Historique, versions ou compatibilité](https://www.chiark.greenend.org.uk/~sgtatham/putty/changes.html).
 

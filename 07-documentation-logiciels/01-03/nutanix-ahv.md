@@ -1,17 +1,16 @@
 # Nutanix AHV
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-nutanix-ahv.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repère historique : la [documentation AHV 6.7](https://portal.nutanix.com/page/documents/details?targetId=AHV-Admin-Guide-v6_7:mul-multichannel-support-live-migration-performance-c.html), indexée par recherche, cite AHV 20220304.10055 avec AOS 6.7 pour une fonctionnalité précise. Le portail charge dynamiquement son contenu : accès direct aux détails non confirmé.
+Le portail officiel AHV charge son catalogue dynamiquement et n'a pas permis de confirmer une version courante exploitable lors du contrôle du 27 décembre 2026. La référence de version est donc **non confirmée** ; ne pas utiliser AHV 6.7 / AOS 6.7, cité précédemment pour une fonctionnalité, comme indication de dernière version.
 
 - [Historique, versions ou notes de l'éditeur](https://portal.nutanix.com/page/documents/list?type=software&filterKey=software&filterVal=AHV).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Utiliser les guides éditeur correspondant au matériel, à la version AHV et à AOS ; contrôler compatibilité, licences et micrologiciels.

@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-La page Home liste notamment les versions 25.0, 25.4, 26.6 et 26.7 ; édition et licence sont à vérifier.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La page officielle de téléchargement propose MobaXterm [Home Edition 26.7](https://mobaxterm.mobatek.net/download-home-edition.html) (2026-12-11), en versions portable et installable. Vérifier l’édition et la licence souhaitées ; ce numéro ne versionne pas d’autres produits Mobatek.
 
 [Guide officiel d’installation ou de téléchargement](https://mobaxterm.mobatek.net/download.html) · [Historique, versions ou compatibilité](https://mobaxterm.mobatek.net/download-home-edition.html).
 

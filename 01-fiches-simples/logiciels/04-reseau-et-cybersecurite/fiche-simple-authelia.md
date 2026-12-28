@@ -24,8 +24,8 @@ sudo mkdir -p /etc/authelia /var/lib/authelia
 2. Installation du binaire officiel :
 ```bash
 cd /tmp
-curl -LO https://github.com/authelia/authelia/releases/download/v4.38.17/authelia-linux-amd64.tar.gz
-tar -xzf authelia-linux-amd64.tar.gz
+curl -fLO https://github.com/authelia/authelia/releases/download/v4.38.17/authelia-v4.38.17-linux-amd64.tar.gz
+tar -xzf authelia-v4.38.17-linux-amd64.tar.gz
 sudo install -m 0755 authelia-linux-amd64 /usr/local/bin/authelia
 authelia --version
 ```

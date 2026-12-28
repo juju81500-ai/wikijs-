@@ -22,9 +22,10 @@ Capturer l'état de référence du [[Glossary:NAS]] neuf.
 
 2. Créer un instantané de l'environnement d'amorçage : GUI Système > Environnements d'amorçage > Ajouter.
    ```bash
-   sudo midclt call bootenv.create '{"name": "baseline"}'
+   sudo midclt call boot.environment.query | python3 -m json.tool
+   sudo midclt call boot.environment.clone '{"id": "ENVIRONNEMENT_ACTIF", "target": "baseline"}'
    ```
-   👉 Explication : point de retour du système.
+   👉 Explication : remplacer `ENVIRONNEMENT_ACTIF` par le nom de l'environnement actif retourné par la première commande ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_boot.environment.clone.html)).
 
 ## 2. Production — Contrôles
 

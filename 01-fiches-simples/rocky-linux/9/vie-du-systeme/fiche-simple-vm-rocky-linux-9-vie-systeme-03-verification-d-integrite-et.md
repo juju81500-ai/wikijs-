@@ -15,7 +15,7 @@ Prouver que l'ISO n'est ni corrompue ni modifiée.
 
 1. Calculer et comparer l'empreinte SHA-256 :
    ```bash
-   sha256sum -c CHECKSUM --ignore-missing
+   sha256sum -c Rocky-9-latest-x86_64-minimal.iso.CHECKSUM
    ```
    👉 Explication : doit afficher `Rocky-9-latest-x86_64-minimal.iso: OK`.
 
@@ -23,15 +23,15 @@ Prouver que l'ISO n'est ni corrompue ni modifiée.
    ```bash
    curl -LO https://download.rockylinux.org/pub/rocky/RPM-GPG-KEY-Rocky-9
    gpg --import RPM-GPG-KEY-Rocky-9
-   gpg --fingerprint | grep -i -A1 rocky
+   gpg --fingerprint 702D426D350D275D
    ```
-   👉 Explication : charge la clé; comparer l'empreinte avec celle publiée sur le site officiel.
+   👉 Explication : charge la clé; comparer l'empreinte avec celle publiée sur le site officiel avant de lui faire confiance.
 
 3. Vérifier la signature du fichier CHECKSUM :
    ```bash
-   gpg --verify CHECKSUM.sig CHECKSUM
+   gpg --verify Rocky-9-latest-x86_64-minimal.iso.CHECKSUM.asc Rocky-9-latest-x86_64-minimal.iso.CHECKSUM
    ```
-   👉 Explication : `Good signature` prouve l'authenticité de la liste d'empreintes (si le fichier `CHECKSUM.sig` est fourni pour la version).
+   👉 Explication : après contrôle de l'empreinte de la clé, `Good signature` confirme l'authenticité du fichier d'empreinte.
 
 ## 2. Production — Contrôles
 
@@ -51,3 +51,5 @@ Une empreinte qui ne correspond pas impose de supprimer l'ISO et de la retéléc
 - [Vie du système : les 50 étapes, tous OS](../../../../00-administration/01-gouvernance-architecture/vie-du-systeme.md)
 - [Sommaire Rocky Linux 9](./sommaire-vie-du-systeme-rocky-linux-9.md)
 - [Documentation officielle](https://docs.rockylinux.org/)
+- [Images et sommes officielles Rocky Linux 9](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/)
+- [Empreintes des clés Rocky Linux](https://github.com/rocky-linux/checksums/blob/main/keys/fingerprints)

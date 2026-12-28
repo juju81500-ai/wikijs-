@@ -1,17 +1,18 @@
 # Prometheus + Grafana
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-prometheus-grafana.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Prometheus 3.17.0 et 3.13.7 ; Grafana 13.4.0 et 13.3.3.
+Versions publiées vérifiées : **Prometheus 3.17.0** et **Grafana 13.4.1**. Leurs versions et cycles sont indépendants.
 
+- [Prometheus 3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0).
+- [Grafana 13.4.1](https://github.com/grafana/grafana/releases/tag/v13.4.1).
 - [Historique, versions ou notes de l'éditeur](https://github.com/prometheus/prometheus/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Installer Prometheus puis Grafana séparément, configurer les cibles de collecte et la source de données ; contrôler rétention et sauvegarde des tableaux de bord.

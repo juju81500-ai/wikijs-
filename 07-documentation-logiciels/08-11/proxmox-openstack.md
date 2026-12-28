@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Proxmox VE : la feuille de route répertorie notamment 9.2 et 9.3. OpenStack : les archives identifient 2024.1 Caracal, 2025.1 Epoxy et 2026.2 Hibiscus ; choisir le guide d’installation de la série concernée.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Proxmox VE : la version courante publiée est [9.3](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-3) (2026-11-25). OpenStack : la dernière série publiée vérifiée est [2026.2 Hibiscus](https://releases.openstack.org/hibiscus/) ; 2027.1 apparaît dans le calendrier amont mais n’est pas encore une série publiée à la date du contrôle.
 
 [Guide officiel d’installation ou de téléchargement](https://pve.proxmox.com/pve-docs/pve-admin-guide.html) · [Historique, versions ou compatibilité](https://docs.openstack.org/install/).
 - [Versions Proxmox VE](https://pve.proxmox.com/wiki/Roadmap)

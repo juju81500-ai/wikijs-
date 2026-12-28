@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-ISC indique que DHCP 4.4.3-P1 est en fin de vie ; son archive conserve les versions antérieures.
+**Suivi des versions : 2026-12**
+
+ISC DHCP 4.4.3-P1 est la dernière version publiée ; le projet est en fin de maintenance depuis fin 2022 et ISC n'annonce plus de correctifs. Ce logiciel est obsolète pour un nouveau déploiement : ISC recommande d'étudier la migration vers Kea. [Statut officiel ISC DHCP](https://www.isc.org/dhcp/).
 
 ## Installation et mise en service
 

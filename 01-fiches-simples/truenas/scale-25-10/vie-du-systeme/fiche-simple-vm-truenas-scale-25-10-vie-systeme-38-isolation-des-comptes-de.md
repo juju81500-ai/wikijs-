@@ -14,10 +14,7 @@ Séparer les accès par application.
 ## 1. Hors-Production (Lab / Test / POC)
 
 1. [[Glossary:GUI]] : Identifiants > Utilisateurs > Ajouter un compte sans shell et sans connexion SMB inutile.
-   ```bash
-   sudo midclt call user.create '{"username":"SVC_SAUVEGARDE","full_name":"Service","password_disabled":true,"shell":"/usr/sbin/nologin","group_create":true}'
-   ```
-   👉 Explication : SVC_SAUVEGARDE est le compte de service.
+   👉 Explication : SVC_SAUVEGARDE est le compte de service ; SMB est désactivé car il nécessite un mot de passe ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_user.create.html)).
 
 2. Donner uniquement les droits sur le dataset concerné : GUI Jeux de données > Permissions.
    ```bash

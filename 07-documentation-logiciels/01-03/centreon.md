@@ -1,17 +1,17 @@
 # Centreon
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-centreon.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 22.04, 22.10, 23.04, 23.10 et 24.04 dans les dépôts archivés ; Centreon Web 26.10.2 dans les notes associées.
+Dans la branche Open Source **26.10**, Centreon Web et Centreon Collect sont en **26.10.3** (17 décembre 2026) ; certains modules ont des numéros distincts (par ex. Monitoring Agent 26.10.2).
 
+- [Centreon Open Source, versions des composants](https://docs.centreon.com/docs/releases/centreon-os/).
 - [Historique, versions ou notes de l'éditeur](https://docs.centreon.com/docs/upgrade/archived-repos/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Choisir la version et l'OS compatibles, installer un serveur central selon le guide correspondant, puis configurer collecte et supervision.

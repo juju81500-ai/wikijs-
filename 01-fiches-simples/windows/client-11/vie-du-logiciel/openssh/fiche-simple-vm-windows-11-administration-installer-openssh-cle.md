@@ -20,11 +20,11 @@ Installer OpenSSH Server sur Windows 11, autoriser l'administration par clé et 
    👉 *Explication : l'installation crée généralement une règle pare-feu entrante; inspecter et restreindre cette règle avant d'exposer le serveur.*
 
 ## ⚡ 2. Production — Façon Simplifiée
-1. Depuis le client, générer une clé si nécessaire et transférer la clé publique au compte Windows :
+1. Depuis le client, générer une clé si nécessaire :
    ```bash
    ssh-keygen -t ed25519
-   ssh-copy-id -i ~/.ssh/id_ed25519.pub <utilisateur>@<nom-ou-ip>
    ```
+   Transférer uniquement le contenu du fichier public `.pub` par un canal sécurisé. Sur le serveur Windows, l'ajouter à `C:\Users\UTILISATEUR\.ssh\authorized_keys` pour un compte standard, ou à `C:\ProgramData\ssh\administrators_authorized_keys` pour un administrateur, avec les ACL prescrites par Microsoft.
 2. Tester une nouvelle session par clé avant de modifier `C:\ProgramData\ssh\sshd_config`.
 3. Définir les paramètres voulus sans dupliquer les entrées, puis vérifier et redémarrer le service :
    ```text
@@ -47,3 +47,5 @@ Installer OpenSSH Server sur Windows 11, autoriser l'administration par clé et 
 - Tester une nouvelle connexion par clé depuis le réseau autorisé, puis vérifier le service et la règle pare-feu.
 - En cas d'échec, restaurer `sshd_config`, exécuter `sshd.exe -t` et redémarrer `sshd` depuis la console.
 - Examiner les journaux OpenSSH dans l'Observateur d'événements et confirmer que le port n'est pas accessible depuis des sources non prévues.
+
+Référence : [Microsoft Learn — Déployer une clé publique OpenSSH sur Windows](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement#deploy-the-public-key).

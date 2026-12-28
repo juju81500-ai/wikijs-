@@ -27,10 +27,7 @@ Prouver que les données et la configuration sont récupérables.
    👉 Explication : copie de test sans toucher à l'original.
 
 3. Restaurer la configuration : Système > Général > Gérer la configuration > Charger le fichier.
-   ```bash
-   sudo midclt call config.upload
-   ```
-   👉 Explication : à tester sur un [[Glossary:NAS]] de test (redémarre).
+   👉 Explication : à tester sur un [[Glossary:NAS]] de test (redémarre). L'API `config.upload` exige le transfert d'un fichier ; un appel `midclt` seul ne le fournit pas ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_config.upload.html)).
 
 ## 2. Production — Contrôles
 

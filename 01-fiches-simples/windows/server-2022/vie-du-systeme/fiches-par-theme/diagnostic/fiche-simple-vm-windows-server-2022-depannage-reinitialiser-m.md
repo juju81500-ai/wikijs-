@@ -46,5 +46,7 @@ Références : [Microsoft Learn — Comptes locaux](https://learn.microsoft.com/
 
 ## 🔒 3. Production — Façon Sécurisée (Hardening & Isolation Enterprise)
 1. Activation de la solution [[Glossary:LAPS]] (Local Administrator Password Solution) de Microsoft :
-   `Set-LapsADPasswordEncryptionPrincipal -Identity "Domain Controllers"`
-   👉 Explication : Automatise la génération de mots de passe complexes uniques et aléatoires.
+   Préparer le schéma et les autorisations AD, puis configurer une stratégie Windows LAPS ciblant les serveurs concernés : sauvegarde dans AD, chiffrement et groupe autorisé au déchiffrement.
+   👉 Explication : Windows LAPS gère la rotation des mots de passe. Le chiffrement AD exige un niveau fonctionnel de domaine 2016 ou supérieur ; les droits de lecture et de déchiffrement doivent être définis séparément.
+
+   [Microsoft Learn — Déployer Windows LAPS avec AD](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-scenarios-windows-server-active-directory) ; [paramètres de stratégie](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-management-policy-settings).

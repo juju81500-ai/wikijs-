@@ -1,17 +1,16 @@
 # Graylog
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-graylog.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Graylog 7.2.
+Dernière version de **Graylog Open** vérifiée : **7.2.3** (2 décembre 2026). Le changelog Enterprise est distinct ; cette référence concerne le cœur Open.
 
-- [Historique, versions ou notes de l'éditeur](https://go2docs.graylog.org/current/changelogs/changelog.html).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Changelog Graylog Open (7.2.3)](https://go2docs.graylog.org/current/changelogs/changelog.html).
 ## Installation et exploitation
 
 Choisir installation par paquets ou Docker, puis suivre les prérequis exacts du serveur, de MongoDB et du moteur d'index ; protéger les secrets et vérifier l'entrée des journaux.

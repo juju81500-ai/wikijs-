@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Red Hat publie les dates des versions majeures et mineures dans son historique. Choisir une version et une architecture compatibles avec la souscription et le cycle de vie.
+**Suivi des versions : 2026-12**
+
+L'historique Red Hat indique RHEL 10.3 et 9.9 comme versions mineures courantes (toutes deux publiées le 2026-11-10) ; la dernière majeure est RHEL 10. Choisir une version et une architecture compatibles avec la souscription et le cycle de vie. [Dates officielles des versions RHEL](https://access.redhat.com/articles/3078).
 
 ## Installation et mise en service
 

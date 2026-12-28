@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-netbox.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases identifiées : 4.7.5, 4.7.6 et 4.7.7. Le manuel stable et les archives présentent les autres branches ; aligner les dépendances Python/PostgreSQL/Redis.
+Contrôle du 2026-12-27 : la dernière release stable publiée est [NetBox 4.7.8](https://github.com/netbox-community/netbox/releases/tag/v4.7.8) (22 décembre 2026). Vérifier les dépendances Python/PostgreSQL/Redis et les instructions de mise à niveau de cette version.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier les dépendances et le cycle de vie avant mise à niveau.
 
 ## Installation et exploitation
 

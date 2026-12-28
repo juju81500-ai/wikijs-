@@ -6,11 +6,14 @@
 
 ## Versions et documentation
 
-Les notes GitLab 18 recensent notamment 18.0, 18.5 et 18.11 ; consulter aussi les notes des autres branches.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La dernière version mensuelle publiée vérifiée est GitLab [19.7](https://docs.gitlab.com/releases/19/gitlab-19-7-released/) ; la 19.8 est indiquée comme publication à venir et n’est donc pas présentée comme disponible. L’index des correctifs répertorie notamment [19.6.4](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/) (2026-12-15) pour une branche antérieure. GitLab.com applique ses mises à jour séparément de l’auto-hébergement.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.gitlab.com/install/docker/installation/) · [Historique, versions ou compatibilité](https://docs.gitlab.com/update/upgrade_paths/).
 - [Installation par paquets Linux](https://docs.gitlab.com/install/package/)
-- [Notes GitLab 18](https://docs.gitlab.com/releases/18/)
+- [Notes GitLab 19 (série courante)](https://docs.gitlab.com/releases/19/)
+- [Notes GitLab 18 (historique)](https://docs.gitlab.com/releases/18/)
 
 Les versions anciennes peuvent être obsolètes ou vulnérables. Vérifier la disponibilité, les prérequis et le support dans la documentation de la version exacte avant utilisation.
 
@@ -28,7 +31,7 @@ Après installation, contrôler la version réellement exécutée, les accès et
 
 ## Procédures du pack
 
-- Les fiches simples ci-dessous visent GitLab CE par paquet officiel sur Debian 13 ; `18.X.Y` est un exemple à remplacer par une version disponible et compatible, au minimum 18.5.0 selon la matrice ci-dessus. Aucune fiche complète dédiée GitLab identifiée dans le pack.
+- Les fiches simples ci-dessous visent GitLab CE par paquet officiel sur Debian 13 ; `19.X.Y` est un exemple à remplacer par une version disponible et compatible (19.7 est la dernière série mensuelle publiée au contrôle). Le seuil 18.5.0 de la matrice concerne la compatibilité minimale Debian 13, pas la version courante. Aucune fiche complète dédiée GitLab identifiée dans le pack.
 - [GitLab](../../01-fiches-simples/logiciels/09-automatisation-deploiement-et-iac/fiche-simple-gitlab.md)
 - [GitLab CE Configurer](../../01-fiches-simples/debian/13/vie-du-logiciel/gitlab/fiche-simple-vm-debian-13-gitlab-ce-configurer.md)
 - [GitLab CE Installer](../../01-fiches-simples/debian/13/vie-du-logiciel/gitlab/fiche-simple-vm-debian-13-gitlab-ce-installer.md)

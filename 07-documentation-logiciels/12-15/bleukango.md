@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-bleukango.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Service SaaS : pas de série de versions serveur installables identifiée publiquement. BlueKanGo est une plateforme métier distincte de BlueMind et de Zimbra.
+Contrôle du 2026-12-27 : BlueKanGo est une plateforme SaaS gérée côté éditeur, sans version serveur à installer chez le client. La page éditeur [présente la plateforme](https://www.bluekango.com/la-plateforme-bluekango/), mais son accès a répondu 403 et aucun catalogue public de versions n’a été identifié ; la référence précise de version reste non confirmée.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Le contrôle ne confirme pas de numéro de version public ; vérifier les modalités de mise à jour et de cycle de vie du service auprès de l’éditeur.
 
 ## Installation et exploitation
 

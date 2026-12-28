@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) (2026-11-25), [v1.8.4](https://github.com/hashicorp/packer/releases/tag/v1.8.4) (2022-10-28), [v1.4.3](https://github.com/hashicorp/packer/releases/tag/v1.4.3) (2019-08-15).
+Dernière version publiée vérifiée : [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) (2026-11-25). Les plugins Packer et les builders ont leurs versions et compatibilités propres.
 
 [Guide officiel d’installation ou de téléchargement](https://developer.hashicorp.com/packer/install) · [Historique, versions ou compatibilité](https://github.com/hashicorp/packer/releases).
 

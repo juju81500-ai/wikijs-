@@ -19,12 +19,12 @@ Centraliser et conserver les journaux.
 2. Régler la rétention locale (Log Rotation Size, nombre de fichiers) dans la même page.
    👉 Explication : évite de remplir le disque.
 
-3. Contrôler en shell :
+3. Contrôler en shell (pfSense CE 2.5.0 / Plus 21.02 et versions ultérieures) :
    ```sh
    ls -lh /var/log | head
-   clog /var/log/filter.log | tail -5
+   tail -5 /var/log/filter.log
    ```
-   👉 Explication : liste les journaux et affiche les dernières lignes du pare-feu.
+   👉 Explication : liste les journaux et affiche les dernières lignes du pare-feu. Avant CE 2.5.0 / Plus 21.02, utiliser `clog /var/log/filter.log | tail -5` pour l'ancien format circulaire ([Netgate](https://docs.netgate.com/pfsense/en/latest/monitoring/logs/manage.html)).
 
 ## 2. Production — Contrôles
 

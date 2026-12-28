@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v28.4.0](https://github.com/go-gitea/gitea/releases/tag/v28.4.0) (2026-11-15), [v1.22.2](https://github.com/go-gitea/gitea/releases/tag/v1.22.2) (2024-09-05), [v1.16.6](https://github.com/go-gitea/gitea/releases/tag/v1.16.6) (2022-04-20).
+Dernière version publiée vérifiée : [v28.5.0](https://github.com/go-gitea/gitea/releases/tag/v28.5.0) (2026-12-17). Les versions 1.x citées dans des procédures anciennes appartiennent à des branches historiques ; choisir le guide correspondant à la version réellement installée.
 
 [Guide officiel d’installation ou de téléchargement](https://docs.gitea.com/installation/install-with-docker) · [Historique, versions ou compatibilité](https://github.com/go-gitea/gitea/releases).
 - [Installation par binaire](https://docs.gitea.com/installation/install-from-binary)

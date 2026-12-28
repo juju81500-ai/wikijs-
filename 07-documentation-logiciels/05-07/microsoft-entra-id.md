@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Entra ID est un service cloud : pas de version serveur locale unique à installer. Les versions et prérequis d'Entra Connect sont distincts du service.
+**Suivi des versions : 2026-12**
+
+Entra ID est un service cloud à mises à jour continues : Microsoft ne publie pas de numéro de version unique du service à installer. Le suivi public est constitué d'annonces mensuelles, consultées le 2026-12-27 (page mise à jour le 2026-12-03). Entra Connect Sync et Cloud Sync ont leurs propres versions et prérequis ; ne pas les confondre avec la version du service. [Nouveautés et annonces Microsoft Entra](https://learn.microsoft.com/en-us/entra/fundamentals/whats-new).
 
 Microsoft indique que [Azure AD Connect V1 est retiré et non pris en charge depuis le 31 août 2022](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-azure-ad-connect). Évaluer Connect V2 ou Cloud Sync selon le besoin et vérifier les prérequis de la version choisie ; les fiches du pack ne valident pas toutes les configurations hybrides.
 

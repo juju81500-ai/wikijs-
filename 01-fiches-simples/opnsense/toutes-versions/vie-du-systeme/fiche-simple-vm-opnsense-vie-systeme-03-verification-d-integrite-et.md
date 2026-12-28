@@ -20,14 +20,14 @@ Prouver que l'image n'est ni corrompue ni modifiée.
    ```
    👉 Explication : les deux valeurs hexadécimales doivent être identiques (sous FreeBSD : `sha256`).
 
-2. Télécharger la signature et la clé publique de la version, puis vérifier la signature :
+2. Pour OPNsense 24.1 et versions ultérieures, télécharger la signature et la clé publique de la version, vérifier cette clé auprès d'une autre source officielle, puis vérifier l'image décompressée :
    ```sh
-   curl -fLO https://MIROIR/releases/VERSION/OPNsense-VERSION-dvd-amd64.iso.bz2.sig
+   curl -fLO https://MIROIR/releases/VERSION/OPNsense-VERSION-dvd-amd64.iso.sig
    curl -fLO https://MIROIR/releases/VERSION/OPNsense-VERSION.pub
-   openssl base64 -d -in OPNsense-VERSION-dvd-amd64.iso.bz2.sig -out sig.bin
-   openssl dgst -sha256 -verify OPNsense-VERSION.pub -signature sig.bin OPNsense-VERSION-dvd-amd64.iso.bz2
+   openssl base64 -d -in OPNsense-VERSION-dvd-amd64.iso.sig -out sig.bin
+   openssl dgst -sha256 -verify OPNsense-VERSION.pub -signature sig.bin OPNsense-VERSION-dvd-amd64.iso
    ```
-   👉 Explication : `Verified OK` prouve que l'archive a été signée par le projet; obtenir la clé publique par un canal distinct si possible.
+   👉 Explication : `Verified OK` valide l'image décompressée avec la clé vérifiée. Pour les versions antérieures, suivre les instructions propres à la version ([documentation OPNsense](https://docs.opnsense.org/manual/install.html#download-and-verification)).
 
 ## 2. Production — Contrôles
 

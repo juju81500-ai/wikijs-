@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-owncloud.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Distinguer ownCloud Classic et ownCloud Infinite Scale (oCIS) : leurs versions et procédures ne sont pas interchangeables. Exemple de release Classic identifiée : 10.16.8 ; le portail présente les versions disponibles.
+Contrôle du 2026-12-27 : distinguer ownCloud Classic [10.16.8](https://github.com/owncloud/core/releases/tag/v10.16.8) et ownCloud Infinite Scale (oCIS) [8.0.12](https://github.com/owncloud/ocis/releases/tag/v8.0.12), dernière release repérée pour chaque produit. Leurs versions et procédures ne sont pas interchangeables.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Les références ci-dessus sont des repères au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier le produit, l’édition et le cycle de vie avant intervention.
 
 ## Installation et exploitation
 

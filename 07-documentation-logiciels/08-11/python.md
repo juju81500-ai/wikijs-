@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-La documentation versionnée référence notamment Python 3.14 et 3.15 ainsi que les branches antérieures ; choisir une branche puis son guide.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La dernière publication stable proposée par python.org est [Python 3.15.3](https://www.python.org/downloads/release/python-3153/) ; les branches précédentes restent accessibles séparément dans l’historique. Choisir la version selon le cycle de support et les dépendances du projet.
 
 [Guide officiel d’installation ou de téléchargement](https://www.python.org/downloads/) · [Historique, versions ou compatibilité](https://www.python.org/doc/versions/).
 

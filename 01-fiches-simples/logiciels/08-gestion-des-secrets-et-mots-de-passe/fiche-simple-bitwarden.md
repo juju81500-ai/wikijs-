@@ -15,11 +15,17 @@ Installer Bitwarden auto-hébergé sur Debian 12 avec Docker, vérifier qu'il r�
 1. Installation de Docker et des outils de base :
 ```bash
 sudo apt update
-sudo apt install -y docker.io docker-compose curl
+sudo apt install -y ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian bookworm stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt update
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 sudo systemctl enable docker
 sudo systemctl start docker
 ```
-👉 Explication : Installe le moteur Docker et `docker-compose` depuis les dépôts Debian 12. Les versions exactes de `docker-compose` (v1 ou plugin v2) sont à vérifier sur la machine déployée, le script Bitwarden le détecte.
+👉 Explication : Installe Docker Engine et le plugin Compose depuis le dépôt officiel Docker pour Debian 12 ; vérifier la version exigée par Bitwarden.
 
 2. Téléchargement du script d'installation officiel :
 ```bash

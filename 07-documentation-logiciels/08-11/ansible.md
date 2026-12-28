@@ -6,9 +6,9 @@
 
 ## Versions et documentation
 
-Les versions ci-dessous concernent le dépôt ansible-core, et non le paquet communautaire Ansible complet.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v2.22.1](https://github.com/ansible/ansible/releases/tag/v2.22.1) (2026-11-30), [v2.16.19](https://github.com/ansible/ansible/releases/tag/v2.16.19) (2026-06-18), [v2.16.15](https://github.com/ansible/ansible/releases/tag/v2.16.15) (2025-12-09).
+Les versions ci-dessous concernent le dépôt ansible-core, et non le paquet communautaire Ansible complet. La publication la plus récente vérifiée est [v2.22.1](https://github.com/ansible/ansible/releases/tag/v2.22.1) (2026-11-30). La branche 2.16 est en fin de vie depuis juillet 2025 ; ne pas prendre ses dernières versions de maintenance pour des versions actuelles.
 
 La [matrice amont](https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix) indique pour core 2.16 Python 3.10–3.12 sur le contrôle et Python 2.7 ou 3.6–3.12 sur la cible ; la branche est en fin de vie depuis juillet 2025, malgré des publications ultérieures. Core 2.22 requiert Python 3.13–3.15 sur le contrôle et accepte Python 3.9–3.15 sur la cible. La [fiche Debian 13](https://packages.debian.org/trixie/ansible-core) décrit son paquet de distribution, dont les correctifs et le cycle sont distincts.
 

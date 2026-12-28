@@ -16,9 +16,10 @@ Obtenir l'ISO officielle de Rocky Linux 9.
 1. Choisir le miroir officiel et télécharger l'ISO minimale :
    ```bash
    curl -LO https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso
-   curl -LO https://download.rockylinux.org/pub/rocky/9/isos/x86_64/CHECKSUM
+   curl -LO https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso.CHECKSUM
+   curl -LO https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso.CHECKSUM.asc
    ```
-   👉 Explication : récupère l'image et le fichier `CHECKSUM` du même répertoire (aucun abonnement n'est nécessaire).
+   👉 Explication : récupère l'image, son fichier d'empreinte et sa signature depuis le même répertoire (aucun abonnement n'est nécessaire).
 
 2. Contrôler la taille et la date du fichier :
    ```bash
@@ -39,7 +40,7 @@ Ne télécharger que depuis `rockylinux.org` ou un miroir listé sur ce site, en
 
 ## Validation et retour arrière
 
-- **Validation** : ISO et fichier CHECKSUM présents, taille cohérente.
+- **Validation** : ISO, fichier CHECKSUM et signature présents, taille cohérente.
 - **Retour arrière** : restaurer le snapshot ou la sauvegarde pris avant l'étape; consigner l'écart avant de poursuivre.
 
 ## Si le problème n'est pas résolu
@@ -47,3 +48,4 @@ Ne télécharger que depuis `rockylinux.org` ou un miroir listé sur ce site, en
 - [Vie du système : les 50 étapes, tous OS](../../../../00-administration/01-gouvernance-architecture/vie-du-systeme.md)
 - [Sommaire Rocky Linux 9](./sommaire-vie-du-systeme-rocky-linux-9.md)
 - [Documentation officielle](https://docs.rockylinux.org/)
+- [Images et sommes officielles Rocky Linux 9](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/)

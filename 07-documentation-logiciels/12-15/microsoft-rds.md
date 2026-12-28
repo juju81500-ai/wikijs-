@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/13-poste-de-travail-et-vdi/fiche-logiciel-microsoft-rds.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-RDS est un rôle de Windows Server ; la version pertinente est celle du système et de ses rôles, non un numéro autonome de serveur RDS.
+Contrôle du 2026-12-27 : Remote Desktop Services est un rôle intégré à Windows Server, sans numéro de version RDS autonome. La version pertinente est celle de l’OS hôte et de ses mises à jour ; Windows Server 2025 est la génération actuelle de Windows Server. Consulter la [vue d’ensemble Microsoft](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/overview).
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La version RDS dépend de l’OS hôte ; vérifier le build Windows Server, les rôles et leur cycle de vie avant intervention.
 
 ## Installation et exploitation
 

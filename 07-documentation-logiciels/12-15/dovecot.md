@@ -2,15 +2,17 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-dovecot.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les manuels distinguent les séries 2.3 et 2.4 ; les configurations et migrations sont à traiter par version.
+Contrôle du 2026-12-27 : la dernière release amont repérée est [Dovecot 2.4.5](https://github.com/dovecot/core/releases/tag/2.4.5). Les branches 2.3 et 2.4 ont des configurations distinctes ; consulter la procédure de migration ci-dessous avant de changer de branche.
 
 La [migration officielle 2.3 vers 2.4](https://doc.dovecot.org/2.4.0/installation/upgrade/2.3-to-2.4.html) indique qu'une configuration 2.3 ne fonctionne pas telle quelle en 2.4 ; pour une mise à niveau sur place, passer d'abord à la dernière 2.3 et adapter la syntaxe et les paramètres obligatoires. Les fiches par distribution ne démontrent pas la compatibilité avec les deux branches.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, la plateforme et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 

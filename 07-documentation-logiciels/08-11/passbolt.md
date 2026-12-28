@@ -6,9 +6,9 @@
 
 ## Versions et documentation
 
-Les versions ci-dessous concernent passbolt_api ; les extensions clients ont leurs propres versions.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v5.19.0](https://github.com/passbolt/passbolt_api/releases/tag/v5.19.0) (2026-12-10), [v4.7.0](https://github.com/passbolt/passbolt_api/releases/tag/v4.7.0) (2024-04-30), [v3.0.1](https://github.com/passbolt/passbolt_api/releases/tag/v3.0.1) (2021-02-24).
+La dernière version publiée vérifiée de passbolt_api est [v5.19.0](https://github.com/passbolt/passbolt_api/releases/tag/v5.19.0) (2026-12-10). Les extensions clientes ont leurs propres versions et calendriers.
 
 [Guide officiel d’installation ou de téléchargement](https://www.passbolt.com/docs/hosting/install/) · [Historique, versions ou compatibilité](https://github.com/passbolt/passbolt_api/releases).
 

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'historique officiel documente les branches 8 et 9 ; le guide d'installation consulté concerne Rocky Linux 10. Les sources permettent de sélectionner précisément la mineure recherchée.
+**Suivi des versions : 2026-12**
+
+Les versions mineures les plus récentes confirmées sont Rocky Linux 10.3 et 9.9, publiées le 2026-11-16 ; la branche 10 remplace donc l'ancienne référence au seul guide d'installation. Sélectionner la mineure et l'architecture exactes depuis les annonces et téléchargements officiels. [Annonce Rocky Linux 10.3](https://rockylinux.org/news/rocky-linux-10-3-ga-release) · [Annonce Rocky Linux 9.9](https://rockylinux.org/news/rocky-linux-9-9-ga-release).
 
 ## Installation et mise en service
 

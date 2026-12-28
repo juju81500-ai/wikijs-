@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Debian publie les versions et archives historiques ; Ubuntu publie ses images de versions sur une page distincte. Debian 13 et Ubuntu 24.04 LTS sont les périmètres explicitement présents dans le pack.
+**Suivi des versions : 2026-12**
+
+Au 2026-12-27, Debian 13 « trixie » est stable en 13.8 (mise à jour du 2026-11-21). Pour Ubuntu, 26.10 est la version courante et 26.04.1 la LTS récente ; Ubuntu 24.04 LTS reste le périmètre explicitement présent dans le pack. Distinguer version courante, LTS et version du système réellement documentée. [Versions Debian](https://www.debian.org/releases/) · [Images officielles Ubuntu](https://releases.ubuntu.com/).
 
 ## Installation et mise en service
 

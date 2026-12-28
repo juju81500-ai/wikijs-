@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-exchange-online.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Service Microsoft 365 en évolution continue : pas de numéro de version serveur installé chez le client à inventorier comme pour Exchange Server.
+Contrôle du 2026-12-27 : Exchange Online est un service Microsoft 365 mis à jour côté fournisseur, sans version serveur publique à installer chez le client. La référence de version est donc sans objet ; suivre la [documentation](https://learn.microsoft.com/en-us/exchange/exchange-online) et la [description du service](https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-service-description).
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Le service n’ayant pas de version publique installable, vérifier les informations de service et de cycle de vie auprès de Microsoft au moment du déploiement.
 
 ## Installation et exploitation
 

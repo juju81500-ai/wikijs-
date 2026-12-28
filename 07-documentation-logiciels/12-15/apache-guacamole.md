@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/13-poste-de-travail-et-vdi/fiche-logiciel-apache-guacamole.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Le site donne accès aux versions et manuels ; manuel 1.5.5 identifié, vérifier la version du client et de guacd.
+Contrôle du 2026-12-27 : Apache Guacamole 1.6.0 est la dernière version publiée repérée dans le [manuel officiel 1.6.0](https://guacamole.apache.org/doc/1.6.0/gug/). Client Web et guacd doivent être alignés sur la même version ; le manuel 1.5.5 ci-dessous est historique.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, la plateforme et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 
@@ -37,6 +39,7 @@ Avant toute opération : vérifier les prérequis officiels, les droits et licen
 ## Sources officielles
 
 - [Manuels et versions](https://guacamole.apache.org/doc/)
+- [Manuel 1.6.0](https://guacamole.apache.org/doc/1.6.0/gug/)
 - [Manuel 1.5.5](https://guacamole.apache.org/doc/1.5.5/gug/)
 - [Conteneurs Docker](https://guacamole.apache.org/doc/gug/guacamole-docker.html)
 

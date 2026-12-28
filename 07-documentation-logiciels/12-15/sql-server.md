@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-sql-server.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-La documentation distingue SQL Server 2016, 2017, 2019, 2022 et 2025 ; vérifier l’édition et les supports de chaque branche.
+Contrôle du 2026-12-27 : SQL Server 2025 (17.x) est la branche courante. Microsoft indique [CU11 build 17.0.5065.9](https://learn.microsoft.com/en-us/troubleshoot/sql/releases/sqlserver-2025/build-versions) (12 novembre 2026) et son correctif GDR de décembre, build 17.0.5075.4 (8 décembre 2026). Les générations 2016 à 2022 sont antérieures ; comparer CU/GDR et canal de maintenance avant déploiement.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence de branche ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, le build et le cycle de vie avant maintenance.
 
 ## Installation et exploitation
 

@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Le portail de documentation CORE consulté mène à la documentation 13.0 ; sélectionner la version exacte et ses notes avant de modifier une installation.
+**Suivi des versions : 2026-12**
+
+TrueNAS CORE n'est plus la ligne activement développée ; la dernière version de maintenance documentée est CORE 13.0-U6.8 (2025-07-14). Il s'agit de la référence finale de CORE, à distinguer de TrueNAS SCALE, qui poursuit son cycle de versions. [Notes officielles CORE 13.0](https://www.truenas.com/docs/core/13.0/gettingstarted/corereleasenotes/).
 
 ## Installation et mise en service
 

@@ -1,18 +1,17 @@
 # Splunk Enterprise
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-splunk-enterprise.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Splunk Enterprise 9.4 et 9.4.17.
+Dernière version majeure annoncée : **Splunk Enterprise 10.9**, publiée le 18 décembre 2026. Les anciennes références 9.4/9.4.17 sont dépassées pour la version courante ; elles peuvent rester pertinentes pour des environnements maintenus sur cette branche.
 
+- [Notes de version Splunk Enterprise (10.9)](https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes).
 - [Historique, versions ou notes de l'éditeur](https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.4).
-- Liens Splunk vérifiés par recherche documentaire ; le contrôle direct a renvoyé HTTP 403.
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Sélectionner le paquet pour le système supporté, installer selon le guide de la version, créer les identifiants et tester l'ingestion.

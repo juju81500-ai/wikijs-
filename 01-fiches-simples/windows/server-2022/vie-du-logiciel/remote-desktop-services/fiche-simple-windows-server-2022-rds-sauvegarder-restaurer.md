@@ -21,8 +21,7 @@ Préserver la configuration RDS et les données de profils requises, puis prépa
    👉 Explication : Crée un rapport de stratégie; le chemin est un emplacement de lab à remplacer si nécessaire.
 2. Exporter l'inventaire des rôles et services :
    ```powershell
-   Get-WindowsFeature RDS* | Export-Csv 'C:\Admin\RDS-Export
-oles-rds.csv' -NoTypeInformation -Encoding UTF8
+   Get-WindowsFeature RDS* | Export-Csv 'C:\Admin\RDS-Export\roles-rds.csv' -NoTypeInformation -Encoding UTF8
    Get-Service TermService | Select-Object Name, Status, StartType | Export-Csv 'C:\Admin\RDS-Export\service-rds.csv' -NoTypeInformation -Encoding UTF8
    ```
    👉 Explication : Archive un inventaire, pas les certificats privés, données de profils ou l'état complet du déploiement.

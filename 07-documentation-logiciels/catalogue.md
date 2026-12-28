@@ -2,7 +2,7 @@
 
 - **Tags** : `logiciels`, `catalogue`, `documentation`
 
-Cet index relie les fiches produit et fiches complémentaires existantes. Leur présence ne garantit ni une installation pour chaque système, ni la couverture de toutes les versions. Consulter le statut et les liens de chaque fiche.
+Les logiciels sont regroupés par catégorie et classés par ordre alphabétique dans chaque catégorie. Les fiches complémentaires sont indiquées à la suite des fiches principales de leur catégorie. Leur présence ne garantit ni une installation pour chaque système, ni la couverture de toutes les versions : consulter le statut et les liens de chaque fiche.
 
 [Retour à la catégorie](readme.md) · [Wiki.js](wikijs.md)
 
@@ -21,7 +21,6 @@ Cet index relie les fiches produit et fiches complémentaires existantes. Leur p
 
 - [Cacti](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-cacti.md) · [Versions et installation](01-03/cacti.md)
 - [Centreon](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-centreon.md) · [Versions et installation](01-03/centreon.md)
-- [Cloud](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-cloud.md) · [Versions et installation](01-03/cloud.md)
 - [Datadog](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-datadog.md) · [Versions et installation](01-03/datadog.md)
 - [Dynatrace](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-dynatrace.md) · [Versions et installation](01-03/dynatrace.md)
 - [ELK Stack](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-elk-stack.md) · [Versions et installation](01-03/elk-stack.md)
@@ -30,6 +29,7 @@ Cet index relie les fiches produit et fiches complémentaires existantes. Leur p
 - [Observium](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-observium.md) · [Versions et installation](01-03/observium.md)
 - [Prometheus + Grafana](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-prometheus-grafana.md) · [Versions et installation](01-03/prometheus-grafana.md)
 - [PRTG Network Monitor](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-prtg-network-monitor.md) · [Versions et installation](01-03/prtg-network-monitor.md)
+- [Splunk Cloud](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-cloud.md) · [Versions et installation](01-03/cloud.md)
 - [Splunk Enterprise](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-splunk-enterprise.md) · [Versions et installation](01-03/splunk-enterprise.md)
 - [Zabbix](../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-zabbix.md) · [Versions et installation](01-03/zabbix.md)
 

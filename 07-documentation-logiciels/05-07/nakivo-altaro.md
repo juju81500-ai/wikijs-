@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Ce sont deux produits distincts. Les notes NAKIVO recensent les versions, notamment 10.9, 10.10 et 11.3 ; les numéros Altaro/Hornetsecurity ne peuvent en être déduits.
+**Suivi des versions : 2026-12**
+
+Ce sont deux produits distincts : NAKIVO Backup & Replication 11.3 (notes datées du 2026-11-30) et Hornetsecurity VM Backup, anciennement Altaro, version 9.22.1.0 dans le téléchargement éditeur consulté le 2026-12-27. Les numéros d'une gamme ne s'appliquent pas à l'autre. [Notes NAKIVO 11.3](https://helpcenter.nakivo.com/Release-Notes/Content/v11-Release-Notes/v11.3-Release-Notes.htm) · [Téléchargements VM Backup](https://www.hornetsecurity.com/en/services/vm-backup/vm-backup-update/).
 
 ## Installation et mise en service
 

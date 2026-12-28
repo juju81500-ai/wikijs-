@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-stormshield.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Pare-feu SNS : identifier modèle, version et maintenance ; sauvegarder configur
 
 ## Versions et historique
 
-Le portail lié distingue notamment les guides SNS v4.8 LTSB et v4.3 QS ; les autres branches et correctifs doivent être sélectionnés dans le portail éditeur.
+Les guides éditeur accessibles distinguent toujours **SNS v4.8 LTSB** et **v4.3 QS**. La référence de dernière révision/firmware applicable au modèle est non confirmée dans le seul portail documentaire public ; sélectionner la branche et les notes correspondantes dans l’espace éditeur : [guides SNS v4](https://documentation.stormshield.eu/SNS/v4/en/Content/Guides-LandingTopic.htm).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -32,4 +34,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Guides SNS v4](https://documentation.stormshield.eu/SNS/v4/en/Content/Guides-LandingTopic.htm)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

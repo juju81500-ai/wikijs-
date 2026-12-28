@@ -1,18 +1,16 @@
 # Splunk Cloud
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-cloud.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Splunk Cloud Platform 10.0.2503.
+**Splunk Cloud Platform** est un service SaaS mis à jour par l'éditeur ; il n'existe pas de version unique à installer ou à choisir pour chaque client. La note officielle **10.0.2503** est une référence publique repérée, mais son statut de dernière version et le numéro effectivement déployé sur un tenant restent **non confirmés** (accès direct aux notes refusé lors du contrôle). Contrôle effectué le 27 décembre 2026.
 
-- [Historique, versions ou notes de l'éditeur](https://help.splunk.com/en/splunk-cloud-platform/process-data-at-ingest-time/release-notes/10.0.2503/splunk-cloud-platform-release-notes/whats-new).
-- Le lien ci-dessus est une note de version Cloud indexée par la recherche ; le contrôle direct a renvoyé HTTP 403.
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Note Cloud 10.0.2503 (référence publique, non indicative du tenant)](https://help.splunk.com/en/splunk-cloud-platform/process-data-at-ingest-time/release-notes/10.0.2503/splunk-cloud-platform-release-notes/whats-new).
 ## Installation et exploitation
 
 Service hébergé : préparer le tenant et l'acheminement des données selon le guide Cloud ; vérifier les composants de collecte autorisés.

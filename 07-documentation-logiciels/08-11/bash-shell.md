@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-L’archive GNU conserve notamment les correctifs 1.14.0 vers 1.14.1 et 1.14.1 vers 1.14.2. Ce sont des sources et correctifs historiques, non des paquets binaires garantis pour chaque système.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+La dernière version source GNU Bash répertoriée est [5.3](https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz) ; la page d’archive conserve aussi les branches et correctifs historiques. La version installée par une distribution peut différer et inclure ses propres correctifs.
 
 [Guide officiel d’installation ou de téléchargement](https://ftp.gnu.org/gnu/bash/) · [Historique, versions ou compatibilité](https://ftp.gnu.org/gnu/bash/).
 

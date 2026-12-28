@@ -1,17 +1,17 @@
 # LibreNMS
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-librenms.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 26.11.0 et 26.10.2.
+Dernière version publiée vérifiée : **LibreNMS 26.12.2**.
 
+- [LibreNMS 26.12.2](https://github.com/librenms/librenms/releases/tag/26.12.2).
 - [Historique, versions ou notes de l'éditeur](https://github.com/librenms/librenms/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Sur Linux, préparer le serveur web, PHP, la base et le compte de service, installer le code puis valider le collecteur et les tâches planifiées.

@@ -20,10 +20,7 @@ Installer un certificat valide pour l'interface web.
    👉 Explication : liste les certificats et leurs dates d'expiration.
 
 2. Appliquer le certificat : Système > Général > GUI > Certificat [[Glossary:SSL]] GUI.
-   ```bash
-   sudo midclt call system.general.update '{"ui_certificate": ID_CERT}'
-   ```
-   👉 Explication : ID_CERT est l'identifiant du certificat dans la liste.
+   👉 Explication : sélectionner le certificat importé. En API, la modification doit aussi être appliquée à l'interface UI ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_system.general.update.html)).
 
 3. Tester :
    ```bash

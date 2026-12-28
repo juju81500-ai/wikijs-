@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-La feuille de route officielle conserve l'historique des versions, dont les séries 1, 2, 3 et 4 ; vérifier compatibilité client, serveur et dépôt.
+**Suivi des versions : 2026-12**
+
+Proxmox Backup Server 4.2 est la version majeure courante ; l'ISO officielle proposée est 4.2-1 (mise à jour le 2026-04-29). La version ponctuelle des paquets installés évolue indépendamment de l'ISO et n'est pas confirmée par cette page de téléchargement. Vérifier la compatibilité client, serveur et dépôt avant mise à niveau. [Téléchargements officiels PBS](https://www.proxmox.com/en/downloads/proxmox-backup-server).
 
 ## Installation et mise en service
 

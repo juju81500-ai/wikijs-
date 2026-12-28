@@ -1,7 +1,7 @@
 # fiche-simple-vm-windows-11-powershell-valider-shell-admin.md
 
 - **Environnement** : [[Glossary:VM]] ou poste Windows 11 de test; compte standard puis élévation uniquement si requise
-- **OS / Version** : Windows 11 x64; PowerShell 7.6.9 et Windows PowerShell 5.1 côte à côte
+- **OS / Version** : Windows 11 x64; PowerShell 7.6.11 et Windows PowerShell 5.1 côte à côte
 - **Catégorie** : administration / diagnostic / scripting
 - **Tags** : `[windows-11]`, `[powershell]`, `[pwsh]`, `[diagnostic]`, `[administration]`, `[securite]`
 
@@ -11,7 +11,7 @@ Vérifier PowerShell 7, différencier le shell 5.1, puis effectuer des contrôle
 
 ## 1. Hors-Production (Lab / Test / POC)
 
-1. Installer le [[Glossary:MSI]] x64 de la publication officielle PowerShell 7.6.9 après contrôle Authenticode et SHA-256.
+1. Installer le [[Glossary:MSI]] x64 de la publication officielle PowerShell 7.6.11 après contrôle Authenticode et SHA-256; vérifier la dernière mise à jour LTS avant utilisation.
 2. Ouvrir PowerShell 7 et confirmer le shell :
    ```powershell
    $PSVersionTable | Select-Object PSVersion, PSEdition, Platform

@@ -1,17 +1,18 @@
 # Podman / Buildah
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-podman-buildah.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : Podman 6.2.1 et 5.8.11 ; Buildah 1.46.1 et 1.43.6.
+Versions publiées vérifiées : **Podman 6.2.1** (et branche de maintenance 5.x : **5.8.11**) ; **Buildah 1.46.1** (branche 1.43 : **1.43.6**). Les deux projets ont des versions et cycles distincts.
 
+- [Podman 6.2.1](https://github.com/podman-container-tools/podman/releases/tag/v6.2.1).
+- [Buildah 1.46.1](https://github.com/podman-container-tools/buildah/releases/tag/v1.46.1).
 - [Historique, versions ou notes de l'éditeur](https://github.com/containers/podman/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Installer Podman et Buildah selon la distribution, configurer le mode rootless, construire une image et vérifier son lancement avec un compte non privilégié.

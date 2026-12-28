@@ -15,9 +15,9 @@ Joindre le [[Glossary:NAS]] à Active Directory ou [[Glossary:LDAP]].
 
 1. [[Glossary:GUI]] : Identifiants > Services d'annuaire > Configurer Active Directory (domaine, compte de jonction).
    ```bash
-   sudo midclt call activedirectory.config | python3 -m json.tool | head -20
+   sudo midclt call directoryservices.config | python3 -m json.tool | head -20
    ```
-   👉 Explication : affiche l'état de la jonction.
+   👉 Explication : affiche la configuration de l'annuaire ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_directoryservices.config.html)).
 
 2. Contrôler :
    ```bash

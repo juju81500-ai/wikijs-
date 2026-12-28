@@ -11,7 +11,7 @@
 | `<NOM_ACL>` | nom de l'ACL |
 | `<SRC>` / `<WILDCARD_SRC>` | réseau source |
 | `<DST>` / `<WILDCARD_DST>` | réseau ou hôte destination |
-| `<PROTO>` | `tcp`, `udp`, `icmp` ou `ip` |
+| `<PROTO>` | `tcp` ou `udp` pour une règle avec port |
 | `<PORT>` | port (ex. `80`, `443`, `22`) |
 | `<INT>` / `<SENS>` | interface et `in` ou `out` |
 | `<RESEAU_ADMIN>` | réseau autorisé à administrer en SSH |
@@ -40,7 +40,7 @@ configure terminal
 ip access-list standard <NOM_ACL_STD>
  permit <SRC> <WILDCARD_SRC>
  deny any
-exit
+end
 ```
 Limiter l'accès SSH aux administrateurs :
 ```
@@ -69,3 +69,5 @@ Retour arrière : `no ip access-group <NOM_ACL> <SENS>` sur l'interface.
 ## Référence(s)
 
 - [Cisco Packet Tracer — ressources](https://www.netacad.com/resources/lab-downloads)
+- [Cisco — syntaxe des ACL](https://www.cisco.com/c/en/us/td/docs/routers/sdwan/command/iosxe/qualified-cli-command-reference-guide/m-acl-commands.html)
+- [Cisco — modes de commande](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-8/command_reference/b_168_9400_cr/b_168_9400_cr_chapter_01.html)

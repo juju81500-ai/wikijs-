@@ -57,3 +57,6 @@ venv/
 
 # Arbre Wiki.js généré
 export/
+
+# Documents non destinés au dépôt
+/exam/

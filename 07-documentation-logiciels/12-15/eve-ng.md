@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-eve-ng.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-La page de téléchargement identifie BASE/Freemium 7.4.0-2 et Community 6.2.0-4, cette dernière indiquée en fin de vie depuis juin 2026 ; vérifier les éditions et conditions actuelles.
+Contrôle du 2026-12-27 : la page officielle propose EVE-NG BASE/Freemium [7.4.0-2](https://www.eve-ng.net/index.php/download/) ; Community [6.2.0-4](https://www.eve-ng.net/index.php/download/) est indiquée en fin de support et de vie depuis juin 2026. Les éditions et droits d’usage diffèrent.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Les références ci-dessus sont des repères au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, les conditions de licence et le cycle de vie.
 
 ## Installation et exploitation
 

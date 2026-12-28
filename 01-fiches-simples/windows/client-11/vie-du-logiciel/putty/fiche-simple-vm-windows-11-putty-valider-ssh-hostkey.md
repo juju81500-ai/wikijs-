@@ -22,8 +22,8 @@ Valider une session PuTTY vers un serveur SSH autorisé en vérifiant le logicie
 **Équivalent ligne de commande (PowerShell) :**
 
 ```powershell
-Get-AuthenticodeSignature .\putty-0.85-installer.msi | Select-Object Status, SignerCertificate
-Get-FileHash .\putty-0.85-installer.msi -Algorithm SHA256
+Get-AuthenticodeSignature .\putty-64bit-0.85-installer.msi | Select-Object Status, SignerCertificate
+Get-FileHash .\putty-64bit-0.85-installer.msi -Algorithm SHA256
 ssh-keyscan -t ed25519 SERVEUR | ssh-keygen -lf -
 ssh-keygen -t ed25519 -f $HOME\.ssh\id_ed25519_lab
 ```
@@ -48,5 +48,6 @@ N'utiliser que des hôtes, comptes et méthodes d'authentification approuvés. G
 ## Si le problème n'est pas résolu
 
 - [PuTTY — FAQ officielle](https://www.chiark.greenend.org.uk/~sgtatham/putty/faq.html)
+- [PuTTY — téléchargement officiel](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 - [PuTTY — clés et signatures](https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html)
 - [Guide complet PuTTY 0.85 Windows 11](../../../../../02-fiches-completes/windows/client-11/installation-deploiement/84-deploiement-putty-0-85-windows-11.md)

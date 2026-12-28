@@ -15,7 +15,9 @@ Initialiser oCIS et l’exécuter via systemd en compte non privilégié.
 
 1. Configurer :
    ```bash
-   sudo -u ocis /usr/local/bin/ocis init --config-path /etc/ocis
+   sudo /usr/local/bin/ocis init --config-path /etc/ocis
+sudo chown root:ocis /etc/ocis/ocis.yaml
+sudo chmod 0640 /etc/ocis/ocis.yaml
 sudo tee /etc/ocis/ocis.env >/dev/null <<'EOF'
 OCIS_URL=https://CLOUD.EXAMPLE.NET
 PROXY_HTTP_ADDR=127.0.0.1:9200
@@ -43,7 +45,7 @@ EOF
 sudo systemctl daemon-reload
 sudo systemctl enable --now ocis
    ```
-   👉 Explication : `CLOUD.EXAMPLE.NET` est un placeholder à remplacer. Backend sur loopback derrière le proxy; service inspiré de la procédure systemd officielle.
+   👉 Explication : l'initialisation écrit dans `/etc/ocis`, puis le compte de service peut lire la configuration. `CLOUD.EXAMPLE.NET` est un placeholder à remplacer. Backend sur loopback derrière le proxy; service inspiré de la procédure systemd officielle.
 
 
 ## 2. Production — Contrôles

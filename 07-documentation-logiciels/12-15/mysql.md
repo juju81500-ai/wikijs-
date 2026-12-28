@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-mysql.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les manuels officiels distinguent MySQL 5.7, 8.0 et 8.4 ; sélectionner précisément la branche et son état de support.
+Contrôle du 2026-12-27 : les derniers correctifs LTS officiellement annoncés sont MySQL [9.7.4](https://blogs.oracle.com/mysql/mysql-october-2026-ga-releases-now-available) et [8.4.13](https://blogs.oracle.com/mysql/mysql-october-2026-ga-releases-now-available) (26 octobre 2026). MySQL 8.0 et 5.7 sont des références historiques ; vérifier l’édition et le cycle de support avant migration.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence de branche ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition et le cycle de vie de la version réellement installée.
 
 ## Installation et exploitation
 

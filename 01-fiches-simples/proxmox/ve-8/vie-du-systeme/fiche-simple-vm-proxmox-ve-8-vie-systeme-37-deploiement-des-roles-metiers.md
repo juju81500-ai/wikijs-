@@ -24,7 +24,7 @@ Créer le stockage, les réseaux et les modèles de [[Glossary:VM]].
    ```bash
    pveam update
    pveam available --section system | head
-   pveam download local debian-12-standard_12.7-1_amd64.tar.zst
+   pveam download local NOM_MODELE
    ```
    👉 Explication : `pveam` gère les modèles [[Glossary:LXC]]; le nom exact vient de `pveam available`.
 

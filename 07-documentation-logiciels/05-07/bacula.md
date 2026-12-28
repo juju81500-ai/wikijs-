@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-L'index officiel conserve des manuels de la branche Community 15.0.x et des manuels plus anciens ; vérifier édition, version et documentation correspondante.
+**Suivi des versions : 2026-12**
+
+Les notes de version officielles Bacula Community 15.0 recensent jusqu'à la version 15.0.3 (2025-03-25). Bacula Enterprise est une édition distincte : ne pas lui appliquer ce numéro. [Notes Bacula Community 15.0](https://docs.baculasystems.com/BEReleaseNotes/CommunityReleaseNotes/RN15.0/index.html).
 
 ## Installation et mise en service
 

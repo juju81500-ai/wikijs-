@@ -6,8 +6,9 @@
 
 ## Versions et documentation
 
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
 
-Jalons vérifiés dans les publications officielles : [v1.76.20](https://github.com/mRemoteNG/mRemoteNG/releases/tag/v1.76.20), [v1.76.19](https://github.com/mRemoteNG/mRemoteNG/releases/tag/v1.76.19), [v1.76.18](https://github.com/mRemoteNG/mRemoteNG/releases/tag/v1.76.18).
+La dernière préversion publiée repérée est [v1.78.2-NB (build 3782)](https://github.com/mRemoteNG/mRemoteNG/releases/tag/20261111-v1.78.2-NB-%283782%29) (2026-11-11). La dernière version stable référencée reste [v1.76.20](https://github.com/mRemoteNG/mRemoteNG/releases/tag/v1.76.20) (2019-04-12) : distinguer explicitement ces canaux avant déploiement.
 
 [Guide officiel d’installation ou de téléchargement](https://github.com/mRemoteNG/mRemoteNG) · [Historique, versions ou compatibilité](https://github.com/mRemoteNG/mRemoteNG/releases).
 

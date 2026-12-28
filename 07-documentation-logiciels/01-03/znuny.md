@@ -1,17 +1,16 @@
 # Znuny
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-znuny.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 7.3.8, 7.2.3 et 7.1.7 ; l'archive recense aussi OTRS Community Edition.
+Dernières versions **LTS** officielles : **Znuny 7.5.2** (9 décembre 2026) et **Znuny 6.5.27** (25 novembre 2026). Les branches 7.3 et antérieures sont indiquées comme en fin de vie par l'éditeur.
 
-- [Historique, versions ou notes de l'éditeur](https://download.znuny.org/).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Téléchargement officiel et versions LTS Znuny](https://download.znuny.org/).
 ## Installation et exploitation
 
 Sous Linux, préparer dépendances et base, installer la distribution officielle, configurer le serveur web, l'assistant et les tâches de fond.

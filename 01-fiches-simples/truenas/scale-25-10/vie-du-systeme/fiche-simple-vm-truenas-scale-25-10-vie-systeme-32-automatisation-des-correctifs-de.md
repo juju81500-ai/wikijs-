@@ -15,9 +15,9 @@ Suivre les mises à jour sans les subir.
 
 1. [[Glossary:GUI]] : Système > Mise à jour : surveiller les alertes de mise à jour disponible.
    ```bash
-   sudo midclt call update.check_available
+   sudo midclt call update.status
    ```
-   👉 Explication : interroge le serveur de mises à jour.
+   👉 Explication : affiche l'état des mises à jour ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_update.status.html)).
 
 2. Planifier une fenêtre : annoncer, sauvegarder la configuration, mettre à jour, valider.
    👉 Explication : les mises à jour automatiques sans validation ne sont pas conseillées sur un [[Glossary:NAS]].

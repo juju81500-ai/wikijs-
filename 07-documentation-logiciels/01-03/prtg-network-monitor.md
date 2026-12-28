@@ -1,17 +1,16 @@
 # PRTG Network Monitor
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/02-supervision-metrologie-logs-et-observabilite/fiche-logiciel-prtg-network-monitor.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : PRTG stable 26.3.124 et 26.2.120.
+Dernière version du canal stable vérifiée : **PRTG Network Monitor 26.4.126**. Il s'agit du canal stable, à distinguer des préversions éventuelles.
 
-- [Historique, versions ou notes de l'éditeur](https://www.paessler.com/prtg/history/stable).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
+- [Historique du canal stable PRTG](https://www.paessler.com/prtg/history/stable).
 ## Installation et exploitation
 
 Installer le serveur PRTG sur Windows compatible, puis ajouter une sonde et des capteurs pilotes ; vérifier sauvegardes et accès.

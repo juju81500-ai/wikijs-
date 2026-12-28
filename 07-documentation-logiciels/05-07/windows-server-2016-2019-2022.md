@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-La page Microsoft distingue les versions Windows Server 2016, 2019, 2022 et 2025 et leurs dates de maintenance.
+**Suivi des versions : 2026-12**
+
+Windows Server 2025 est la version courante LTSC ; Windows Server, version 23H2, est la version actuelle du canal Annual. Au 2026-12-10, Microsoft indique les builds 26100.34034 (2025), 20348.6019 (2022), 17763.9625 (2019) et 14393.9784 (2016). Vérifier le canal, l'édition et le cycle de maintenance de l'installation visée. [Informations de version et maintenance Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info).
 
 ## Installation et mise en service
 

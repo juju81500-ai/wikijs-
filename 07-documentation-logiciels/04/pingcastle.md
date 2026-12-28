@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-pingcastle.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@
 
 ## Versions et historique
 
-Les publications de l’éditeur mentionnent notamment 3.5.0.37 et 4.1.2.0 ; consulter les notes et les droits de l’édition effectivement utilisée.
+La dernière publication est **PingCastle 4.1.3** (15 décembre 2026), qui remplace 4.1.2.0 ; la référence 3.5.0.37 appartient à une ancienne version/édition : [publication officielle 4.1.3](https://github.com/netwrix/pingcastle/releases/tag/4.1.3). Vérifier les droits et prérequis selon l’édition.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -36,4 +38,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Guide PingCastle Standard et Basic 3.5](https://docs.netwrix.com/docs/pingcastlecommunity/3_5)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

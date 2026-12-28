@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Les notes constructeur décrivent les builds, dont le build 20104 et la migration d'appliances vers Debian 13.7. La disponibilité et la compatibilité dépendent du build.
+**Suivi des versions : 2026-12**
+
+Les dernières notes constructeur consultées décrivent StarWind Virtual SAN V8, build 20115, publié le 2026-11-19 ; il succède au build 20104 et conserve l'appliance Debian 13.7. La disponibilité et la compatibilité dépendent du build et de la plateforme. [Notes de version officielles](https://www.starwindsoftware.com/release-notes-build).
 
 ## Installation et mise en service
 

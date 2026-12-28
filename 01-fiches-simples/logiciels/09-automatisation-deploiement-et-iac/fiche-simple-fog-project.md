@@ -2,7 +2,7 @@
 
 - **Environnement** : [[Glossary:VM]] (Debian 12), disque dédié pour les images
 - **OS / Version** : Debian 12 (bookworm)
-- **Version** : FOG Project, branche `master` du dépôt officiel (version exacte à vérifier sur la version déployée)
+- **Version** : FOG Project, branche `stable` du dépôt officiel (version exacte à vérifier sur la version déployée)
 - **Catégorie** : Automatisation, déploiement et IaC
 - **Tags** : `[debian-12]`, `[fog]`, `[pxe]`, `[imagerie]`, `[deploiement]`, `[hardening]`
 
@@ -16,7 +16,7 @@ Installer le serveur FOG Project sur Debian 12 avec son script officiel, vérifi
 ```bash
 sudo apt update
 sudo apt install -y git
-sudo git clone --depth 1 -b master https://github.com/FOGProject/fogproject.git /opt/fogproject
+sudo git clone --depth 1 -b stable https://github.com/FOGProject/fogproject.git /opt/fogproject
 ```
 👉 Explication : Installe Git et copie le dépôt officiel FOG dans `/opt/fogproject`. `--depth 1` limite le téléchargement au dernier état de la branche.
 

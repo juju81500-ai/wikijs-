@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-nextcloud.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases serveur identifiées dans les archives du projet : 33.0.12, 34.0.7 et 35.0.4. Le manuel possède un sélecteur de versions ; suivre le chemin de mise à niveau.
+Contrôle du 2026-12-27 : la dernière branche serveur disponible repérée est Nextcloud [35.0.4](https://github.com/nextcloud/server/releases/tag/v35.0.4) ; les branches 34.0 et 33.0 ont respectivement 34.0.7 et 33.0.12 dans les archives consultées. Les versions de branches distinctes ne remplacent pas les étapes de mise à niveau documentées.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Les références ci-dessus sont des repères au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier le chemin de mise à niveau et le cycle de vie de la branche.
 
 ## Installation et exploitation
 

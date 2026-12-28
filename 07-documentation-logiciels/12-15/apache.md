@@ -2,15 +2,17 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-apache.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Les manuels officiels distinguent notamment les branches 2.2 et 2.4 ; 2.2 est historique et ne doit pas être présumé maintenu.
+Contrôle du 2026-12-27 : la branche stable est Apache HTTP Server 2.4 ; la version publiée la plus récente est [2.4.72](https://downloads.apache.org/httpd/CHANGES_2.4.72) (annonce du projet). La 2.2 est en fin de vie, non maintenue.
 
 Le [manuel Apache 2.2](https://httpd.apache.org/docs/2.2/) indique explicitement que cette branche n'est plus maintenue. Le guide du pack vise Debian 13 ; déterminer la version du paquet installé avant d'appliquer une configuration 2.2 ou 2.4.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition, la plateforme et le cycle de vie pour le déploiement visé.
 
 ## Installation et exploitation
 

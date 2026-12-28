@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-cisco-packet-tracer.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Le portail Cisco fournit les versions disponibles et leurs prérequis ; l’accès au téléchargement peut nécessiter un compte ou une inscription.
+Contrôle du 2026-12-27 : le portail [Cisco NetAcad](https://www.netacad.com/resources/lab-downloads?courseLang=en-US) conditionne l’accès aux téléchargements et ne m’a pas permis de confirmer publiquement le numéro de la dernière version. Référence de version non confirmée ; vérifier le numéro et les prérequis après connexion au portail.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence de version n’étant pas confirmée, ne pas déduire de compatibilité ou de support ; vérifier l’édition, la plateforme et le cycle de vie dans le portail Cisco.
 
 ## Installation et exploitation
 

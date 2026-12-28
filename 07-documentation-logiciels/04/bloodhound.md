@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-bloodhound.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Cartographie de relations d'identité ; réserver collecte et analyse aux enviro
 
 ## Versions et historique
 
-Exemple publié : 9.11.0 ; les notes de version décrivent également les versions historiques de Community Edition.
+Pour BloodHound Community Edition, la dernière version stable est **9.11.2**, publiée après 9.11.0 : [publication officielle](https://github.com/SpecterOps/BloodHound/releases/tag/v9.11.2).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -35,4 +37,4 @@ Voir les fiches complémentaires ci-dessous.
 - [Documentation officielle](https://bloodhound.specterops.io/)
 - [Versions Community Edition](https://github.com/SpecterOps/BloodHound/releases)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

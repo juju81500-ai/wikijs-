@@ -2,15 +2,17 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/15-topologie-ipam-et-outils-metiers/fiche-logiciel-qgis.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Exemples de releases identifiées : 3.44.16, 4.2.3 et 4.4.0. Versions courantes et LTR sont distinctes : choisir la branche et les extensions compatibles.
+Contrôle du 2026-12-27 : QGIS [3.44.16](https://qgis.org/resources/installation-guide/) est la LTR et [4.4.1](https://github.com/qgis/QGIS/releases/tag/final-4_4_1) la dernière release courante repérée. La page d’installation consultée affiche encore 4.4.0 RC dans la ligne « Latest Release » ; ce décalage est signalé, sans traiter cette RC comme release stable. Choisir la branche et les extensions compatibles.
 
 Le [guide officiel d'installation](https://qgis.org/resources/installation-guide/) présente 3.44.16 comme LTR et 4.4.0 comme **RC** ; ne pas confondre cette préversion avec une version stable. Le guide du pack vise la branche 3.44 LTR sous Debian 13 ; vérifier la disponibilité et les extensions avant de la reproduire.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Les références ci-dessus sont des repères au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la branche, les extensions et la disponibilité des paquets de la distribution.
 
 ## Installation et exploitation
 

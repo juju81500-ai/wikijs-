@@ -23,8 +23,8 @@ Mettre à jour TrueNAS SCALE 25.10 sans perdre la configuration ni les pools, av
    `System Settings > Update` : Train = `TrueNAS-SCALE-Goldeye` (à vérifier sur la version déployée)
    👉 Explication : Le train doit correspondre à la branche 25.10 ; un autre train peut proposer une version différente.
 4. Rechercher les mises à jour disponibles :
-   `midclt call update.check_available` (à vérifier sur la version déployée)
-   👉 Explication : Interroge le serveur de mise à jour et indique la version cible.
+   `midclt call update.status`
+   👉 Explication : Affiche l'état des mises à jour et la version cible ([API 25.10](https://api.truenas.com/v25.10.0/api_methods_update.status.html)).
 5. Appliquer la mise à jour depuis l'interface :
    `System Settings > Update` : Update, puis redémarrage à la fin de l'opération
    👉 Explication : Installe la nouvelle image dans un environnement de démarrage distinct.

@@ -1,17 +1,17 @@
 # Snipe-IT
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/01-gestion-de-parc-ticketing-et-inventaire/fiche-logiciel-snipe-it.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : 8.8.6 et 8.8.5.
+Dernière version publiée vérifiée : **Snipe-IT 8.8.7**.
 
+- [Snipe-IT 8.8.7](https://github.com/grokability/snipe-it/releases/tag/v8.8.7).
 - [Historique, versions ou notes de l'éditeur](https://github.com/snipe/snipe-it/releases).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Choisir installation manuelle ou Docker dans la documentation, configurer base, clé d'application et stockage persistant ; initialiser et tester la restauration.

@@ -2,19 +2,21 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/12-messagerie-et-collaboratif/fiche-logiciel-zimbra.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Documentation Daffodil 10 et notes 10.1.22 identifiées sur le portail ; les éditions et les versions plus anciennes doivent y être choisies.
+Contrôle du 2026-12-27 : le portail officiel indique Zimbra Daffodil 10 Network Edition et la note de version la plus récente est [10.1.23](https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.23). La référence 10.1.22 est dépassée ; vérifier l’édition et les prérequis associés à cette version.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+La référence ci-dessus est un repère au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier l’édition et le cycle de vie avant intervention.
 
 ## Installation et exploitation
 
 Linux : suivre le guide single-server de la version retenue, ses prérequis et la matrice OS ; téléchargement et licence selon édition. Docker : méthode non vérifiée.
 
-Le [guide mono-serveur Daffodil](https://zimbra.github.io/documentation/zimbra-10/single-server-install.html) s'applique à 10.0 et 10.1.0 et précise qu'une licence est requise ; 10.1 change le service de licence et l'installateur. Ne pas supposer que ce guide couvre la mise à jour 10.1.22 ou les anciennes éditions.
+Le [guide mono-serveur Daffodil](https://zimbra.github.io/documentation/zimbra-10/single-server-install.html) s'applique à 10.0 et 10.1.0 et précise qu'une licence est requise ; 10.1 change le service de licence et l'installateur. Ne pas supposer que ce guide couvre la mise à jour 10.1.23 ou les anciennes éditions.
 
 Prévoir DNS, certificats, stockage et sauvegarde cohérente des boîtes et annuaires.
 

@@ -2,13 +2,15 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/14-services-web-et-bases-de-donnees/fiche-logiciel-nginx.md) · [Index des familles 12–15](readme.md)
 
 ## Versions et historique
 
-Le projet publie des branches stable et mainline ; les annonces et changements permettent d’identifier les versions historiques.
+Contrôle du 2026-12-27 : NGINX [1.30.9](https://nginx.org/download/nginx-1.30.9.tar.gz) est la branche stable, et [1.31.11](https://nginx.org/download/nginx-1.31.11.tar.gz) la branche mainline (9 décembre 2026). Ne pas confondre les versions mainline avec les paquets stable.
 
-Les numéros ci-dessus sont des repères sourcés, non un inventaire exhaustif ni une garantie de support actuel. Les archives et sélecteurs ci-dessous permettent de rechercher les autres versions. Vérifier version exacte, édition, architecture et cycle de vie avant intervention.
+Les références ci-dessus sont des repères au contrôle du 2026-12-27, pas une garantie de compatibilité ou de support. Vérifier la branche et le canal des paquets avant intervention.
 
 ## Installation et exploitation
 

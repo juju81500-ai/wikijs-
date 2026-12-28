@@ -1,17 +1,17 @@
 # VMware vSphere
 
+**Suivi des versions : 2026-12**
+
 - **Tags** : `logiciels`, `versions`, `installation`
 
 [Fiche produit existante](../../01-fiches-simples/logiciels/03-virtualisation-et-conteneurisation/fiche-logiciel-vmware-vsphere.md) · [Index](readme.md)
 
 ## Versions et historique
 
-Repères vérifiés : vSphere 8.0, constitué notamment d'ESXi et de vCenter.
+La documentation officielle actuelle consultée porte sur **VMware vSphere 9.0** (incluant ESX et vCenter). Le numéro de correctif le plus récent n'est pas déterminé par cette page de documentation ; vérifier les notes de version 9.0 avant une mise à jour.
 
+- [Documentation et notes VMware vSphere 9.0](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0.html).
 - [Historique, versions ou notes de l'éditeur](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0.html).
-
-L'archive est le point d'entrée pour les autres versions ; cette liste n'est ni exhaustive ni une indication de support. Vérifier la compatibilité des composants et le chemin de mise à jour dans la documentation de la version cible.
-
 ## Installation et exploitation
 
 Installer ESXi sur matériel compatible puis déployer vCenter Server Appliance selon la version ; vérifier licence, réseau, stockage et sauvegarde.

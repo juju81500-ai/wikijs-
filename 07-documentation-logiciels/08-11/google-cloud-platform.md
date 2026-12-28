@@ -6,7 +6,9 @@
 
 ## Versions et documentation
 
-Les notes identifient les versions CLI 594.0.0 et 594.0.1 ; elles concernent la CLI, pas tous les services Google Cloud.
+**Suivi des versions : 2026-12** — contrôle effectué le 2026-12-27.
+
+Google Cloud n’a pas de version globale de plateforme. La dernière version de Google Cloud CLI repérée dans les notes officielles est [596.0.2](https://cloud.google.com/sdk/docs/release-notes#59602_2026-12-23) (2026-12-23) ; les versions des services évoluent indépendamment.
 
 [Guide officiel d’installation ou de téléchargement](https://cloud.google.com/sdk/docs/install) · [Historique, versions ou compatibilité](https://cloud.google.com/sdk/docs/release-notes).
 - [Conteneurs Google Cloud CLI](https://cloud.google.com/sdk/docs/downloads-docker)

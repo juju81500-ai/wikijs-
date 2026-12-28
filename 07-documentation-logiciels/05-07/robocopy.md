@@ -6,7 +6,9 @@
 
 ## Versions et historique
 
-Robocopy est une commande Windows : sa disponibilité et ses options dépendent de la version de Windows ; aucune série de versions autonome n'est établie ici.
+**Suivi des versions : 2026-12**
+
+Robocopy est un outil intégré à Windows, pas un produit publié avec une série de versions autonome : Microsoft ne fournit pas de numéro de version Robocopy indépendant. Ses options et correctifs dépendent de la version et de la maintenance de Windows ; contrôle effectué le 2026-12-27. [Référence Microsoft Robocopy](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy).
 
 ## Installation et mise en service
 

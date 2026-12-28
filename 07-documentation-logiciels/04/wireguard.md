@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-wireguard.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ VPN : distinguer protocole, implémentation noyau et outils de configuration ; p
 
 ## Versions et historique
 
-Les versions et instantanés des différents composants se consultent séparément dans les dépôts officiels ; aucune version universelle de tous les systèmes n'est présumée.
+WireGuard n’a pas de numéro universel : module noyau, outils et paquets Android, iOS, Windows, macOS ou BSD évoluent séparément. La version exacte dépend de la plateforme et du canal ; la référence d’une version globale est non confirmée au 27 décembre 2026. Utiliser les références de la page officielle [Installation par plateforme](https://www.wireguard.com/install/) et du dépôt [wireguard-tools](https://git.zx2c4.com/wireguard-tools/).
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -62,4 +64,4 @@ Avant déploiement : inventorier système, architecture et dépendances, vérifi
 - [Installation par plateforme](https://www.wireguard.com/install/)
 - [Dépôt des outils](https://git.zx2c4.com/wireguard-tools/)
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

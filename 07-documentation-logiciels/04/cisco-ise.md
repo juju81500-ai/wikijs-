@@ -2,6 +2,8 @@
 
 - **Tags** : `logiciels`, `versions`, `installation`
 
+**Suivi des versions : 2026-12**
+
 [Fiche produit existante](../../01-fiches-simples/logiciels/04-reseau-et-cybersecurite/fiche-logiciel-cisco-ise.md) · [Index](readme.md)
 
 ## Périmètre
@@ -10,7 +12,7 @@ Contrôle d'accès réseau : prévoir réseau d'administration, DNS, certificats
 
 ## Versions et historique
 
-Le portail Cisco classe guides et notes par version ; choisir la version installée avant de vérifier les mises à niveau.
+La branche courante documentée est **Cisco ISE 3.5**, dont le **cumulative patch 6** est paru le 22 décembre 2026 ; le patch 5 est donc dépassé : [notes officielles ISE 3.5](https://www.cisco.com/c/en/us/td/docs/security/ise/3-5/release_notes/cisco-ise-release-notes-35.html). Vérifier la compatibilité avant déploiement du correctif.
 
 Lorsqu’elles sont disponibles, les archives et notes ci-dessous permettent de rechercher d’autres versions, y compris anciennes ; elles ne garantissent ni disponibilité des binaires ni support actuel. Vérifier édition, correctifs, fin de maintenance et chemin de mise à niveau avant utilisation.
 
@@ -32,4 +34,4 @@ Voir les fiches complémentaires ci-dessous.
 
 - [Support Cisco ISE](https://www.cisco.com/c/en/us/support/security/identity-services-engine/tsd-products-support-series-home.html) : page de support accessible, guides et téléchargements à vérifier selon version et droits.
 
-Contrôle des sources : 12 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.
+Contrôle des sources : 27 décembre 2026. Les pages dynamiques et les portails sous contrat peuvent limiter les accès automatisés ; une absence de méthode ci-dessus ne prouve pas son inexistence.

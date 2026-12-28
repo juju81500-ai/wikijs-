@@ -6,9 +6,9 @@
 
 ## Versions et historique
 
-Microsoft répertorie les versions Windows 10 et 11 et leur état de maintenance par édition ; identifier aussi la version fonctionnelle et le canal.
+**Suivi des versions : 2026-12**
 
-Microsoft indique la [fin du support de Windows 10 22H2 le 14 octobre 2025](https://learn.microsoft.com/en-us/windows/release-health/release-information) pour les éditions concernées ; LTSC/LTSB ont des cycles distincts et les ESU sont soumis à conditions. Consulter séparément les [versions Windows 11](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information).
+Au 2026-12-27, Windows 11 26H2 est la version courante (disponible le 2026-09-29) ; 26H1 vise certains nouveaux appareils et n'est pas une mise à jour fonctionnelle pour les appareils existants. Windows 10 22H2 a atteint sa fin de support le 2025-10-14, sauf cas spécifiques tels que LTSC/LTSB ou ESU. Identifier l'édition, le canal et le build avant intervention. [Informations de version Windows 11](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information) · [Informations de version Windows 10](https://learn.microsoft.com/en-us/windows/release-health/release-information).
 
 ## Installation et mise en service
 
